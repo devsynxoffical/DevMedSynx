@@ -1,0 +1,201 @@
+export const posts = [
+  {
+    slug: 'in-house-vs-outsourced-medical-billing',
+    title: 'In-House vs. Outsourced Medical Billing: Real Cost Comparison',
+    cardTitle: 'In-House vs. Outsourced Medical Billing',
+    excerpt: 'Navigating the complexities of revenue cycle management requires a strategic decision...',
+    category: 'Strategy',
+    tagClass: 'bg-[#b6c4ff] text-[#264191]',
+    date: '2023-10-24',
+    dateLabel: 'Oct 24, 2023',
+    readTime: '8 min read',
+    image: '/blog-img-1.jpg',
+    imageAlt: 'Practice administrator reviewing billing reports with a physician',
+    description: 'Compare the true cost of in-house vs. outsourced medical billing, including staffing, technology, denials, and cash-flow impact for specialty practices.',
+    sections: [
+      {
+        heading: 'The decision is about total cost, not salary lines',
+        paragraphs: [
+          'Most practices compare a biller’s salary to a percentage-of-collections quote and stop there. That undercounts the real cost of keeping billing in-house and oversimplifies what a capable RCM partner actually does.',
+          'A useful comparison includes people, software, clearinghouse fees, denial labor, compliance risk, and how long cash sits in A/R. The cheaper option on paper is often the slower one in the bank.',
+        ],
+      },
+      {
+        heading: 'What in-house billing actually costs',
+        paragraphs: [
+          'A fully loaded in-house function rarely looks like one FTE. Certified coders, claim follow-up, patient statements, credentialing, and coverage for PTO all stack. Add practice-management licenses, clearinghouse fees, and manager time spent reviewing work queues.',
+          'Hidden cost shows up in under-coding, missed timely-filing windows, and appeals that never leave the folder. A 4 to 6 point drop in net collections on a $2M book of business outweighs most staffing savings.',
+        ],
+        bullets: [
+          'Salaries, benefits, training, and turnover for billing and coding staff',
+          'EHR/PM modules, clearinghouse, eligibility, and statement vendors',
+          'Denial rework, secondary claims, and patient A/R follow-up',
+          'Compliance audits, payer policy tracking, and credentialing maintenance',
+        ],
+      },
+      {
+        heading: 'What outsourced RCM should include',
+        paragraphs: [
+          'Outsourcing is not “someone else clicks Submit.” A complete partner covers coding review, eligibility, claim scrubbing, denial root-cause work, patient billing, and reporting you can act on.',
+          'Pricing is typically a percentage of net collections, which aligns incentives: the partner is paid when you are paid. Ask what is excluded. Credentialing, credentialing renewals, or specialty-specific coding often sit outside a cheap quote.',
+        ],
+      },
+      {
+        heading: 'A practical way to compare',
+        paragraphs: [
+          'Run both models on the same 90-day window: clean-claim rate, first-pass yield, A/R over 90 days, and net collection rate. If in-house wins on those four numbers and you can staff it reliably, keep it. If cash is trapped or denials repeat, outsourcing is usually the cheaper operating model.',
+          'DevMedSynx starts with a scoped audit so the comparison is based on your charges, payers, and specialty mix, not a generic industry average.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'what-is-medical-billing',
+    title: 'What Is Medical Billing? Provider Guide | DevMedSynx',
+    cardTitle: 'What Is Medical Billing? Provider Guide | DevMedSynx',
+    excerpt: 'Learn what medical billing is, how claims move from encounter to payment, and where revenue leaks appear. Written for practice leaders.',
+    category: 'Educational',
+    tagClass: 'bg-[#d4e3ff] text-[#004883]',
+    date: '2023-10-22',
+    dateLabel: 'Oct 22, 2023',
+    readTime: '7 min read',
+    image: '/blog-img-2.jpg',
+    imageAlt: 'Clinician completing encounter documentation after a patient visit',
+    description: 'A practice-leader guide to medical billing: the claim lifecycle from encounter to payment, common revenue leaks, and how RCM teams close them.',
+    sections: [
+      {
+        heading: 'Medical billing, in one sentence',
+        paragraphs: [
+          'Medical billing is the process of translating a clinical encounter into a clean claim, submitting it to the right payer, resolving anything that blocks payment, and collecting the patient portion that remains.',
+          'It sits downstream of documentation and coding, and upstream of your cash. When billing is weak, great clinical work still turns into delayed or denied revenue.',
+        ],
+      },
+      {
+        heading: 'How a claim moves from encounter to payment',
+        paragraphs: [
+          'The workflow is linear on a whiteboard and messy in production. Each handoff is a place revenue can leak.',
+        ],
+        bullets: [
+          'Encounter: the visit is documented and closed in the EHR',
+          'Coding: CPT, ICD-10, modifiers, and place of service are assigned',
+          'Charge entry and scrubbing: the claim is checked against payer rules',
+          'Submission: the claim goes to the clearinghouse and then the payer',
+          'Adjudication: paid, denied, or pended with a reason code',
+          'Follow-up: denials are appealed or corrected; patient balance is billed',
+        ],
+      },
+      {
+        heading: 'Where practices lose money',
+        paragraphs: [
+          'Leaks cluster in a few places: eligibility not verified before the visit, incomplete documentation that forces down-coding, modifiers missed on bilateral or multiple procedures, and denials that age past timely filing.',
+          'Patient A/R is another leak. Unclear statements and slow follow-up turn collectible balances into write-offs. Leaders should watch first-pass yield and A/R days the same way they watch census.',
+        ],
+      },
+      {
+        heading: 'What “good” looks like',
+        paragraphs: [
+          'High-performing specialty practices typically hold a clean-claim rate above 98%, keep A/R days in the low 20s, and treat denials as a process problem rather than a one-off rewrite.',
+          'If those numbers are not visible in a weekly dashboard, billing is happening, but it is not being managed. That is the gap a structured RCM program is built to close.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'medical-billing-vs-medical-coding',
+    title: 'Medical Billing vs Medical Coding | DevMedSynx',
+    cardTitle: 'Medical Billing vs Medical Coding | DevMedSynx',
+    excerpt: 'Clear comparison of medical billing and coding roles, workflows, and how each impacts revenue and compliance.',
+    category: 'Workflow',
+    tagClass: 'bg-[#d5e3fd] text-[#3a485c]',
+    date: '2023-10-20',
+    dateLabel: 'Oct 20, 2023',
+    readTime: '6 min read',
+    image: '/blog-img-3.jpg',
+    imageAlt: 'Medical coder reviewing clinical documentation and code sets',
+    description: 'How medical billing and medical coding differ, where the workflows meet, and why both roles matter for revenue and compliance.',
+    sections: [
+      {
+        heading: 'Two roles, one revenue cycle',
+        paragraphs: [
+          'Coding answers “what happened clinically, in payer language.” Billing answers “how do we get paid for it, and what do we do when we are not.” Confusing the two is how practices understaff one side and over-expect the other.',
+          'A coder can be excellent and claims can still fail if eligibility, enrollment, or follow-up is broken. A biller can work a queue all day and still submit claims that were coded to the wrong level.',
+        ],
+      },
+      {
+        heading: 'What medical coding covers',
+        paragraphs: [
+          'Coders read the note and assign CPT/HCPCS, ICD-10-CM, and modifiers that match documentation and payer policy. In specialty practices this includes NCCI edits, LCD/NCD rules, and procedure-to-diagnosis pairing.',
+          'Coding quality shows up as fewer medical-necessity denials, fewer downcodes on audit, and fewer “wrong code” rejections at the clearinghouse. It is a clinical-language skill, not a collections skill.',
+        ],
+      },
+      {
+        heading: 'What medical billing covers',
+        paragraphs: [
+          'Billers own the claim after codes are set: charge entry, scrubbing, submission, payment posting, denial management, patient statements, and payer follow-up.',
+          'Billing quality shows up as first-pass yield, days in A/R, and how quickly a denial is worked. It is an operations skill that depends on clean coding, but it is not the same job.',
+        ],
+      },
+      {
+        heading: 'How they should work together',
+        paragraphs: [
+          'The handoff needs a closed loop. Recurring denial codes should go back to coding and to the provider’s documentation habits, not sit in a billing worklist forever.',
+          'Practices that split the roles without a shared dashboard create two silos. Practices that combine them in one overworked FTE create burnout and silent under-coding. Dedicated coding plus dedicated follow-up, with weekly denial review, is the durable model.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'top-10-medical-claim-denials',
+    title: 'Top 10 Medical Claim Denials (and Fixes) | DevMedSynx',
+    cardTitle: 'Top 10 Medical Claim Denials (and Fixes) | DevMedSynx',
+    excerpt: 'Understand the most common claim denial reasons, from eligibility to coding, and the operational fixes that prevent repeats.',
+    category: 'Compliance',
+    tagClass: 'bg-[#ffdad6] text-[#93000a]',
+    date: '2023-10-12',
+    dateLabel: 'Oct 12, 2023',
+    readTime: '9 min read',
+    image: '/blog-img-4.jpg',
+    imageAlt: 'Revenue cycle team reviewing denied claims on a dashboard',
+    description: 'The most common medical claim denial reasons and the operational fixes that stop them from repeating: eligibility, coding, timely filing, and more.',
+    sections: [
+      {
+        heading: 'Treat denials as a system, not a stack of paper',
+        paragraphs: [
+          'A denial is a coded message from the payer about a broken step. Working it once recovers that claim. Fixing the step recovers the next fifty. The list below is ordered by how often specialty practices still see these issues, and what actually stops the repeat.',
+        ],
+      },
+      {
+        heading: 'The ten denials that keep showing up',
+        bullets: [
+          'Eligibility / coverage not in effect: verify benefits before the visit; recertify high-risk payers weekly.',
+          'Missing or invalid authorization: map which CPT codes need auth by payer; block scheduling when auth is open.',
+          'Timely filing: queue aging claims daily; never let a corrected claim sit behind “we’ll get to it.”',
+          'Duplicate claim: control resubmits from one worklist; do not rebill while a claim is still pending.',
+          'Incorrect patient or subscriber data: front-desk QA on name, DOB, member ID, and relationship.',
+          'Coding / bundling (NCCI): use a scrubber plus coder review on multi-procedure days.',
+          'Medical necessity / LCD-NCD: pair diagnosis to procedure before submit; educate on documentation gaps.',
+          'Modifier errors: especially 25, 59/X{EPSU}, 50, and laterality. Audit these monthly.',
+          'Provider not enrolled / credentialing lag: freeze new locations and new NPIs until payer effective dates are confirmed.',
+          'COB / other insurance: capture secondary coverage at check-in; post primary EOBs before secondary submit.',
+        ],
+      },
+      {
+        heading: 'An operational fix that scales',
+        paragraphs: [
+          'Group denials by reason code, not by claim number. Assign an owner to each top-five code. Measure first-pass yield weekly. If the same CARC appears for 30 days, the process is not fixed. Someone is only rewriting claims.',
+          'DevMedSynx builds that loop into denial management: root-cause tagging, coder feedback, and a dashboard so the same leak does not hide in A/R over 90.',
+        ],
+      },
+    ],
+  },
+];
+
+export const categories = ['Strategy', 'Educational', 'Workflow', 'Compliance'];
+
+export function getPost(slug) {
+  return posts.find((post) => post.slug === slug);
+}
+
+export function relatedPosts(slug, limit = 3) {
+  return posts.filter((post) => post.slug !== slug).slice(0, limit);
+}

@@ -157,6 +157,14 @@ const quotes = [
 
 const faqs = [
   {
+    q: 'What does a medical billing company do?',
+    a: 'A medical billing company turns patient visits into paid claims. It checks eligibility, codes and submits claims, follows up with payers, appeals denials, posts payments and bills patients, so the practice gets paid faster without running a billing department.',
+  },
+  {
+    q: 'How do I choose the best medical billing company?',
+    a: 'Compare specialty experience, clean claim rate, days in A/R, how denials are handled, HIPAA safeguards, EHR fit, reporting and the pricing model. Ask for a free audit of your own claims so the comparison uses your data, not a sales sheet.',
+  },
+  {
     q: 'What is medical billing and how does it work?',
     a: 'Medical billing is the process of translating clinical encounters into standardized claims, submitting them to payers, posting payments, and following up until balances resolve. DevMedSynx manages the full loop with transparent reporting.',
   },
@@ -205,7 +213,7 @@ const homeJsonLd = {
       '@type': 'WebPage',
       '@id': 'https://devmedsynx.com/#webpage',
       url: 'https://devmedsynx.com/',
-      name: 'Medical Billing Services & RCM Company | DevMedSynx',
+      name: 'Medical Billing Company & RCM Services | DevMedSynx',
       isPartOf: { '@id': 'https://devmedsynx.com/#website' },
       about: { '@id': 'https://devmedsynx.com/#org' },
     },
@@ -239,7 +247,7 @@ export default function Home() {
   return (
     <main className="bg-white text-gray-600 antialiased font-sans pb-10">
       <Seo
-        title="Medical Billing Services & RCM Company | DevMedSynx"
+        title="Medical Billing Company & RCM Services | DevMedSynx"
         description="Outsourced medical billing, coding, denial management and credentialing for US specialty practices. 99.2% clean claim target. Get a free billing audit."
         path="/"
         jsonLd={homeJsonLd}

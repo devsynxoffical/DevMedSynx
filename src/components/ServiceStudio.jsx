@@ -114,6 +114,7 @@ function CredentialScene() {
 
 const scenes = {
   'medical-billing': BillingScene,
+  'revenue-cycle-management': BillingScene,
   'virtual-medical-assistant': AssistantScene,
   'medical-coding': CodingScene,
   'payment-posting': PostingScene,

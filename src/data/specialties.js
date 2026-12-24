@@ -49,7 +49,7 @@ export const specialties = [
     short: 'Pediatrics',
     slug: 'pediatrics',
     category: 'Primary Care',
-    seoTitle: 'Pediatric Medical Billing and Coding | DevMedSynx',
+    seoTitle: 'Pediatric Billing Services & Coding | DevMedSynx',
     seoDescription:
       'Pediatric billing for well-child visits, vaccine administration, and sick visits. Coding matched to AAP documentation and payer vaccine rules.',
     h1: 'Pediatric billing for well visits, vaccines, and sick care',
@@ -229,7 +229,7 @@ export const specialties = [
     short: 'Orthopedics',
     slug: 'orthopedics',
     category: 'Surgical',
-    seoTitle: 'Orthopedics Medical Billing Services | DevMedSynx',
+    seoTitle: 'Orthopedic Billing Services | DevMedSynx',
     seoDescription:
       'Orthopedics billing for injections, fracture follow-up, and office procedures. Laterality, imaging, and therapy referrals coded from the note.',
     h1: 'Orthopedics billing for clinic procedures, not just the OR',
@@ -319,7 +319,7 @@ export const specialties = [
     short: 'Urology',
     slug: 'urology',
     category: 'Surgical',
-    seoTitle: 'Urology Medical Billing and Coding | DevMedSynx',
+    seoTitle: 'Urology Billing Services & Coding | DevMedSynx',
     seoDescription:
       'Urology billing for cystoscopy, stones, prostate, and in-office procedures. CPT, laterality, and drug administration review from the note.',
     h1: 'Urology billing for scopes, stones, and in-office procedures',
@@ -364,7 +364,7 @@ export const specialties = [
     short: 'Cardiology',
     slug: 'cardiology',
     category: 'Medical Specialties',
-    seoTitle: 'Cardiology Medical Billing and Coding | DevMedSynx',
+    seoTitle: 'Cardiology Billing Services & Coding | DevMedSynx',
     seoDescription:
       'Cardiology billing for E/M, stress tests, echoes, and cath. Global versus professional components and NCCI review for cardiovascular claims.',
     h1: 'Cardiology billing for globals, tests, and the cath lab',
@@ -409,7 +409,7 @@ export const specialties = [
     short: 'GI',
     slug: 'gastroenterology',
     category: 'Medical Specialties',
-    seoTitle: 'Gastroenterology Billing and Coding | DevMedSynx',
+    seoTitle: 'Gastroenterology Billing Services | DevMedSynx',
     seoDescription:
       'GI billing for colonoscopy, EGD, and screening versus diagnostic rules. CPT, modifiers, and pathology pairing from the endoscopy report.',
     h1: 'GI billing that gets screening versus diagnostic right',
@@ -454,7 +454,7 @@ export const specialties = [
     short: 'Hem/Onc',
     slug: 'hematology-oncology',
     category: 'Medical Specialties',
-    seoTitle: 'Hematology Oncology Billing and Coding | DevMedSynx',
+    seoTitle: 'Oncology Billing Services | Hematology | DevMedSynx',
     seoDescription:
       'Hematology and oncology billing for chemo administration, J codes, and E/M. Drug units, waste, and infusion hierarchy reviewed from the flow sheet.',
     h1: 'Hematology and oncology billing from the infusion flow sheet',
@@ -589,7 +589,7 @@ export const specialties = [
     short: 'Neurology',
     slug: 'neurology',
     category: 'Medical Specialties',
-    seoTitle: 'Neurology Medical Billing and Coding | DevMedSynx',
+    seoTitle: 'Neurology Billing Services & Coding | DevMedSynx',
     seoDescription:
       'Neurology billing for EMG, EEG, Botox, and complex E/M. Component modifiers and time-based procedures coded from the report.',
     h1: 'Neurology billing for studies, Botox, and complex visits',
@@ -634,7 +634,7 @@ export const specialties = [
     short: 'Dermatology',
     slug: 'dermatology',
     category: 'Medical Specialties',
-    seoTitle: 'Dermatology Medical Billing and Coding | DevMedSynx',
+    seoTitle: 'Dermatology Billing Services & Coding | DevMedSynx',
     seoDescription:
       'Dermatology billing for biopsies, destructions, and Mohs. Lesion size, site, and pathology pairing coded from the procedure note.',
     h1: 'Dermatology billing by lesion, site, and method',
@@ -724,7 +724,7 @@ export const specialties = [
     short: 'OB/GYN',
     slug: 'gynecology-obstetrics',
     category: "Women's Health",
-    seoTitle: 'OB GYN Medical Billing and Global Maternity | DevMedSynx',
+    seoTitle: 'OB GYN Billing Services | Global Maternity | DevMedSynx',
     seoDescription:
       'OB/GYN billing for global maternity, deliveries, and gyn procedures. Antepartum, postpartum, and outside-global E/M coded from the record.',
     h1: 'OB/GYN billing that keeps the maternity global honest',
@@ -814,7 +814,7 @@ export const specialties = [
     short: 'Psychiatry',
     slug: 'psychiatry',
     category: 'Behavioral Health',
-    seoTitle: 'Psychiatry Medical Billing and Coding | DevMedSynx',
+    seoTitle: 'Psychiatry Billing Services & Coding | DevMedSynx',
     seoDescription:
       'Psychiatry billing for time-based E/M, psychotherapy add-on, and med management. CPT 99214, 90833, and 90837 review from the note.',
     h1: 'Psychiatry billing that matches time and add-on psychotherapy',
@@ -859,10 +859,10 @@ export const specialties = [
     short: 'Mental Health',
     slug: 'mental-health-counseling',
     category: 'Behavioral Health',
-    seoTitle: 'Mental Health Counseling Billing | 90834 and 90837',
+    seoTitle: 'Mental Health Billing Services | Behavioral Health',
     seoDescription:
-      'Mental health counseling billing for 90832, 90834, and 90837. Time, diagnosis, and telehealth modifiers coded from the session note.',
-    h1: 'Mental health counseling billing from the session minutes',
+      'Mental health and behavioral health billing services for therapists and counselors: 90832, 90834, 90837, telehealth and diagnosis coded from the session note.',
+    h1: 'Mental health billing services from the session minutes',
     lede: 'Counseling claims fail when the minute band does not match the note, or when telehealth is billed like an in-room visit. We code 90832, 90834, and 90837 from documented time and keep diagnosis pairing honest.',
     intro: [
       'Mental health counseling billing is a minute band and a covered diagnosis. 90832, 90834, and 90837 are not interchangeable. Family and group codes are different work. Collaborative care and incident-to rules apply when a physician is in the group. Telehealth still needs the right POS and modifier after the PHE rules changed.',
@@ -884,6 +884,10 @@ export const specialties = [
       { t: 'Telehealth reject', d: 'Old POS 02/10 pairing that the payer no longer accepts.' },
     ],
     faqs: [
+      {
+        q: 'Who can bill for mental health services?',
+        a: 'Licensed providers credentialed with the payer: psychiatrists, psychologists, licensed clinical social workers (LCSW), licensed professional counselors (LPC/LPCC), marriage and family therapists (LMFT) and psychiatric nurse practitioners. Medicare also enrolls LMFTs and mental health counselors since 2024. Each payer sets its own rules, so credentialing comes first.',
+      },
       {
         q: 'What time is required to bill 90837?',
         a: 'The note needs minutes that meet the 90837 band, typically 53 minutes or more of psychotherapy. We do not bill 90837 from a 45-minute slot if the note is shorter.',
@@ -949,7 +953,7 @@ export const specialties = [
     short: 'Anesthesia',
     slug: 'anesthesiology',
     category: 'Hospital & Diagnostics',
-    seoTitle: 'Anesthesiology Billing and Time Units | DevMedSynx',
+    seoTitle: 'Anesthesia Billing Services | Time Units | DevMedSynx',
     seoDescription:
       'Anesthesia billing for base units, time units, and modifiers. ASA codes, medical direction, and CRNA split reviewed from the anesthesia record.',
     h1: 'Anesthesia billing from base units, time, and direction',
@@ -994,7 +998,7 @@ export const specialties = [
     short: 'Radiology',
     slug: 'radiology',
     category: 'Hospital & Diagnostics',
-    seoTitle: 'Radiology Billing and Coding | Professional and Technical',
+    seoTitle: 'Radiology Billing Services | Pro and Tech | DevMedSynx',
     seoDescription:
       'Radiology billing for X-ray, CT, MRI, and ultrasound. 26 and TC components, contrast, and laterality coded from the report.',
     h1: 'Radiology billing that splits professional and technical the right way',

@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import {
   ArrowRight, BadgeCheck, Code2, Headset, Receipt,
-  Search, ShieldCheck, Stethoscope, Wallet,
+  Search, ShieldCheck, Stethoscope, TrendingUp, Wallet,
 } from 'lucide-react';
 import Seo from '../components/Seo';
 import { services } from '../data/services';
@@ -16,6 +16,7 @@ const flow = [
 
 const serviceIcons = {
   'medical-billing': Receipt,
+  'revenue-cycle-management': TrendingUp,
   'virtual-medical-assistant': Stethoscope,
   'medical-coding': Code2,
   'payment-posting': Wallet,
@@ -58,12 +59,12 @@ export default function Services() {
               Services
             </p>
             <h1 className="text-[34px] leading-10 md:text-[48px] md:leading-[56px] font-semibold tracking-tight text-[#00236f] mb-4">
-              Seven services.
+              Eight services.
               <br className="hidden sm:block" /> One revenue cycle.
             </h1>
             <span className="hero-ink block h-[2px] bg-[#1e3a8a] mb-5" />
             <p className="text-[17px] leading-7 text-[#515f74] max-w-xl mb-6">
-              Billing, coding, posting, credentialing, and virtual front-desk support. Each line has its own team.
+              Billing, revenue cycle management, coding, posting, credentialing, and virtual front-desk support. Each line has its own team.
             </p>
             <div className="flex flex-wrap items-center gap-4">
               <Link

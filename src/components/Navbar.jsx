@@ -10,6 +10,7 @@ const navLinks = [
     to: '/services',
     dropdown: [
       { to: '/services/medical-billing', label: 'Medical Billing' },
+      { to: '/services/revenue-cycle-management', label: 'RCM Services' },
       { to: '/services/virtual-medical-assistant', label: 'Virtual MA' },
       { to: '/services/medical-coding', label: 'Medical Coding' },
       { to: '/services/payment-posting', label: 'Payment Posting' },

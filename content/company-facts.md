@@ -1,7 +1,7 @@
 ## Key facts
 - Company: DevMedSynx, a medical billing and revenue cycle management (RCM) company for US healthcare practices.
 - Service area: practices across the United States, delivered remotely.
-- Core services: medical billing, medical coding (CPT, ICD-10, HCPCS, modifiers), payment posting (ERA/EOB), denial management and appeals, provider credentialing and payer enrollment, virtual medical assistants, virtual receptionists, healthcare SEO.
+- Core services: medical billing, end-to-end revenue cycle management (RCM), medical coding (CPT, ICD-10, HCPCS, modifiers), payment posting (ERA/EOB), denial management and appeals, provider credentialing and payer enrollment, virtual medical assistants, virtual receptionists, healthcare SEO.
 - Specialties: 23 specialties, including cardiology, orthopedics, internal medicine, pediatrics, psychiatry, mental health counseling, dermatology, radiology, gastroenterology, neurology, urology, OB/GYN, pain management and anesthesiology.
 - Performance targets: 99.2% clean claim rate, 22 days average A/R, 24 to 48 hour edit turnaround.
 - Pricing: a percentage of collections, quoted after a free practice audit. Market rates for outsourced billing often sit between 4% and 8% of collections.

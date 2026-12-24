@@ -13,6 +13,7 @@ const SITE = 'https://devmedsynx.com';
 
 const icons = {
   'medical-billing': Receipt,
+  'revenue-cycle-management': TrendingUp,
   'virtual-medical-assistant': Stethoscope,
   'medical-coding': Code2,
   'payment-posting': Wallet,
@@ -22,6 +23,10 @@ const icons = {
 };
 
 const serviceImages = {
+  'revenue-cycle-management': {
+    banner: '/command-center.jpg',
+    detail: '/command-center-4.jpg'
+  },
   'medical-billing': {
     banner: '/home-hero-5.jpg',
     detail: '/command-center-3.jpg'

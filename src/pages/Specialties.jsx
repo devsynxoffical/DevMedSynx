@@ -73,7 +73,7 @@ export default function Specialties() {
   return (
     <main className="bg-[#f7f9fb] text-[#191c1e] min-h-screen antialiased">
       <Seo
-        title="Specialties | DevMedSynx Medical Billing"
+        title="Specialty Medical Billing for 23 Specialties | DevMedSynx"
         description="DevMedSynx provides specialty medical billing and coding for cardiology, orthopedics, pediatrics, mental health, radiology, dermatology, and 17 more practice types."
         path="/specialties"
         jsonLd={jsonLd}
@@ -86,7 +86,7 @@ export default function Specialties() {
               Specialties
             </p>
             <h1 className="text-[34px] leading-10 md:text-[48px] md:leading-[56px] font-semibold tracking-tight text-[#00236f] mb-4">
-              Coded for{' '}
+              <span className="sr-only">Specialty medical billing and coding: </span>Coded for{' '}
               <span className="inline-block min-w-[13ch] text-[#1e3a8a]">
                 <AnimatePresence mode="wait" initial={false}>
                   <motion.span

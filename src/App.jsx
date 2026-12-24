@@ -11,6 +11,8 @@ import SpecialtiesPage from './pages/Specialties';
 import SpecialtyDetail from './pages/SpecialtyDetail';
 import ServicesPage from './pages/Services';
 import ServiceDetail from './pages/ServiceDetail';
+import NotFound from './pages/NotFound';
+import { rememberAttribution } from './lib/lead';
 
 function ScrollManager() {
   const { pathname, hash } = useLocation();
@@ -27,7 +29,8 @@ function ScrollManager() {
   return null;
 }
 
-function AppShell() {
+export function AppShell() {
+  useEffect(() => { rememberAttribution(); }, []);
   return (
     <>
       <ScrollManager />
@@ -42,6 +45,7 @@ function AppShell() {
         <Route path="/blog" element={<Blog />} />
         <Route path="/blog/:slug" element={<BlogPost />} />
         <Route path="/contact" element={<Contact />} />
+        <Route path="*" element={<NotFound />} />
       </Routes>
       <Footer />
     </>

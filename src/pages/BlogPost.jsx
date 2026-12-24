@@ -47,25 +47,44 @@ export default function BlogPost() {
   const prevPost = index > 0 ? posts[index - 1] : null;
   const nextPost = index >= 0 && index < posts.length - 1 ? posts[index + 1] : null;
 
+  const postUrl = `https://devmedsynx.com/blog/${post.slug}`;
   const jsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'BlogPosting',
-    headline: post.title,
-    description: post.description,
-    datePublished: post.date,
-    image: post.image,
-    author: { '@type': 'Organization', name: 'DevMedSynx' },
-    publisher: { '@type': 'Organization', name: 'DevMedSynx', url: 'https://devmedsynx.com' },
-    mainEntityOfPage: `https://devmedsynx.com/blog/${post.slug}`,
+    '@graph': [
+      {
+        '@type': 'BlogPosting',
+        headline: post.title,
+        description: post.description,
+        datePublished: post.date,
+        dateModified: post.updated || post.date,
+        image: `https://devmedsynx.com${post.image}`,
+        articleSection: post.category,
+        inLanguage: 'en-US',
+        author: { '@id': 'https://devmedsynx.com/#org' },
+        publisher: { '@id': 'https://devmedsynx.com/#org' },
+        mainEntityOfPage: postUrl,
+        url: postUrl,
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://devmedsynx.com/' },
+          { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://devmedsynx.com/blog' },
+          { '@type': 'ListItem', position: 3, name: post.cardTitle, item: postUrl },
+        ],
+      },
+    ],
   };
 
   return (
     <main key={post.slug} className="bg-[#f7f9fb] text-[#191c1e] min-h-screen antialiased">
       <Seo
-        title={`${post.cardTitle}`}
+        title={post.cardTitle.includes('DevMedSynx') ? post.cardTitle : `${post.cardTitle} | DevMedSynx`}
         description={post.description}
         path={`/blog/${post.slug}`}
         jsonLd={jsonLd}
+        image={`https://devmedsynx.com${post.image}`}
+        type="article"
       />
 
       <div className="fixed top-16 left-0 right-0 z-40 h-[3px] bg-[#c5c5d3]/40">

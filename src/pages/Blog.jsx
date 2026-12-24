@@ -2,6 +2,7 @@ import React, { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Mail, Search, Shield } from 'lucide-react';
 import Seo from '../components/Seo';
+import { submitLead } from '../lib/lead';
 import { categories, posts } from '../data/posts';
 
 const jsonLd = {
@@ -52,16 +53,20 @@ export default function Blog() {
     });
   }, [query, activeCategory]);
 
+  const [subError, setSubError] = useState('');
   const handleSubscribe = (e) => {
     e.preventDefault();
-    setSubscribed(true);
+    setSubError('');
+    submitLead({ type: 'newsletter', email })
+      .then(() => setSubscribed(true))
+      .catch((err) => setSubError(err.message));
   };
 
   return (
     <main className="bg-[#f7f9fb] text-[#191c1e] min-h-screen flex flex-col antialiased">
       <Seo
-        title="DevMedSynx Blog"
-        description="Expert insights, regulatory updates, and strategic guidance to optimize your healthcare facility's financial health."
+        title="Medical Billing Blog: RCM Guides & Denial Fixes | DevMedSynx"
+        description="Practical medical billing guides: denial fixes, billing vs coding, in-house vs outsourced costs and revenue cycle tips for US practices."
         path="/blog"
         jsonLd={jsonLd}
       />
@@ -204,6 +209,7 @@ export default function Blog() {
                 >
                   Subscribe
                 </button>
+                {subError && <p role="alert" className="text-[13px] text-red-700">{subError}</p>}
               </form>
             )}
             </div>

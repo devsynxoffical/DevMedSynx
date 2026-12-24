@@ -6,6 +6,7 @@ import {
   Building2, User, Lock, ClipboardList, Search, FileCheck2,
 } from 'lucide-react';
 import Seo from '../components/Seo';
+import { submitLead } from '../lib/lead';
 import { specialties as specialtyDirectory } from '../data/specialties';
 
 const STATES = [
@@ -69,25 +70,6 @@ const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
     {
-      '@type': 'MedicalBusiness',
-      '@id': 'https://devmedsynx.com/#org',
-      name: 'DevMedSynx',
-      url: 'https://devmedsynx.com',
-      email: 'info@devmedsynx.com',
-      telephone: '+1-386-456-4019',
-      description: 'HIPAA-compliant medical billing, coding, and revenue cycle management company serving practices nationwide from Austin, Texas.',
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: '1200 Healthcare Plaza',
-        addressLocality: 'Austin',
-        addressRegion: 'TX',
-        postalCode: '78701',
-        addressCountry: 'US',
-      },
-      areaServed: 'US',
-      knowsAbout: ['Medical billing', 'Revenue cycle management', 'Medical coding', 'Denial management', 'Provider credentialing'],
-    },
-    {
       '@type': 'ContactPage',
       '@id': 'https://devmedsynx.com/contact#page',
       url: 'https://devmedsynx.com/contact',
@@ -119,6 +101,9 @@ const fadeUp = {
 
 export default function Contact() {
   const [sent, setSent] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [sendError, setSendError] = useState('');
+  const [trap, setTrap] = useState('');
   const [specialtyError, setSpecialtyError] = useState(false);
   const [stateError, setStateError] = useState(false);
   const [form, setForm] = useState({
@@ -139,14 +124,19 @@ export default function Contact() {
     setSpecialtyError(missingSpecialty);
     setStateError(missingState);
     if (missingSpecialty || missingState) return;
-    setSent(true);
+    setSending(true);
+    setSendError('');
+    submitLead({ type: 'audit', ...form, website: trap })
+      .then(() => setSent(true))
+      .catch((err) => setSendError(err.message))
+      .finally(() => setSending(false));
   };
 
   return (
     <main className="bg-[#f7f9fb] text-[#191c1e] min-h-screen flex flex-col antialiased">
       <Seo
-        title="Contact Us - DevMedSynx"
-        description="Request a free revenue cycle audit from DevMedSynx. HIPAA-compliant medical billing, AAPC/AHIMA coding, denial management, and AR acceleration for practices nationwide. Call +1 (386) 456-4019."
+        title="Free Medical Billing Audit | Contact DevMedSynx"
+        description="Request a free medical billing audit. A revenue specialist replies within one business day. HIPAA compliant. Call +1 (386) 456-4019 or send the form."
         path="/contact"
         jsonLd={jsonLd}
       />
@@ -451,11 +441,25 @@ export default function Contact() {
                     </div>
 
                     <div>
+                      <input
+                        type="text"
+                        name="website"
+                        value={trap}
+                        onChange={(e) => setTrap(e.target.value)}
+                        tabIndex={-1}
+                        autoComplete="off"
+                        aria-hidden="true"
+                        className="hidden"
+                      />
+                      {sendError && (
+                        <p role="alert" className="mb-3 text-sm text-red-700 text-center">{sendError}</p>
+                      )}
                       <button
-                        className="w-full inline-flex items-center justify-center gap-2 bg-[#1e3a8a] text-white font-semibold text-sm py-3.5 rounded-lg btn-glow transition-all hover:opacity-90"
+                        className="w-full inline-flex items-center justify-center gap-2 bg-[#1e3a8a] text-white font-semibold text-sm py-3.5 rounded-lg btn-glow transition-all hover:opacity-90 disabled:opacity-60"
                         type="submit"
+                        disabled={sending}
                       >
-                        Submit audit request <ArrowRight size={16} />
+                        {sending ? 'Sending...' : <>Submit audit request <ArrowRight size={16} /></>}
                       </button>
                       <div className="mt-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-[12px] text-[#757682]">
                         <span className="inline-flex items-center gap-1.5">

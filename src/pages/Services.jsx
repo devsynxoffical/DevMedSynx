@@ -45,7 +45,7 @@ export default function Services() {
   return (
     <main className="bg-[#f7f9fb] text-[#191c1e] min-h-screen antialiased">
       <Seo
-        title="Services | DevMedSynx Medical Billing"
+        title="Medical Billing & RCM Services | DevMedSynx"
         description="DevMedSynx provides medical billing, coding, payment posting, credentialing, virtual medical staffing, and healthcare SEO for specialty practices."
         path="/services"
         jsonLd={jsonLd}

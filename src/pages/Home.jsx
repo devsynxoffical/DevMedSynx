@@ -198,6 +198,28 @@ const faqs = [
   },
 ];
 
+const homeJsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebPage',
+      '@id': 'https://devmedsynx.com/#webpage',
+      url: 'https://devmedsynx.com/',
+      name: 'Medical Billing Services & RCM Company | DevMedSynx',
+      isPartOf: { '@id': 'https://devmedsynx.com/#website' },
+      about: { '@id': 'https://devmedsynx.com/#org' },
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: faqs.map((item) => ({
+        '@type': 'Question',
+        name: item.q,
+        acceptedAnswer: { '@type': 'Answer', text: item.a },
+      })),
+    },
+  ],
+};
+
 export default function Home() {
   const [openFaq, setOpenFaq] = useState(-1);
   const [specIndex, setSpecIndex] = useState(0);
@@ -217,9 +239,10 @@ export default function Home() {
   return (
     <main className="bg-white text-gray-600 antialiased font-sans pb-10">
       <Seo
-        title="DevMedSynx | Medical Billing & Revenue Cycle"
-        description="DevMedSynx transforms complex medical billing into a seamless, high-performance engine."
+        title="Medical Billing Services & RCM Company | DevMedSynx"
+        description="Outsourced medical billing, coding, denial management and credentialing for US specialty practices. 99.2% clean claim target. Get a free billing audit."
         path="/"
+        jsonLd={homeJsonLd}
       />
 
       {/* HERO SECTION */}
@@ -238,7 +261,7 @@ export default function Home() {
               PRECISION REVENUE ENGINE
             </span>
             <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight mb-6">
-              Intelligent Billing.<br />Uncompromising Results.
+              Medical Billing Services.<br />Uncompromising Results.
             </h1>
             <p className="text-gray-300 text-base mb-8 max-w-lg leading-relaxed">
               We eliminate friction from your revenue cycle. Experience industry-leading clean claim rates and transparent analytics engineered for high-growth medical practices.

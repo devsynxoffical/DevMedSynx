@@ -115,11 +115,7 @@ const jsonLd = {
   name: 'About DevMedSynx',
   url: 'https://devmedsynx.com/about',
   description: 'DevMedSynx is a healthcare revenue operations engine built to help modern practices operate with clarity, efficiency, and clinical confidence.',
-  mainEntity: {
-    '@type': 'MedicalOrganization',
-    name: 'DevMedSynx',
-    url: 'https://devmedsynx.com',
-  },
+  mainEntity: { '@id': 'https://devmedsynx.com/#org' },
 };
 
 export default function About() {
@@ -127,7 +123,7 @@ export default function About() {
     <main className="bg-[#f7f9fb] text-[#191c1e] min-h-screen antialiased">
       <Seo
         title="About DevMedSynx | Healthcare Revenue Operations"
-        description="DevMedSynx is a healthcare revenue operations engine built to help modern practices operate with clarity, efficiency, and clinical confidence. HIPAA compliant RCM from Austin, nationwide."
+        description="DevMedSynx is a HIPAA compliant medical billing and revenue cycle management company helping US specialty practices get paid faster with fewer denials."
         path="/about"
         jsonLd={jsonLd}
       />

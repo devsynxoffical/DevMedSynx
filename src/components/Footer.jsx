@@ -7,7 +7,7 @@ import { featuredSpecialties } from '../data/specialties';
 const socials = [
   {
     name: 'Facebook',
-    href: 'https://www.facebook.com/',
+    href: 'https://www.facebook.com/devmedsynx/',
     icon: (
       <svg viewBox="0 0 24 24" className="w-[18px] h-[18px]" fill="currentColor" aria-hidden="true">
         <path d="M22 12.07C22 6.5 17.52 2 12 2S2 6.5 2 12.07c0 5.02 3.66 9.18 8.44 9.93v-7.03H7.9v-2.9h2.54V9.84c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.44 2.9h-2.34V22c4.78-.75 8.43-4.91 8.43-9.93z" />
@@ -25,7 +25,7 @@ const socials = [
   },
   {
     name: 'Instagram',
-    href: 'https://www.instagram.com/',
+    href: 'https://www.instagram.com/devmedsynx/',
     icon: (
       <svg viewBox="0 0 24 24" className="w-[18px] h-[18px]" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
         <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
@@ -36,7 +36,7 @@ const socials = [
   },
   {
     name: 'LinkedIn',
-    href: 'https://www.linkedin.com/',
+    href: 'https://www.linkedin.com/company/devmedsynx',
     icon: (
       <svg viewBox="0 0 24 24" className="w-[18px] h-[18px]" fill="currentColor" aria-hidden="true">
         <path d="M6.94 8.5H3.75V20h3.19V8.5zM5.34 3C4.22 3 3.3 3.92 3.3 5.04c0 1.1.9 2.02 2.04 2.02 1.13 0 2.04-.92 2.04-2.02C7.38 3.92 6.47 3 5.34 3zM20.25 20h-3.18v-5.6c0-1.33-.02-3.05-1.86-3.05-1.86 0-2.15 1.45-2.15 2.95V20H9.88V8.5h3.05v1.57h.04c.43-.81 1.47-1.66 3.02-1.66 3.23 0 3.82 2.13 3.82 4.9V20z" />

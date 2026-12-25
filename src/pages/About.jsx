@@ -37,10 +37,10 @@ const staggerFast = {
 const view = { once: true, amount: 0.22, margin: '0px 0px -48px 0px' };
 
 const team = [
-  { src: '/team-1.jpg', alt: 'Physician revenue advisor', role: 'Revenue advisor' },
-  { src: '/team-2.jpg', alt: 'Medical coding specialist', role: 'Certified coder' },
-  { src: '/team-3.jpg', alt: 'Clinical operations lead', role: 'Clinical ops' },
-  { src: '/team-4.jpg', alt: 'Denial analyst', role: 'Denial analyst' },
+  { src: '/team-1.webp', alt: 'Physician revenue advisor', role: 'Revenue advisor' },
+  { src: '/team-2.webp', alt: 'Medical coding specialist', role: 'Certified coder' },
+  { src: '/team-3.webp', alt: 'Clinical operations lead', role: 'Clinical ops' },
+  { src: '/team-4.webp', alt: 'Denial analyst', role: 'Denial analyst' },
 ];
 
 const ticker = [
@@ -153,7 +153,7 @@ export default function About() {
             <motion.div variants={fadeUp} className="flex items-center gap-3 mb-8">
               <div className="flex -space-x-3">
                 {team.map((m) => (
-                  <img
+                  <img loading="lazy" decoding="async"
                     key={m.alt}
                     src={m.src}
                     alt=""
@@ -186,22 +186,22 @@ export default function About() {
             className="lg:col-span-7 relative h-[340px] md:h-[460px]"
           >
             <div className="absolute inset-y-0 right-0 left-10 md:left-16 rounded-xl overflow-hidden border border-white/10">
-              <img
-                src="/about/hero-office.png"
+              <img loading="eager" fetchPriority="high" decoding="async"
+                src="/about/hero-office.webp"
                 alt="Clinician reviewing charts at a billing workstation"
                 className="w-full h-full object-cover object-[center_20%]"
               />
             </div>
             <div className="absolute left-0 bottom-4 w-[46%] h-[52%] rounded-xl overflow-hidden border-[5px] border-[#00236f] shadow-2xl hidden sm:block">
-              <img
-                src="/about/hero-stethoscope.png"
+              <img loading="lazy" decoding="async"
+                src="/about/hero-stethoscope.webp"
                 alt="Stethoscope on a medical form beside a laptop"
                 className="w-full h-full object-cover object-center"
               />
             </div>
             <div className="absolute top-3 right-3 w-[88px] h-[88px] md:w-[112px] md:h-[112px] rounded-full overflow-hidden border-[4px] border-white shadow-2xl">
-              <img
-                src="/about/hero-stethoscope.png"
+              <img loading="lazy" decoding="async"
+                src="/about/hero-stethoscope.webp"
                 alt=""
                 className="w-full h-full object-cover object-[18%_42%]"
               />
@@ -500,8 +500,8 @@ export default function About() {
             variants={fadeScale}
             className="lg:col-span-6 rounded-xl overflow-hidden border border-[#c5c5d3]/40 h-[300px] md:h-[380px]"
           >
-            <img
-              src="/about/impact-billing.png"
+            <img loading="lazy" decoding="async"
+              src="/about/impact-billing.webp"
               alt="Specialist calculating claims and documenting billing work"
               className="w-full h-full object-cover object-center"
             />

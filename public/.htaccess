@@ -1,3 +1,6 @@
+AddType image/webp .webp
+AddType application/manifest+json .webmanifest
+
 # devmedsynx.com: pre-rendered React site on Apache/LiteSpeed (cPanel)
 Options -Indexes
 DirectorySlash Off

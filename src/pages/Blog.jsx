@@ -104,7 +104,7 @@ export default function Blog() {
                 className="bg-white rounded-xl border border-[#c5c5d3]/30 overflow-hidden ambient-shadow hover-lift flex flex-col"
               >
                 <Link to={`/blog/${post.slug}`} className="block h-36 overflow-hidden">
-                  <img src={post.image} alt={post.imageAlt} className="w-full h-full object-cover" />
+                  <img loading="lazy" decoding="async" src={post.image} alt={post.imageAlt} className="w-full h-full object-cover" />
                 </Link>
                 <div className="p-4 flex flex-col flex-1">
                   <span className={`${post.tagClass} self-start px-2 py-0.5 rounded text-[11px] leading-4 font-medium uppercase tracking-wider mb-2`}>
@@ -217,7 +217,7 @@ export default function Blog() {
 
           <div className="blog-side-shadow">
           <div className="blog-side-panel relative overflow-hidden min-h-[240px] p-6 text-white flex flex-col justify-end">
-            <img
+            <img loading="lazy" decoding="async"
               src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1200&auto=format&fit=crop"
               alt=""
               className="absolute inset-0 w-full h-full object-cover"

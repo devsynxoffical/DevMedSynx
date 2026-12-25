@@ -45,7 +45,7 @@ export default function Navbar() {
     <nav className="fixed w-full z-50 bg-white border-b border-[#c5c5d3]/30 h-16">
       <div className="mx-auto px-4 md:px-10 h-16 max-w-[1440px] flex justify-between items-center">
         <Link to="/" className="flex items-center shrink-0">
-          <img src="/logo.png" alt="DevMedSynx" className="h-16 w-auto object-contain scale-[1.5] origin-left" />
+          <img loading="eager" fetchPriority="high" decoding="async" src="/logo.webp" alt="DevMedSynx" className="h-16 w-auto object-contain scale-[1.5] origin-left" />
         </Link>
 
         <div className="hidden lg:flex items-center gap-2 text-[15px] font-semibold h-full">

@@ -195,7 +195,7 @@ export default function Contact() {
             className="lg:col-span-6 relative"
           >
             <div className="relative rounded-xl overflow-hidden border border-[#c5c5d3]/30 ambient-shadow">
-              <img
+              <img loading="eager" fetchPriority="high" decoding="async"
                 src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=1400&auto=format&fit=crop"
                 alt="Physician reviewing clinical records with the care team"
                 className="w-full h-[280px] md:h-[380px] object-cover"
@@ -232,7 +232,7 @@ export default function Contact() {
         >
           <div className="bg-white rounded-xl border border-[#c5c5d3]/40 overflow-hidden ambient-shadow">
             <div className="relative h-[148px] md:h-[168px]">
-              <img
+              <img loading="lazy" decoding="async"
                 src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?q=80&w=1400&auto=format&fit=crop"
                 alt="Physician consulting with a patient in clinic"
                 className="absolute inset-0 w-full h-full object-cover object-[center_20%]"

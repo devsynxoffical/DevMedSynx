@@ -47,7 +47,7 @@ export default function Services() {
     <main className="bg-[#f7f9fb] text-[#191c1e] min-h-screen antialiased">
       <Seo
         title="Medical Billing & RCM Services | DevMedSynx"
-        description="DevMedSynx provides medical billing, coding, payment posting, credentialing, virtual medical staffing, and healthcare SEO for specialty practices."
+        description="DevMedSynx provides medical billing, revenue cycle management, coding, payment posting, credentialing, virtual medical staffing and healthcare SEO for specialty practices."
         path="/services"
         jsonLd={jsonLd}
       />
@@ -95,8 +95,8 @@ export default function Services() {
             <div className="absolute inset-0 bg-[#00236f]/5 rounded-[2rem] blur-3xl transform translate-x-4 translate-y-4"></div>
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-gradient-to-tr from-[#1e3a8a]/20 to-[#22d3ee]/20 rounded-full blur-[80px] -z-10 animate-pulse"></div>
             <div className="relative rounded-[2rem] overflow-hidden border-4 border-white shadow-2xl transform hover:scale-[1.02] transition-transform duration-500 hover:shadow-blue-900/20">
-              <img
-                src="/services-hero.jpg"
+              <img loading="eager" fetchPriority="high" decoding="async"
+                src="/services-hero.webp"
                 alt="Medical billing and healthcare professionals collaborating"
                 className="w-full h-auto object-cover hover:scale-105 transition-transform duration-700"
               />

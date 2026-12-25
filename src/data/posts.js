@@ -9,7 +9,7 @@ export const posts = [
     date: '2023-10-24',
     dateLabel: 'Oct 24, 2023',
     readTime: '8 min read',
-    image: '/blog-img-1.jpg',
+    image: '/blog-img-1.webp',
     imageAlt: 'Practice administrator reviewing billing reports with a physician',
     description: 'Compare the true cost of in-house vs. outsourced medical billing, including staffing, technology, denials, and cash-flow impact for specialty practices.',
     sections: [
@@ -59,7 +59,7 @@ export const posts = [
     date: '2023-10-22',
     dateLabel: 'Oct 22, 2023',
     readTime: '9 min read',
-    image: '/blog-img-2.jpg',
+    image: '/blog-img-2.webp',
     imageAlt: 'Clinician completing encounter documentation after a patient visit',
     description: 'A practice-leader guide to medical billing: the claim lifecycle from encounter to payment, common revenue leaks, and how RCM teams close them.',
     sections: [
@@ -140,7 +140,7 @@ export const posts = [
     date: '2023-10-20',
     dateLabel: 'Oct 20, 2023',
     readTime: '8 min read',
-    image: '/blog-img-3.jpg',
+    image: '/blog-img-3.webp',
     imageAlt: 'Medical coder reviewing clinical documentation and code sets',
     description: 'How medical billing and medical coding differ, where the workflows meet, and why both roles matter for revenue and compliance.',
     sections: [
@@ -207,7 +207,7 @@ export const posts = [
     date: '2023-10-12',
     dateLabel: 'Oct 12, 2023',
     readTime: '9 min read',
-    image: '/blog-img-4.jpg',
+    image: '/blog-img-4.webp',
     imageAlt: 'Revenue cycle team reviewing denied claims on a dashboard',
     description: 'The most common medical claim denial reasons and the operational fixes that stop them from repeating: eligibility, coding, timely filing, and more.',
     sections: [

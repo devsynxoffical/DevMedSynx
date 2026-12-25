@@ -68,20 +68,20 @@ const steps = [
     n: '01',
     title: 'Smart Integration',
     desc: 'Seamlessly capture every encounter from your EHR with automated scrubbing and rule-based validation.',
-    img: '/about/doctor-hero.jpg',
+    img: '/about/doctor-hero.webp',
     pos: 'object-[50%_10%]'
   },
   {
     n: '02',
     title: 'Expert Execution',
     desc: 'Our certified billers handle the heavy lifting—edits, attachments, and payer follow-ups—within 24-48 hours.',
-    img: '/team-2.jpg'
+    img: '/team-2.webp'
   },
   {
     n: '03',
     title: 'Real-time Growth',
     desc: "Monitor your practice's health with interactive dashboards that turn raw data into actionable revenue strategies.",
-    img: '/team-3.jpg'
+    img: '/team-3.webp'
   }
 ];
 
@@ -139,19 +139,19 @@ const quotes = [
     q: 'DevMedSynx tightened our cardiology edits and appeals—we finally see why claims stall, not just that they aged.',
     n: 'Priya N.',
     p: 'Hillcrest Cardiology — TX',
-    img: '/team-1.jpg'
+    img: '/team-1.webp'
   },
   {
     q: 'Our denial rate dropped dramatically once auth renewals lived in the same system as billing.',
     n: 'Marcus L.',
     p: 'Lakeside Behavioral Health — NY',
-    img: '/team-2.jpg'
+    img: '/team-2.webp'
   },
   {
     q: 'Weekly KPIs are board-ready. The team treats AR like a product, not a backlog.',
     n: 'Elena R.',
     p: 'BrightSprout Pediatrics — FL',
-    img: '/team-3.jpg'
+    img: '/team-3.webp'
   },
 ];
 
@@ -256,10 +256,10 @@ export default function Home() {
       {/* HERO SECTION */}
       <section className="relative bg-[#00236f] text-white pt-32 pb-32 overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <img 
+          <img loading="lazy" decoding="async" 
             alt="Medical team" 
             className="w-full h-full object-cover opacity-40 mix-blend-overlay" 
-            src="/specialties-hero.jpg" 
+            src="/specialties-hero.webp" 
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[#00236f] via-[#00236f]/80 to-transparent"></div>
         </div>
@@ -290,7 +290,7 @@ export default function Home() {
           </div>
           <div className="md:w-1/2 mt-10 md:mt-0 relative hidden md:block">
             <div className="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white/10">
-              <img alt="Practice operations" className="w-full h-[400px] object-cover" src="/home-hero-5.jpg" />
+              <img loading="lazy" decoding="async" alt="Practice operations" className="w-full h-[400px] object-cover" src="/home-hero-5.webp" />
             </div>
           </div>
         </div>
@@ -357,7 +357,7 @@ export default function Home() {
               {steps.map((step, i) => (
                 <div key={i} className="text-center group bg-white">
                   <div className="relative w-32 h-32 mx-auto mb-8 rounded-full p-2 bg-white shadow-xl transition-transform duration-300 group-hover:scale-110">
-                    <img alt={step.title} className={`w-full h-full object-cover rounded-full ${step.pos || 'object-center'}`} src={step.img} />
+                    <img loading="lazy" decoding="async" alt={step.title} className={`w-full h-full object-cover rounded-full ${step.pos || 'object-center'}`} src={step.img} />
                     <div className="absolute -top-2 -left-2 bg-[#1e3a8a] text-white w-10 h-10 rounded-full flex items-center justify-center font-bold shadow-lg">
                       {step.n}
                     </div>
@@ -526,7 +526,7 @@ export default function Home() {
               </div>
             </div>
             <div className="lg:w-7/12 sticky top-32 mb-24 lg:mb-0">
-              <img src="/command-center-3.jpg" alt="Dashboard" className="w-full max-h-[70vh] rounded-2xl shadow-2xl object-cover" />
+              <img loading="lazy" decoding="async" src="/command-center-3.webp" alt="Dashboard" className="w-full max-h-[70vh] rounded-2xl shadow-2xl object-cover" />
             </div>
           </div>
         </div>
@@ -585,7 +585,7 @@ export default function Home() {
                 </div>
                 <p className="text-gray-200 text-base italic mb-8 leading-relaxed">"{quote.q}"</p>
                 <div className="flex items-center gap-4 mt-auto">
-                  <img alt={quote.n} className="w-14 h-14 rounded-full object-cover border-2 border-white/30" src={quote.img} />
+                  <img loading="lazy" decoding="async" alt={quote.n} className="w-14 h-14 rounded-full object-cover border-2 border-white/30" src={quote.img} />
                   <div>
                     <h4 className="font-bold text-white text-sm">{quote.n}</h4>
                     <p className="text-gray-400 text-xs font-semibold mt-1">{quote.p}</p>

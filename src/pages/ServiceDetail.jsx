@@ -27,36 +27,36 @@ const icons = {
 
 const serviceImages = {
   'revenue-cycle-management': {
-    banner: '/command-center.jpg',
-    detail: '/command-center-4.jpg'
+    banner: '/command-center.webp',
+    detail: '/command-center-4.webp'
   },
   'medical-billing': {
-    banner: '/home-hero-5.jpg',
-    detail: '/command-center-3.jpg'
+    banner: '/home-hero-5.webp',
+    detail: '/command-center-3.webp'
   },
   'virtual-medical-assistant': {
-    banner: '/vma-banner.jpg',
-    detail: '/vma-detail.jpg'
+    banner: '/vma-banner.webp',
+    detail: '/vma-detail.webp'
   },
   'medical-coding': {
-    banner: '/coding-banner.jpg',
+    banner: '/coding-banner.webp',
     detail: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?q=80&w=800'
   },
   'payment-posting': {
-    banner: '/services-hero.jpg',
+    banner: '/services-hero.webp',
     detail: 'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?q=80&w=800'
   },
   'virtual-receptionist': {
-    banner: '/receptionist-banner.jpg',
-    detail: '/receptionist-detail.jpg'
+    banner: '/receptionist-banner.webp',
+    detail: '/receptionist-detail.webp'
   },
   'healthcare-seo': {
     banner: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200',
     detail: 'https://images.unsplash.com/photo-1434030216411-0b793f4b4173?q=80&w=800'
   },
   'credentialing': {
-    banner: '/credentialing-banner.jpg',
-    detail: '/credentialing-detail.jpg'
+    banner: '/credentialing-banner.webp',
+    detail: '/credentialing-detail.webp'
   }
 };
 
@@ -248,7 +248,7 @@ export default function ServiceDetail() {
 
           <article className="lg:col-span-8">
             <div className="svc-article-visual rounded-2xl overflow-hidden mb-10 shadow-md">
-              <img 
+              <img loading="eager" fetchPriority="high" decoding="async" 
                 src={serviceImages[service.slug]?.banner || 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1200'} 
                 alt={service.name} 
                 className="w-full h-[400px] object-cover" 
@@ -292,7 +292,7 @@ export default function ServiceDetail() {
               <p className="text-[#515f74] text-[15px] leading-relaxed mb-8">{service.audienceLede}</p>
               <div className="grid md:grid-cols-2 gap-8 items-start">
                 <div>
-                  <img 
+                  <img loading="lazy" decoding="async" 
                     src={serviceImages[service.slug]?.detail || 'https://images.unsplash.com/photo-1576091160399-11cbbe989951?q=80&w=800'} 
                     alt="Process detail" 
                     className="w-full h-[360px] object-cover rounded-2xl shadow-md border border-gray-100"

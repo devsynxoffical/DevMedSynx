@@ -52,14 +52,14 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 lg:gap-8 mb-12">
           <div className="lg:col-span-4">
             <Link to="/" className="inline-flex items-center mb-4 h-12 w-56 overflow-hidden">
-              <img src="/logo-full.png" alt="DevMedSynx" className="h-12 w-56 object-cover object-left" />
+              <img loading="lazy" decoding="async" src="/logo-full.webp" alt="DevMedSynx" className="h-12 w-56 object-cover object-left" />
             </Link>
             <p className="text-[#334155] text-sm leading-relaxed mb-6 pr-4">
               Transforming healthcare revenue cycles through precision, technology, and industry-leading expertise. HIPAA-compliant and nationwide.
             </p>
             <div className="flex flex-wrap items-center gap-3 mb-5">
-              <img
-                src="/hipaa-badge.png"
+              <img loading="lazy" decoding="async"
+                src="/hipaa-badge.webp"
                 alt="HIPAA Compliant"
                 className="h-12 w-auto object-contain"
               />
@@ -69,8 +69,8 @@ export default function Footer() {
                 rel="noopener noreferrer"
                 className="inline-block"
               >
-                <img
-                  src="/bbb-accredited.png"
+                <img loading="lazy" decoding="async"
+                  src="/bbb-accredited.webp"
                   alt="BBB Accredited Business"
                   className="h-12 w-auto rounded-md shadow-sm"
                 />

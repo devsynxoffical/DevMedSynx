@@ -4,7 +4,7 @@ export default function ServicesHeroScene() {
   return (
     <div className="svc-hero-scene">
       <div className="svc-blob-bg" aria-hidden="true" />
-      <img
+      <img loading="eager" fetchPriority="high" decoding="async"
         className="svc-lottie-art"
         src="/lottie/medical-care.svg"
         alt=""

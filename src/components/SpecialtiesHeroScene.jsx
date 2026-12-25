@@ -15,8 +15,8 @@ export default function SpecialtiesHeroScene({ Icon = Activity, name = 'Cardiolo
 
   return (
     <div className="relative w-full h-[400px] md:h-[480px] rounded-[2rem] overflow-hidden border-4 border-white shadow-2xl transform hover:scale-[1.02] transition-transform duration-500 hover:shadow-blue-900/20">
-      <img
-        src="/specialties-hero.jpg"
+      <img loading="eager" fetchPriority="high" decoding="async"
+        src="/specialties-hero.webp"
         alt="Team of specialized medical professionals"
         className="w-full h-full object-cover"
       />

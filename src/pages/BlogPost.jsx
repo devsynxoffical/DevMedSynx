@@ -95,7 +95,7 @@ export default function BlogPost() {
       </div>
 
       <section className="relative min-h-[420px] md:min-h-[520px] flex items-end overflow-hidden">
-        <img
+        <img loading="eager" fetchPriority="high" decoding="async"
           src={post.image}
           alt={post.imageAlt}
           className="absolute inset-0 w-full h-full object-cover"
@@ -254,7 +254,7 @@ export default function BlogPost() {
                       to={`/blog/${item.slug}`}
                       className="group flex gap-3 rounded-lg p-2 -mx-2 hover:bg-[#eff6ff] transition-colors"
                     >
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={item.image}
                         alt=""
                         className="w-[88px] h-[64px] rounded-lg object-cover shrink-0 border border-[#c5c5d3]/30"

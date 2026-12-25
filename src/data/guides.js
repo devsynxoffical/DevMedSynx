@@ -418,4 +418,326 @@ export const specialtyGuides = {
       },
     ],
   },
+
+  'internal-medicine': {
+    title: 'Internal medicine billing services: E/M and chronic care',
+    sections: [
+      {
+        h: 'Getting office visit levels right',
+        p: [
+          'Internal medicine revenue rests on office E/M visits. Since 2021, levels 99202 to 99215 are chosen by medical decision making or total time on the date of service, not by history and exam bullets. Under-coding complex patients is as common as over-coding simple ones, and both cost money.',
+          'Medicare add-on code G2211 pays extra for visits that are part of ongoing care of a serious or complex condition. It is often missed.',
+        ],
+      },
+      {
+        h: 'Revenue internists often leave unbilled',
+        bullets: [
+          'Annual wellness visits (G0438, G0439) billed with a problem visit and modifier 25 when both are documented',
+          'Chronic care management (99490 and related codes) for patients with two or more chronic conditions',
+          'Transitional care management (99495, 99496) after a hospital discharge',
+          'Advance care planning (99497) during a visit',
+          'In-office labs, ECGs and screenings linked to the right diagnosis',
+        ],
+      },
+    ],
+  },
+  pediatrics: {
+    title: 'Pediatric billing services: well visits and vaccines',
+    sections: [
+      {
+        h: 'Preventive visits and sick visits',
+        p: [
+          'Well-child visits use preventive codes by age (99381 to 99385 new, 99391 to 99395 established). When a real problem is addressed in the same visit, a separate problem E/M can be billed with modifier 25 if the note supports it. Developmental and behavioral screenings (such as 96110 and 96127) are billed in addition.',
+        ],
+      },
+      {
+        h: 'Vaccine billing',
+        p: [
+          'Vaccine administration with physician or qualified provider counseling uses 90460 and 90461, billed per component. Without counseling, 90471 to 90474 apply. Vaccines from the Vaccines for Children program are billed for administration only, since the practice did not pay for the vaccine.',
+        ],
+      },
+      {
+        h: 'Common pediatric billing issues',
+        bullets: [
+          'Medicaid and CHIP plans with their own rules and managed care carve-outs',
+          'Newborn care codes (99460 to 99463) and coverage under the mother until the baby is enrolled',
+          'Wrong vaccine admin code for the number of components',
+          'Screenings and preventive services missing from the claim',
+        ],
+      },
+    ],
+  },
+  'nurse-practitioner': {
+    title: 'Nurse practitioner billing: NPI, incident-to and split visits',
+    sections: [
+      {
+        h: 'Billing under the NP\'s own NPI',
+        p: [
+          'Nurse practitioners can bill Medicare under their own NPI, paid at 85% of the physician fee schedule. Many commercial plans and Medicaid programs follow their own rates. Each NP must be credentialed and enrolled with every payer before their visits can be billed under their name.',
+        ],
+      },
+      {
+        h: 'Incident-to and split/shared visits',
+        p: [
+          'In the office, incident-to billing lets an NP follow-up visit be billed under the supervising physician at 100%, but only when the physician started the plan of care, is on site providing direct supervision, and the visit is not for a new problem. In hospitals and facilities, split/shared visits are billed by whoever performed the substantive portion, with modifier FS.',
+          'Incident-to rules are a common audit target. When the requirements are not met, the visit should be billed under the NP\'s NPI.',
+        ],
+      },
+    ],
+  },
+  'general-surgery': {
+    title: 'General surgery billing services: globals and modifiers',
+    sections: [
+      {
+        h: 'Global surgical periods',
+        p: [
+          'Most surgical codes carry a global period of 0, 10 or 90 days. Routine post-op visits during that time are included in the surgery payment. Work outside the global package can be billed, but only with the right modifier and documentation.',
+        ],
+      },
+      {
+        h: 'Modifiers general surgeons need',
+        bullets: [
+          '57: the visit where the decision for a major surgery was made',
+          '24: an unrelated E/M during the post-op period',
+          '58: a staged or planned related procedure during the global period',
+          '78: an unplanned return to the operating room for a complication',
+          '79: an unrelated procedure during the global period',
+          '51 and 59 or X modifiers: multiple and distinct procedures',
+          '80, 82 or AS: assistant at surgery',
+        ],
+      },
+    ],
+  },
+  'orthopedic-surgery': {
+    title: 'Orthopedic surgery billing: procedures, implants and globals',
+    sections: [
+      {
+        h: 'Where orthopedic surgery claims fail',
+        p: [
+          'Orthopedic surgery claims carry high dollar values and many details: laterality, multiple procedures in one session, arthroscopy codes that bundle under NCCI edits, fracture care with global periods, and implants. A missing RT, LT or 50 modifier is enough to deny a five-figure claim.',
+        ],
+      },
+      {
+        h: 'Key checks before submission',
+        bullets: [
+          'Prior authorization matched to the procedure performed, not only the one scheduled',
+          'Arthroscopic procedures checked against NCCI bundling edits',
+          'Laterality and bilateral modifiers on every line',
+          'Global period tracking for post-op visits and complications',
+          'Assistant surgeon and co-surgeon billing where payers allow it',
+        ],
+      },
+    ],
+  },
+  orthopedics: {
+    title: 'Orthopedic billing services for clinic care',
+    sections: [
+      {
+        h: 'Non-surgical orthopedic billing',
+        p: [
+          'Most orthopedic clinic revenue comes from office visits, in-office X-rays, joint injections, bracing and casting. Each has its own rules: injections (20610, 20611) depend on joint size and whether imaging guidance was used, drugs need J-code units, and in-office imaging must be billed as global or split into 26 and TC correctly.',
+        ],
+      },
+      {
+        h: 'Common orthopedic clinic denials',
+        bullets: [
+          'Hyaluronic acid injections without documented failed conservative therapy',
+          'Ultrasound guidance billed separately when the code already includes it',
+          'Braces (L-codes) without DME supplier enrollment or proper documentation',
+          'MRI and advanced imaging without prior authorization',
+          'Visits on the same day as an injection without modifier 25 support',
+        ],
+      },
+    ],
+  },
+  'plastic-surgery': {
+    title: 'Plastic surgery billing: cosmetic vs reconstructive',
+    sections: [
+      {
+        h: 'Medical necessity is the dividing line',
+        p: [
+          'Insurance covers reconstructive surgery that restores function or repairs damage from injury, disease or congenital defects. It does not cover cosmetic procedures. Procedures like breast reduction, blepharoplasty and panniculectomy can be either, so payers ask for prior authorization with photos, measurements and documented symptoms.',
+          'Federal law (the Women\'s Health and Cancer Rights Act) requires most group plans that cover mastectomy to cover breast reconstruction.',
+        ],
+      },
+      {
+        h: 'How plastic surgery practices protect revenue',
+        bullets: [
+          'Prior authorization packets with photos and payer criteria checked before scheduling',
+          'Clear separation of cosmetic and covered components on the same date',
+          'Self-pay pricing, deposits and payment collected before cosmetic procedures',
+          'Appeals with documentation when reconstructive cases are denied as cosmetic',
+        ],
+      },
+    ],
+  },
+  rheumatology: {
+    title: 'Rheumatology billing services: infusions and biologics',
+    sections: [
+      {
+        h: 'Why rheumatology billing is drug-heavy',
+        p: [
+          'Rheumatology practices that infuse biologics bill high-cost drugs under J-codes, with units calculated from the dose given and wastage reported. Most biologics require prior authorization and often step therapy, and authorizations expire, so tracking them by patient and drug is essential.',
+        ],
+      },
+      {
+        h: 'Common rheumatology billing checks',
+        bullets: [
+          'Infusion administration codes (initial, sequential, additional hours) in the right order',
+          'Drug units and JW or JZ wastage modifiers on every drug line',
+          'Authorization renewals tracked before the next infusion date',
+          'Diagnosis codes that meet each payer\'s drug policy',
+          'Joint injections and in-office labs billed alongside visits correctly',
+        ],
+      },
+    ],
+  },
+  'allergy-immunology': {
+    title: 'Allergy billing services: testing and immunotherapy',
+    sections: [
+      {
+        h: 'Allergy testing codes',
+        p: [
+          'Skin testing is billed per test: 95004 for percutaneous (scratch or prick) tests and 95024 for intradermal tests, with the number of tests as units. Payers set annual unit limits, so the count must match the documented test panel.',
+        ],
+      },
+      {
+        h: 'Immunotherapy billing',
+        bullets: [
+          '95115 and 95117: allergy shot administration, one or multiple injections',
+          '95165: preparation of antigen extract, billed per dose prepared',
+          'Units per vial and payer limits on doses per year',
+          'Visits on injection days billed only when a separate problem is addressed',
+          'Biologics for asthma and allergy with prior authorization and J-code units',
+        ],
+      },
+    ],
+  },
+  'pain-management': {
+    title: 'Pain management billing services: injections and LCDs',
+    sections: [
+      {
+        h: 'Why pain management claims get audited',
+        p: [
+          'Interventional pain procedures such as epidural steroid injections, facet joint injections and radiofrequency ablation are covered under Medicare LCDs with strict rules: documented pain scores, failed conservative care, diagnostic block results and frequency limits. Missing any of these leads to denials or recoupments.',
+        ],
+      },
+      {
+        h: 'Key pain management billing checks',
+        bullets: [
+          'Imaging guidance billed only when not already included in the procedure code',
+          'Levels and laterality matching the procedure note',
+          'Frequency limits for repeat injections and ablations',
+          'Prior authorization for procedures and spinal cord stimulator trials',
+          'Drug testing codes (80305 to 80307, G0480 to G0483) supported by the treatment plan',
+        ],
+      },
+    ],
+  },
+  'gynecology-obstetrics': {
+    title: 'OB GYN billing services: maternity and well-woman care',
+    sections: [
+      {
+        h: 'Global maternity billing',
+        p: [
+          'Routine obstetric care is billed as a global package: 59400 for vaginal delivery, 59510 for cesarean and 59610 or 59618 for VBAC attempts. The package includes antepartum visits, delivery and postpartum care. When a patient changes practices or insurance during pregnancy, the package is split into antepartum, delivery and postpartum codes instead.',
+        ],
+      },
+      {
+        h: 'Common OB GYN billing issues',
+        bullets: [
+          'High-risk visits and complications billed outside the global package without support',
+          'Obstetric ultrasounds (76801, 76805, 76811) with the right diagnosis and trimester',
+          'Well-woman preventive visits combined with problem visits using modifier 25',
+          'Contraceptive device insertion billed with the device supply code',
+          'Patient changing insurance mid-pregnancy',
+        ],
+      },
+    ],
+  },
+  'reproductive-endocrinology': {
+    title: 'Fertility billing services: coverage and self-pay',
+    sections: [
+      {
+        h: 'Insurance coverage varies by state and plan',
+        p: [
+          'Some states require certain plans to cover infertility diagnosis or treatment, while many plans exclude IVF. Diagnostic workups, monitoring and some medications may be covered even when IVF itself is not. Verifying benefits for each stage before treatment starts prevents surprise bills.',
+        ],
+      },
+      {
+        h: 'What a fertility billing team manages',
+        bullets: [
+          'Detailed benefit checks for diagnostic, IUI and IVF services',
+          'Self-pay packages, deposits and payment plans for non-covered cycles',
+          'Embryology and lab codes billed to the right party',
+          'Fertility benefit managers and specialty carve-out plans',
+          'Clear patient estimates before each cycle',
+        ],
+      },
+    ],
+  },
+  psychiatry: {
+    title: 'Psychiatry billing services: E/M with psychotherapy',
+    sections: [
+      {
+        h: 'How psychiatry visits are coded',
+        p: [
+          'Psychiatrists often provide medication management and psychotherapy in one visit. That is billed as an E/M code plus a psychotherapy add-on (90833, 90836 or 90838) based on therapy time, which must be documented separately from the E/M work. Initial evaluations use 90792 when medical services are included.',
+        ],
+      },
+      {
+        h: 'Other psychiatry billing areas',
+        bullets: [
+          'Interactive complexity (90785) when communication barriers are documented',
+          'Collaborative care management (99492 to 99494) with primary care',
+          'TMS therapy (90867 to 90869) with prior authorization',
+          'Telehealth visits with the right place of service and modifiers',
+          'Behavioral health carve-out plans with separate payers',
+        ],
+      },
+    ],
+  },
+  'emergency-medicine': {
+    title: 'Emergency medicine billing services',
+    sections: [
+      {
+        h: 'ED visit levels and critical care',
+        p: [
+          'Emergency department visits (99281 to 99285) are leveled by medical decision making. Time does not set the level. Critical care (99291, 99292) is billed by documented time spent on a critically ill patient, excluding separately billed procedures. Procedures such as laceration repairs and splinting can be billed with the visit using modifier 25.',
+        ],
+      },
+      {
+        h: 'Emergency medicine revenue challenges',
+        bullets: [
+          'High volume of self-pay and underinsured patients',
+          'Out-of-network claims under the No Surprises Act and its dispute process',
+          'Documentation that supports the MDM level for every chart',
+          'Professional claims kept separate from facility claims',
+          'Fast charge capture across shifts and providers',
+        ],
+      },
+    ],
+  },
+  anesthesiology: {
+    title: 'Anesthesia billing services: units, time and modifiers',
+    sections: [
+      {
+        h: 'How anesthesia payment is calculated',
+        p: [
+          'Anesthesia is paid as base units for the procedure plus time units, multiplied by the payer\'s conversion factor. Time usually counts in 15-minute units from when the anesthesia provider starts preparing the patient until the patient is safely handed off. Accurate start and stop times are the core of anesthesia billing.',
+        ],
+      },
+      {
+        h: 'Anesthesia modifiers that decide payment',
+        bullets: [
+          'AA: anesthesia performed personally by the anesthesiologist',
+          'QK: medical direction of two to four concurrent cases',
+          'QX, QY, QZ: CRNA services with or without medical direction',
+          'P1 to P6: patient physical status',
+          'Qualifying circumstances codes for extreme age or emergency',
+          'Post-op pain blocks billed separately when documented as distinct',
+        ],
+      },
+    ],
+  },
 };

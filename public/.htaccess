@@ -9,6 +9,11 @@ ErrorDocument 404 /404.html
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
+
+  # Old site URLs still in Google: send them to the matching new pages
+  RewriteRule ^specialties/mental-health-billing/?$ https://devmedsynx.com/specialties/mental-health-counseling [L,R=301]
+  RewriteRule ^specialties/telehealth-billing/?$ https://devmedsynx.com/specialties/mental-health-counseling [L,R=301]
+  RewriteRule ^pricing/?$ https://devmedsynx.com/services/medical-billing [L,R=301]
   RewriteBase /
 
   # 1. One canonical host: https://devmedsynx.com

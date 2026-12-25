@@ -7,7 +7,9 @@ import {
   Users, CheckCircle2, AlertTriangle, AlertCircle
 } from 'lucide-react';
 import Seo from '../components/Seo';
-import { getService } from '../data/services';
+import { getService, services } from '../data/services';
+import { specialtyGuides } from '../data/guides';
+import { Guide, LinkCloud } from '../components/GuideSection';
 import {
   adjacentSpecialties, getSpecialty, specialtiesInCategory,
 } from '../data/specialties';
@@ -257,6 +259,12 @@ export default function SpecialtyDetail() {
         </div>
       </section>
 
+      {specialtyGuides[spec.slug] && (
+        <section className="max-w-[1200px] mx-auto px-4 md:px-8 pt-4">
+          <div className="max-w-3xl"><Guide guide={specialtyGuides[spec.slug]} /></div>
+        </section>
+      )}
+
       {/* FAQ SECTION */}
       <section className="max-w-[1200px] mx-auto px-4 md:px-8 py-16">
         <div className="flex items-center gap-3 mb-8">
@@ -302,6 +310,11 @@ export default function SpecialtyDetail() {
           </div>
         </section>
       )}
+
+      <LinkCloud
+        title={`More ${spec.short.toLowerCase()} revenue cycle services`}
+        items={services.map((sv) => ({ to: `/services/${sv.slug}`, label: sv.name }))}
+      />
 
       {/* PREV/NEXT NAVIGATION */}
       <section className="py-8 bg-[#f7f9fb] border-t border-gray-100">

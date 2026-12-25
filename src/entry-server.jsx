@@ -19,3 +19,4 @@ export function render(url) {
 export { services } from './data/services';
 export { specialties } from './data/specialties';
 export { posts } from './data/posts';
+export { serviceGuides, specialtyGuides } from './data/guides';

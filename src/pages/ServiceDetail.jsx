@@ -8,6 +8,9 @@ import {
 } from 'lucide-react';
 import Seo from '../components/Seo';
 import { adjacentServices, getService, services } from '../data/services';
+import { serviceGuides } from '../data/guides';
+import { featuredSpecialties } from '../data/specialties';
+import { Guide, LinkCloud } from '../components/GuideSection';
 
 const SITE = 'https://devmedsynx.com';
 
@@ -364,6 +367,8 @@ export default function ServiceDetail() {
               </div>
             </div>
 
+            <Guide guide={serviceGuides[service.slug]} />
+
             <div className="my-16">
               <div className="flex items-center gap-3 mb-8">
                 <div className="w-1.5 h-8 bg-[#1e3a8a] rounded-full" />
@@ -409,6 +414,12 @@ export default function ServiceDetail() {
           </article>
         </div>
       </div>
+
+      <LinkCloud
+        title={`${service.short} by specialty`}
+        lede="Specialty billing pages with the codes, denials and payer rules we handle for each one."
+        items={featuredSpecialties.map((sp) => ({ to: `/specialties/${sp.slug}`, label: `${sp.short} billing services` }))}
+      />
 
       <section className="bg-[#0f172a] text-white">
         <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-12 md:py-14 flex flex-col md:flex-row md:items-center md:justify-between gap-6">

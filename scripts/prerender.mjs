@@ -107,12 +107,13 @@ ${posts.map((p) => `- [${p.title}](${SITE}/blog/${p.slug}): ${p.description}`).j
 fs.writeFileSync(path.join(dist, 'llms.txt'), llms);
 
 // llms-full.txt: every service, specialty and guide as plain text, with Q&A.
+const guideText = (g) => (g ? `\n\n### ${g.title}\n` + g.sections.map((sec) => `#### ${sec.h}\n${(sec.p || []).join('\n\n')}${sec.bullets ? '\n' + sec.bullets.map((b) => `- ${b}`).join('\n') : ''}`).join('\n\n') : '');
 const qa = (faqs = []) => faqs.map((f) => `Q: ${f.q}\nA: ${f.a}`).join('\n\n');
 const list = (items = []) => items.map((i) => `- ${i.t}: ${i.d}`).join('\n');
 const full = [
   `# DevMedSynx: complete reference\n\nSource: ${SITE}\nUpdated: ${today}\n\n${facts}`,
-  ...services.map((s) => `## ${s.name}\nURL: ${SITE}/services/${s.slug}\n\n${s.lede}\n\n${(s.intro || []).join('\n\n')}\n\n### Process\n${(s.steps || []).map((x) => `${x.n}. ${x.t}: ${x.d}`).join('\n')}\n\n### Scope\n${list(s.owns)}\n\n### Key figures\n${(s.kpis || []).map((k) => `- ${k.l}: ${k.n}`).join('\n')}\n\n### FAQ\n${qa(s.faqs)}`),
-  ...specialties.map((s) => `## ${s.name} billing and coding\nURL: ${SITE}/specialties/${s.slug}\n\n${s.lede}\n\n${(s.intro || []).join('\n\n')}\n\n### Focus areas\n${list(s.focuses)}\n\n### Common codes\n${list(s.codes)}\n\n### Common denials\n${list(s.denials)}\n\n### FAQ\n${qa(s.faqs)}`),
+  ...services.map((s) => `## ${s.name}\nURL: ${SITE}/services/${s.slug}\n\n${s.lede}\n\n${(s.intro || []).join('\n\n')}\n\n### Process\n${(s.steps || []).map((x) => `${x.n}. ${x.t}: ${x.d}`).join('\n')}\n\n### Scope\n${list(s.owns)}\n\n### Key figures\n${(s.kpis || []).map((k) => `- ${k.l}: ${k.n}`).join('\n')}\n\n### FAQ\n${qa(s.faqs)}${guideText(ssr.serviceGuides[s.slug])}`),
+  ...specialties.map((s) => `## ${s.name} billing and coding\nURL: ${SITE}/specialties/${s.slug}\n\n${s.lede}\n\n${(s.intro || []).join('\n\n')}\n\n### Focus areas\n${list(s.focuses)}\n\n### Common codes\n${list(s.codes)}\n\n### Common denials\n${list(s.denials)}\n\n### FAQ\n${qa(s.faqs)}${guideText(ssr.specialtyGuides[s.slug])}`),
   ...posts.map((p) => `## ${p.title}\nURL: ${SITE}/blog/${p.slug}\nPublished: ${p.date}\n\n${p.description}\n\n${(p.sections || []).map((sec) => `### ${sec.heading}\n${(sec.paragraphs || []).join('\n\n')}${sec.bullets ? '\n' + sec.bullets.map((b) => `- ${b}`).join('\n') : ''}`).join('\n\n')}`),
 ].join('\n\n---\n\n');
 fs.writeFileSync(path.join(dist, 'llms-full.txt'), full + '\n');

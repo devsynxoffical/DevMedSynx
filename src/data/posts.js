@@ -58,7 +58,7 @@ export const posts = [
     tagClass: 'bg-[#d4e3ff] text-[#004883]',
     date: '2023-10-22',
     dateLabel: 'Oct 22, 2023',
-    readTime: '7 min read',
+    readTime: '9 min read',
     image: '/blog-img-2.jpg',
     imageAlt: 'Clinician completing encounter documentation after a patient visit',
     description: 'A practice-leader guide to medical billing: the claim lifecycle from encounter to payment, common revenue leaks, and how RCM teams close them.',
@@ -98,6 +98,36 @@ export const posts = [
           'If those numbers are not visible in a weekly dashboard, billing is happening, but it is not being managed. That is the gap a structured RCM program is built to close.',
         ],
       },
+      {
+        heading: 'Who pays a medical bill',
+        paragraphs: [
+          'Most visits have more than one payer. Commercial insurers, Medicare, Medicaid, Tricare and workers compensation plans each have their own claim rules, fee schedules and filing limits. After the insurer pays, the patient owes any copay, coinsurance or deductible.',
+          'Coordination of benefits decides which plan pays first when a patient has two. Getting the order wrong is one of the most common reasons a correct claim is denied.',
+        ],
+      },
+      {
+        heading: 'Professional vs institutional billing',
+        paragraphs: [
+          'Professional billing covers services by physicians and other providers, submitted on the CMS-1500 form (837P electronically). Institutional billing covers hospital and facility charges, submitted on the UB-04 form (837I). Most physician practices and specialty groups only need professional billing.',
+        ],
+      },
+      {
+        heading: 'Medical billing terms every practice should know',
+        bullets: [
+          'Clean claim: a claim accepted on first submission with no errors',
+          'EOB and ERA: the explanation of what the payer paid and why, on paper or electronic',
+          'Denial vs rejection: a denial is a processed claim the payer refused; a rejection never entered the payer system',
+          'Timely filing limit: the deadline to submit or appeal a claim',
+          'Days in A/R: average time from service to payment',
+          'Prior authorization: payer approval required before certain services',
+        ],
+      },
+      {
+        heading: 'Should you handle billing in-house or outsource it?',
+        paragraphs: [
+          'Small and growing practices often outsource medical billing because one or two billers cannot cover eligibility, coding, follow-up and appeals at the same time. Larger groups outsource to fix rising A/R or staff turnover. The decision should rest on your clean claim rate, denial rate and days in A/R, which a free billing audit will show.',
+        ],
+      },
     ],
   },
   {
@@ -109,7 +139,7 @@ export const posts = [
     tagClass: 'bg-[#d5e3fd] text-[#3a485c]',
     date: '2023-10-20',
     dateLabel: 'Oct 20, 2023',
-    readTime: '6 min read',
+    readTime: '8 min read',
     image: '/blog-img-3.jpg',
     imageAlt: 'Medical coder reviewing clinical documentation and code sets',
     description: 'How medical billing and medical coding differ, where the workflows meet, and why both roles matter for revenue and compliance.',
@@ -140,6 +170,29 @@ export const posts = [
         paragraphs: [
           'The handoff needs a closed loop. Recurring denial codes should go back to coding and to the provider’s documentation habits, not sit in a billing worklist forever.',
           'Practices that split the roles without a shared dashboard create two silos. Practices that combine them in one overworked FTE create burnout and silent under-coding. Dedicated coding plus dedicated follow-up, with weekly denial review, is the durable model.',
+        ],
+      },
+      {
+        heading: 'Medical billing vs medical coding at a glance',
+        bullets: [
+          'Main task: coding translates the note into codes; billing turns codes into payment',
+          'Works from: coders use clinical documentation; billers use claims, EOBs and payer portals',
+          'Code sets: coders apply CPT, HCPCS and ICD-10-CM; billers apply payer rules and fee schedules',
+          'Key metric: coding accuracy and audit results; billing clean claim rate and days in A/R',
+          'Common credentials: CPC or CCS for coders; CPB or CRCR for billers',
+          'Typical denials owned: medical necessity and bundling (coding); eligibility, timely filing and follow-up (billing)',
+        ],
+      },
+      {
+        heading: 'Is medical billing or medical coding harder?',
+        paragraphs: [
+          'They are hard in different ways. Coding needs deep knowledge of anatomy, code sets and documentation rules, and changes every year with new CPT and ICD-10 updates. Billing needs persistence and payer knowledge: tracking hundreds of open claims, knowing each payer\'s rules and appealing on time.',
+        ],
+      },
+      {
+        heading: 'Can one person do both?',
+        paragraphs: [
+          'In very small practices, yes, and many billers code simple office visits. As volume grows or procedures get complex, combining the roles leads to backlogs and coding errors. Outsourcing both to one partner keeps the closed loop without overloading a single employee.',
         ],
       },
     ],

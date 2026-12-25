@@ -119,4 +119,24 @@ const full = [
 fs.writeFileSync(path.join(dist, 'llms-full.txt'), full + '\n');
 
 fs.rmSync(path.join(root, 'dist-ssr'), { recursive: true, force: true });
+
+// Serve images from jsDelivr (pinned to this commit) on deploy builds.
+// The host's anti-bot layer randomly refuses image requests; the CDN does not.
+const sha = process.env.GITHUB_SHA;
+const repo = process.env.GITHUB_REPOSITORY;
+if (sha && repo && process.env.IMG_CDN !== 'off') {
+  const pub = path.join(root, 'public');
+  const exists = (rel) => fs.existsSync(path.join(pub, rel));
+  const cdn = `https://cdn.jsdelivr.net/gh/${repo}@${sha}/public/`;
+  const re = /(["'`(])\/((?:about\/)?[a-z0-9-]+\.webp)/g;
+  const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
+    e.isDirectory() ? walk(path.join(dir, e.name)) : [path.join(dir, e.name)]);
+  let n = 0;
+  for (const file of walk(dist).filter((f) => /\.(html|js|css)$/.test(f))) {
+    const src = fs.readFileSync(file, 'utf8');
+    const out = src.replace(re, (m, q, rel) => (exists(rel) ? (n++, `${q}${cdn}${rel}`) : m));
+    if (out !== src) fs.writeFileSync(file, out);
+  }
+  console.log(`Images: ${n} references served from jsDelivr @ ${sha.slice(0, 7)}`);
+}
 console.log(`Pre-rendered ${count} pages + 404.html, sitemap.xml (${routes.length} URLs), llms.txt, llms-full.txt`);

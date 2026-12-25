@@ -22,19 +22,37 @@ export async function submitLead(fields) {
     referrer = sessionStorage.getItem('dms_ref') || '';
   } catch { /* storage blocked */ }
 
-  const res = await fetch('/api/lead.php', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      ...fields,
-      page: window.location.pathname,
-      referrer,
-      utm,
-      elapsed: Math.round(performance.now() - loadedAt),
-    }),
+  const payload = JSON.stringify({
+    ...fields,
+    page: window.location.pathname,
+    referrer,
+    utm,
+    elapsed: Math.round(performance.now() - loadedAt),
   });
-  const body = await res.json().catch(() => ({}));
-  if (!res.ok || !body.ok) throw new Error(body.error || 'Something went wrong. Please call +1 (386) 456-4019.');
+  const fallback = 'We could not send your request. Please call +1 (386) 456-4019 or email info@devmedsynx.com.';
+
+  // The host's bot protection sometimes answers with a challenge page instead of
+  // the script's JSON. Retry a few times before giving up, so no lead is lost.
+  let body = null;
+  for (let attempt = 0; attempt < 3; attempt += 1) {
+    if (attempt) await new Promise((r) => setTimeout(r, 1200 * attempt));
+    try {
+      const res = await fetch('/api/lead.php', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        credentials: 'same-origin',
+        body: payload,
+      });
+      const json = await res.json().catch(() => null);
+      if (json && json.ok) { body = json; break; }
+      if (json && json.error && res.status >= 400 && res.status < 500 && res.status !== 403 && res.status !== 415) {
+        throw new Error(json.error); // real validation message from the server: show it
+      }
+    } catch (err) {
+      if (err instanceof Error && !(err instanceof TypeError) && err.message) throw err;
+    }
+  }
+  if (!body) throw new Error(fallback);
 
   // Conversion event for Google Analytics / Ads, if a tag is installed.
   if (typeof window.gtag === 'function') {

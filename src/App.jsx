@@ -12,6 +12,7 @@ import SpecialtyDetail from './pages/SpecialtyDetail';
 import ServicesPage from './pages/Services';
 import ServiceDetail from './pages/ServiceDetail';
 import NotFound from './pages/NotFound';
+import Learn from './pages/Learn';
 import { rememberAttribution } from './lib/lead';
 
 function ScrollManager() {
@@ -44,6 +45,8 @@ export function AppShell() {
         <Route path="/specialties/:slug" element={<SpecialtyDetail />} />
         <Route path="/blog" element={<Blog />} />
         <Route path="/blog/:slug" element={<BlogPost />} />
+        <Route path="/learn" element={<Learn />} />
+        <Route path="/learn/:slug" element={<BlogPost collection="learn" />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="*" element={<NotFound />} />
       </Routes>

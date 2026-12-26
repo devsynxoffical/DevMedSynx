@@ -138,9 +138,10 @@ export default function Footer() {
           <div className="flex items-center gap-4">
             <Link to="/about" className="hover:text-[#1e3a8a] hover:underline">About</Link>
             <Link to="/blog" className="hover:text-[#1e3a8a] hover:underline">Blog</Link>
+            <Link to="/learn" className="hover:text-[#1e3a8a] hover:underline">Guides</Link>
             <a href="#" className="hover:text-[#1e3a8a] hover:underline">Privacy Policy</a>
             <a href="#" className="hover:text-[#1e3a8a] hover:underline">Terms of Service</a>
-            <a href="#" className="hover:text-[#1e3a8a] hover:underline">Sitemap</a>
+            <a href="/sitemap.xml" className="hover:text-[#1e3a8a] hover:underline">Sitemap</a>
           </div>
         </div>
       </div>

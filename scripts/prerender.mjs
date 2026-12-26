@@ -10,7 +10,7 @@ const SITE = 'https://devmedsynx.com';
 const root = path.resolve(import.meta.dirname, '..');
 const dist = path.join(root, 'dist');
 const ssr = await import(pathToFileURL(path.join(root, 'dist-ssr', 'entry-server.js')).href);
-const { render, services, specialties, posts } = ssr;
+const { render, services, specialties, posts, guides } = ssr;
 
 const template = fs.readFileSync(path.join(dist, 'index.html'), 'utf8');
 const today = new Date().toISOString().slice(0, 10);
@@ -25,6 +25,8 @@ const routes = [
   { url: '/about', priority: '0.7', changefreq: 'monthly' },
   { url: '/blog', priority: '0.7', changefreq: 'weekly' },
   ...posts.map((p) => ({ url: `/blog/${p.slug}`, priority: '0.7', changefreq: 'yearly', lastmod: p.updated || p.date })),
+  { url: '/learn', priority: '0.7', changefreq: 'weekly' },
+  ...guides.map((g) => ({ url: `/learn/${g.slug}`, priority: '0.7', changefreq: 'monthly', lastmod: g.updated || g.date })),
 ];
 
 const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -99,6 +101,9 @@ ${specialties.map((s) => `- [${s.name} billing](${SITE}/specialties/${s.slug}): 
 ## Guides
 ${posts.map((p) => `- [${p.title}](${SITE}/blog/${p.slug}): ${p.description}`).join('\n')}
 
+## Learning center guides
+${guides.map((g) => `- [${g.title}](${SITE}/learn/${g.slug}): ${g.description}`).join('\n')}
+
 ## Company
 - [About DevMedSynx](${SITE}/about)
 - [Request a free medical billing audit](${SITE}/contact)
@@ -114,7 +119,8 @@ const full = [
   `# DevMedSynx: complete reference\n\nSource: ${SITE}\nUpdated: ${today}\n\n${facts}`,
   ...services.map((s) => `## ${s.name}\nURL: ${SITE}/services/${s.slug}\n\n${s.lede}\n\n${(s.intro || []).join('\n\n')}\n\n### Process\n${(s.steps || []).map((x) => `${x.n}. ${x.t}: ${x.d}`).join('\n')}\n\n### Scope\n${list(s.owns)}\n\n### Key figures\n${(s.kpis || []).map((k) => `- ${k.l}: ${k.n}`).join('\n')}\n\n### FAQ\n${qa(s.faqs)}${guideText(ssr.serviceGuides[s.slug])}`),
   ...specialties.map((s) => `## ${s.name} billing and coding\nURL: ${SITE}/specialties/${s.slug}\n\n${s.lede}\n\n${(s.intro || []).join('\n\n')}\n\n### Focus areas\n${list(s.focuses)}\n\n### Common codes\n${list(s.codes)}\n\n### Common denials\n${list(s.denials)}\n\n### FAQ\n${qa(s.faqs)}${guideText(ssr.specialtyGuides[s.slug])}`),
-  ...posts.map((p) => `## ${p.title}\nURL: ${SITE}/blog/${p.slug}\nPublished: ${p.date}\n\n${p.description}\n\n${(p.sections || []).map((sec) => `### ${sec.heading}\n${(sec.paragraphs || []).join('\n\n')}${sec.bullets ? '\n' + sec.bullets.map((b) => `- ${b}`).join('\n') : ''}`).join('\n\n')}`),
+  ...posts.map((p) => `## ${p.title}\nURL: ${SITE}/blog/${p.slug}\nPublished: ${p.date}\n\n${p.description}\n\n${(p.sections || []).map((sec) => `### ${sec.heading}\n${(sec.paragraphs || []).join('\n\n')}${sec.bullets ? '\n' + sec.bullets.map((b) => `- ${b}`).join('\n') : ''}`).join('\n\n')}${p.faqs ? '\n\n### FAQ\n' + qa(p.faqs) : ''}`),
+  ...guides.map((p) => `## ${p.title}\nURL: ${SITE}/learn/${p.slug}\nPublished: ${p.date}\n\n${p.description}\n\n${(p.sections || []).map((sec) => `### ${sec.heading}\n${(sec.paragraphs || []).join('\n\n')}${sec.bullets ? '\n' + sec.bullets.map((b) => `- ${b}`).join('\n') : ''}`).join('\n\n')}${p.faqs ? '\n\n### FAQ\n' + qa(p.faqs) : ''}`),
 ].join('\n\n---\n\n');
 fs.writeFileSync(path.join(dist, 'llms-full.txt'), full + '\n');
 

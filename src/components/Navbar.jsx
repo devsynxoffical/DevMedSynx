@@ -26,7 +26,7 @@ const navLinks = [
       { to: '/specialties/cardiology', label: 'Cardiology' },
       { to: '/specialties/orthopedics', label: 'Orthopedics' },
       { to: '/specialties/pediatrics', label: 'Pediatrics' },
-      { to: '/specialties/mental-health', label: 'Mental Health' },
+      { to: '/specialties/mental-health-counseling', label: 'Mental Health' },
       { to: '/specialties/radiology', label: 'Radiology' },
       { to: '/specialties/dermatology', label: 'Dermatology' },
       { to: '/specialties/internal-medicine', label: 'Internal Medicine' },
@@ -34,6 +34,7 @@ const navLinks = [
   },
   { to: '/about', label: 'About' },
   { to: '/blog', label: 'Blog' },
+  { to: '/learn', label: 'Guides' },
   { to: '/contact', label: 'Contact' },
 ];
 

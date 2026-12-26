@@ -1,5 +1,76 @@
 export const posts = [
   {
+    slug: 'medical-billing-services-cost',
+    title: 'How Much Do Medical Billing Services Cost? Pricing Models Compared',
+    cardTitle: 'How Much Do Medical Billing Services Cost?',
+    excerpt: 'Percentage of collections, per-claim and flat-fee pricing compared, with the hidden costs to check before you sign.',
+    category: 'Strategy',
+    tagClass: 'bg-[#b6c4ff] text-[#264191]',
+    date: '2026-12-26',
+    dateLabel: 'Dec 26, 2026',
+    readTime: '9 min read',
+    image: '/services-hero.webp',
+    imageAlt: 'Practice manager comparing medical billing pricing proposals',
+    description: 'What medical billing services cost in 2026: percentage-of-collections, per-claim and flat-fee pricing, what each includes, hidden fees, and how to compare quotes.',
+    sections: [
+      {
+        heading: 'The short answer',
+        paragraphs: [
+          'Most medical billing companies charge a percentage of what they collect for you. Market rates often fall between 4% and 8% of collections, and specialty, claim volume, payer mix and scope all move the number. Per-claim and flat monthly fees exist too, mostly for small or very predictable practices.',
+          'The rate alone does not tell you the cost. A partner that charges 6% and collects 98% of what you are owed costs far less than one that charges 4% and lets denials age out.',
+        ],
+      },
+      {
+        heading: 'The three common pricing models',
+        bullets: [
+          'Percentage of collections: the company is paid only when you are, which aligns incentives. Usually covers claim submission, follow-up, denials and posting.',
+          'Per-claim fee: a fixed price per claim submitted. Predictable, but there is less reason to chase a hard denial once the claim has been billed.',
+          'Flat monthly fee or dedicated staff: a set price for a defined scope or a dedicated biller. Works for stable volume; costs the same in slow months.',
+        ],
+      },
+      {
+        heading: 'What should be included',
+        bullets: [
+          'Charge entry, claim scrubbing and electronic submission',
+          'Clearinghouse rejection work and payer follow-up',
+          'Denial management and appeals',
+          'Payment posting from ERAs and EOBs',
+          'Patient statements and balance follow-up',
+          'Weekly or monthly reporting on collections, denials and A/R',
+        ],
+      },
+      {
+        heading: 'Hidden costs to ask about',
+        bullets: [
+          'Setup or onboarding fees and monthly minimums',
+          'Separate charges for credentialing, eligibility checks or prior authorizations',
+          'Extra fees for working old A/R from a previous vendor',
+          'Clearinghouse, software or statement-mailing fees passed through to you',
+          'Long contract terms and fees to take your data when you leave',
+        ],
+      },
+      {
+        heading: 'How to compare quotes fairly',
+        paragraphs: [
+          'Ask every vendor for the same numbers: clean claim rate, days in A/R, denial rate and net collection rate, measured on practices like yours. Then estimate total cost as the fee plus the revenue you would still lose at their performance level.',
+          'The most reliable comparison uses your own claims. A free billing audit shows where money is leaking today, which gives every quote a real baseline.',
+        ],
+      },
+      {
+        heading: 'In-house billing has a price too',
+        paragraphs: [
+          'In-house billing is never free: salaries and benefits, training, software and clearinghouse fees, manager time, and coverage for vacations and turnover all add up. The biggest cost is usually invisible: under-coding, missed filing deadlines and denials nobody had time to appeal.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'What percentage do medical billing companies charge?', a: 'Most charge a percentage of collections, commonly between 4% and 8%. The rate depends on specialty, claim volume, payer mix and how much of the revenue cycle is included.' },
+      { q: 'Is it cheaper to outsource medical billing?', a: 'Often, once you count the full cost of in-house staff, software, turnover and lost revenue from denials. The right answer depends on your clean claim rate, denial rate and days in A/R today.' },
+      { q: 'Are there medical billing companies that charge per claim?', a: 'Yes. Per-claim pricing is common for small practices with predictable volume. Check what happens to denied claims, since follow-up may not be included.' },
+      { q: 'How does DevMedSynx price medical billing?', a: 'DevMedSynx charges a percentage of collections, quoted after a free billing audit based on your specialty, claim volume and payer mix.' },
+    ],
+  },
+  {
     slug: 'in-house-vs-outsourced-medical-billing',
     title: 'In-House vs. Outsourced Medical Billing: Real Cost Comparison',
     cardTitle: 'In-House vs. Outsourced Medical Billing',

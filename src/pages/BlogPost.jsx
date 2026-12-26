@@ -6,6 +6,12 @@ import {
 } from 'lucide-react';
 import Seo from '../components/Seo';
 import { getPost, posts, relatedPosts } from '../data/posts';
+import { getGuide, guides, relatedGuides } from '../data/learn';
+
+const COLLECTIONS = {
+  blog: { base: '/blog', label: 'Blog', back: 'Back to blog', more: 'More from the blog', all: 'View all articles', items: posts, get: getPost, related: relatedPosts, type: 'BlogPosting' },
+  learn: { base: '/learn', label: 'Learning Center', back: 'Back to guides', more: 'More guides', all: 'View all guides', items: guides, get: getGuide, related: relatedGuides, type: 'Article' },
+};
 
 const fadeUp = {
   hidden: { opacity: 0, y: 24 },
@@ -16,9 +22,10 @@ function sectionId(heading) {
   return heading.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 }
 
-export default function BlogPost() {
+export default function BlogPost({ collection = 'blog' }) {
+  const C = COLLECTIONS[collection];
   const { slug } = useParams();
-  const post = getPost(slug);
+  const post = C.get(slug);
   const [progress, setProgress] = useState(0);
 
   useEffect(() => {
@@ -39,20 +46,20 @@ export default function BlogPost() {
   }, [slug]);
 
   if (!post) {
-    return <Navigate to="/blog" replace />;
+    return <Navigate to={C.base} replace />;
   }
 
-  const related = relatedPosts(post.slug);
-  const index = posts.findIndex((item) => item.slug === post.slug);
-  const prevPost = index > 0 ? posts[index - 1] : null;
-  const nextPost = index >= 0 && index < posts.length - 1 ? posts[index + 1] : null;
+  const related = C.related(post.slug);
+  const index = C.items.findIndex((item) => item.slug === post.slug);
+  const prevPost = index > 0 ? C.items[index - 1] : null;
+  const nextPost = index >= 0 && index < C.items.length - 1 ? C.items[index + 1] : null;
 
-  const postUrl = `https://devmedsynx.com/blog/${post.slug}`;
+  const postUrl = `https://devmedsynx.com${C.base}/${post.slug}`;
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
       {
-        '@type': 'BlogPosting',
+        '@type': C.type,
         headline: post.title,
         description: post.description,
         datePublished: post.date,
@@ -69,10 +76,14 @@ export default function BlogPost() {
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://devmedsynx.com/' },
-          { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://devmedsynx.com/blog' },
+          { '@type': 'ListItem', position: 2, name: C.label, item: `https://devmedsynx.com${C.base}` },
           { '@type': 'ListItem', position: 3, name: post.cardTitle, item: postUrl },
         ],
       },
+      ...(post.faqs?.length ? [{
+        '@type': 'FAQPage',
+        mainEntity: post.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+      }] : []),
     ],
   };
 
@@ -81,7 +92,7 @@ export default function BlogPost() {
       <Seo
         title={post.cardTitle.includes('DevMedSynx') ? post.cardTitle : `${post.cardTitle} | DevMedSynx`}
         description={post.description}
-        path={`/blog/${post.slug}`}
+        path={`${C.base}/${post.slug}`}
         jsonLd={jsonLd}
         image={`https://devmedsynx.com${post.image}`}
         type="article"
@@ -103,10 +114,10 @@ export default function BlogPost() {
         <div className="absolute inset-0 bg-gradient-to-t from-[#00236f] via-[#00236f]/70 to-[#00236f]/25" />
         <div className="relative z-10 w-full max-w-[1440px] mx-auto px-4 md:px-10 pt-28 pb-10 md:pb-14">
           <Link
-            to="/blog"
+            to={C.base}
             className="inline-flex items-center gap-2 text-[13px] font-semibold text-white/85 hover:text-white transition-colors"
           >
-            <ArrowLeft size={16} /> Back to blog
+            <ArrowLeft size={16} /> {C.back}
           </Link>
 
           <motion.div initial="hidden" animate="show" variants={fadeUp} className="mt-8 max-w-3xl">
@@ -176,6 +187,21 @@ export default function BlogPost() {
                   )}
                 </section>
               ))}
+              {post.faqs?.length > 0 && (
+                <section id="faq" className="scroll-mt-28">
+                  <h2 className="text-[20px] leading-7 md:text-[24px] md:leading-8 font-semibold tracking-[-0.01em] text-[#00236f] mb-5">
+                    Frequently asked questions
+                  </h2>
+                  <div className="space-y-5">
+                    {post.faqs.map((f) => (
+                      <div key={f.q}>
+                        <h3 className="text-[17px] font-semibold text-[#00236f] mb-1.5">{f.q}</h3>
+                        <p className="text-[#515f74] text-[16px] leading-7">{f.a}</p>
+                      </div>
+                    ))}
+                  </div>
+                </section>
+              )}
             </div>
 
             <div className="bg-[#00236f] px-6 md:px-10 py-8 md:py-10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5">
@@ -199,7 +225,7 @@ export default function BlogPost() {
           <div className="mt-8 grid sm:grid-cols-2 gap-4">
             {prevPost ? (
               <Link
-                to={`/blog/${prevPost.slug}`}
+                to={`${C.base}/${prevPost.slug}`}
                 className="group bg-white border border-[#c5c5d3]/40 rounded-xl p-5 hover:border-[#1e3a8a]/40 hover-lift"
               >
                 <span className="inline-flex items-center gap-1.5 text-[12px] font-semibold uppercase tracking-wider text-[#757682] group-hover:text-[#1e3a8a]">
@@ -210,7 +236,7 @@ export default function BlogPost() {
             ) : <div />}
             {nextPost && (
               <Link
-                to={`/blog/${nextPost.slug}`}
+                to={`${C.base}/${nextPost.slug}`}
                 className="group bg-white border border-[#c5c5d3]/40 rounded-xl p-5 text-right hover:border-[#1e3a8a]/40 hover-lift"
               >
                 <span className="inline-flex items-center justify-end gap-1.5 text-[12px] font-semibold uppercase tracking-wider text-[#757682] group-hover:text-[#1e3a8a]">
@@ -245,13 +271,13 @@ export default function BlogPost() {
           {related.length > 0 && (
             <div className="bg-white rounded-xl border border-[#c5c5d3]/40 p-5 ambient-shadow">
               <h3 className="text-[13px] font-semibold text-[#00236f] uppercase tracking-wider mb-4">
-                More from the blog
+                {C.more}
               </h3>
               <ul className="flex flex-col gap-3">
                 {related.map((item) => (
                   <li key={item.slug}>
                     <Link
-                      to={`/blog/${item.slug}`}
+                      to={`${C.base}/${item.slug}`}
                       className="group flex gap-3 rounded-lg p-2 -mx-2 hover:bg-[#eff6ff] transition-colors"
                     >
                       <img loading="lazy" decoding="async"
@@ -272,10 +298,10 @@ export default function BlogPost() {
                 ))}
               </ul>
               <Link
-                to="/blog"
+                to={C.base}
                 className="mt-4 inline-flex items-center gap-1.5 text-[13px] font-semibold text-[#1e3a8a] hover:text-[#00236f]"
               >
-                View all articles <ArrowRight size={14} />
+                {C.all} <ArrowRight size={14} />
               </Link>
             </div>
           )}

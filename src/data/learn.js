@@ -4,7 +4,201 @@
 
 export const guides = [
   {
+    slug: 'modifier-25',
+    title: 'Modifier 25: When to Use It and How to Avoid Denials',
+    cardTitle: 'Modifier 25 Explained: Rules, Examples and Denials',
+    excerpt: 'When a same-day E/M visit is significant and separately identifiable, and how to document it so it gets paid.',
+    category: 'Modifiers',
+    tagClass: 'bg-[#d4e3ff] text-[#004883]',
+    date: '2026-12-27',
+    dateLabel: 'Dec 27, 2026',
+    readTime: '7 min read',
+    image: '/coding-banner.webp',
+    imageAlt: 'Coder reviewing a visit note for a same-day procedure',
+    description: 'Modifier 25 explained: when to append it to an E/M code, documentation that supports it, examples with minor procedures and preventive visits, and how to prevent denials.',
+    links: [
+      { to: '/services/medical-coding', label: 'Medical coding services' },
+      { to: '/learn/modifier-59', label: 'Modifier 59 and X modifiers' },
+      { to: '/learn/claim-denial-codes', label: 'Claim denial codes' },
+    ],
+    sections: [
+      {
+        heading: 'What modifier 25 means',
+        paragraphs: [
+          'Modifier 25 is appended to an evaluation and management (E/M) code to show that, on the same day as a procedure or another service, the same provider performed a significant, separately identifiable E/M service. Without it, payers treat the E/M as part of the procedure and deny or bundle it.',
+          'The diagnosis does not have to be different. What matters is that the E/M work goes beyond the usual pre- and post-procedure assessment that is already included in the procedure payment.',
+        ],
+      },
+      {
+        heading: 'When modifier 25 applies',
+        bullets: [
+          'A minor procedure (0 or 10 day global) and a separate problem evaluated at the same visit',
+          'A new problem worked up on the day of a scheduled procedure',
+          'A problem-oriented visit performed during a preventive visit (modifier 25 goes on the problem E/M)',
+          'An E/M visit on the same day as a diagnostic test or injection when the visit stands on its own',
+        ],
+      },
+      {
+        heading: 'When it does not apply',
+        bullets: [
+          'The visit only decides to do the minor procedure that was already planned',
+          'The decision for a major surgery (90 day global): that uses modifier 57, not 25',
+          'Routine pre-procedure history and exam',
+          'Procedure codes: modifier 25 belongs on the E/M code only',
+        ],
+      },
+      {
+        heading: 'Documentation that supports modifier 25',
+        paragraphs: [
+          'The note should make the separate E/M obvious: the problem addressed, the history and exam for that problem, and the medical decision making, kept apart from the procedure note. Ask one question: if the procedure had not been done, would this visit still have been billable? If yes, modifier 25 is usually supported.',
+        ],
+      },
+      {
+        heading: 'Why modifier 25 claims are denied',
+        bullets: [
+          'Modifier missing, so the E/M bundles into the procedure (CO-97)',
+          'Note does not separate the E/M work from the procedure',
+          'Modifier placed on the procedure line instead of the E/M',
+          'Payer policy that reduces E/M payment when billed with a procedure',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'What is modifier 25 used for?', a: 'It tells the payer that a significant, separately identifiable E/M service was performed by the same provider on the same day as a procedure or other service.' },
+      { q: 'Does modifier 25 need a different diagnosis?', a: 'No. The diagnosis can be the same. The E/M work must be significant and beyond the routine work included in the procedure.' },
+      { q: 'What is the difference between modifier 25 and modifier 57?', a: 'Modifier 25 is used with minor procedures and other services. Modifier 57 marks an E/M visit where the decision for a major surgery (90 day global) was made.' },
+      { q: 'Can modifier 25 be used on a procedure code?', a: 'No. Modifier 25 is only valid on E/M codes.' },
+    ],
+  },
+  {
+    slug: 'modifier-59',
+    title: 'Modifier 59 and X Modifiers (XE, XS, XP, XU): A Practical Guide',
+    cardTitle: 'Modifier 59 vs XE, XS, XP and XU',
+    excerpt: 'How distinct procedural service modifiers work with NCCI edits, and when to choose an X modifier instead of 59.',
+    category: 'Modifiers',
+    tagClass: 'bg-[#d4e3ff] text-[#004883]',
+    date: '2026-12-27',
+    dateLabel: 'Dec 27, 2026',
+    readTime: '7 min read',
+    image: '/command-center.webp',
+    imageAlt: 'Billing team checking NCCI edits on a claim',
+    description: 'Modifier 59 and the X modifiers XE, XS, XP and XU explained: how they bypass NCCI edits, when each applies, documentation required and common audit risks.',
+    links: [
+      { to: '/services/medical-coding', label: 'Medical coding services' },
+      { to: '/learn/modifier-25', label: 'Modifier 25 explained' },
+      { to: '/learn/claim-denial-codes', label: 'CO-97 and other denial codes' },
+    ],
+    sections: [
+      {
+        heading: 'What modifier 59 does',
+        paragraphs: [
+          'Modifier 59 identifies a distinct procedural service: a procedure that is normally bundled with another under National Correct Coding Initiative (NCCI) edits but, in this case, was truly separate. It is used only when an edit allows a modifier (modifier indicator 1) and when no more specific modifier fits.',
+          'Because it overrides a bundling edit, modifier 59 is one of the most audited modifiers. Using it to get a denied code paid, without documentation of a separate service, is a compliance risk.',
+        ],
+      },
+      {
+        heading: 'The four X modifiers',
+        bullets: [
+          'XE (separate encounter): the service happened at a different encounter on the same date',
+          'XS (separate structure): performed on a separate organ or structure',
+          'XP (separate practitioner): performed by a different practitioner',
+          'XU (unusual non-overlapping service): does not overlap the usual parts of the main service',
+        ],
+      },
+      {
+        heading: 'Choosing between 59 and an X modifier',
+        paragraphs: [
+          'CMS created the X modifiers to give more detail than 59 and encourages their use when one describes the situation. Some commercial payers still expect 59. Check each payer policy, and never append both 59 and an X modifier to the same line.',
+        ],
+      },
+      {
+        heading: 'When not to use modifier 59',
+        bullets: [
+          'On E/M codes: use modifier 25 instead',
+          'When a more specific modifier exists, such as RT and LT or anatomical modifiers',
+          'When the edit has modifier indicator 0 and cannot be bypassed',
+          'When the note does not show a separate site, session or incision',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'What is modifier 59?', a: 'A modifier that marks a distinct procedural service, letting a code that NCCI normally bundles with another be paid when the service was truly separate.' },
+      { q: 'Should I use modifier 59 or XS?', a: 'Use the X modifier that describes the situation, such as XS for a separate structure, when the payer accepts it. Use 59 only when no more specific modifier applies or the payer requires it.' },
+      { q: 'Can modifier 59 be used with E/M codes?', a: 'No. For a separate E/M service on the same day as a procedure, use modifier 25.' },
+      { q: 'Why is modifier 59 audited so often?', a: 'Because it bypasses bundling edits. Payers check that the record shows a separate site, session or service.' },
+    ],
+  },
+  {
+    slug: 'cpt-99213-vs-99214',
+    title: 'CPT 99213 vs 99214: How to Choose the Right E/M Level',
+    cardTitle: 'CPT 99213 vs 99214: E/M Level Guide',
+    excerpt: 'How medical decision making and total time decide between 99213 and 99214 for established patient visits.',
+    category: 'Coding',
+    tagClass: 'bg-[#b6c4ff] text-[#264191]',
+    date: '2026-12-27',
+    dateLabel: 'Dec 27, 2026',
+    readTime: '8 min read',
+    image: '/services-hero.webp',
+    imageAlt: 'Physician documenting an established patient visit',
+    description: 'CPT 99213 vs 99214 explained: medical decision making levels, time thresholds, documentation examples and the undercoding that costs practices revenue.',
+    links: [
+      { to: '/services/medical-coding', label: 'Medical coding services' },
+      { to: '/specialties/internal-medicine', label: 'Internal medicine billing' },
+      { to: '/learn/modifier-25', label: 'Modifier 25 explained' },
+    ],
+    sections: [
+      {
+        heading: 'How established visits are leveled',
+        paragraphs: [
+          'Office and outpatient E/M visits (99212 to 99215) are leveled by medical decision making (MDM) or by the provider\'s total time on the date of the encounter, whichever supports the higher level. History and exam are documented as medically appropriate but do not set the level.',
+          'Under current CPT rules, 99213 requires low MDM or at least 20 minutes of total time. 99214 requires moderate MDM or at least 30 minutes.',
+        ],
+      },
+      {
+        heading: 'MDM for 99213 (low)',
+        paragraphs: ['Two of the three MDM elements must be met at the low level:'],
+        bullets: [
+          'Problems: two or more self-limited problems, one stable chronic illness, or one acute uncomplicated illness or injury',
+          'Data: limited, such as reviewing or ordering two items, or an assessment requiring an independent historian',
+          'Risk: low, such as over-the-counter drugs or minor treatment decisions',
+        ],
+      },
+      {
+        heading: 'MDM for 99214 (moderate)',
+        paragraphs: ['Two of the three MDM elements must be met at the moderate level:'],
+        bullets: [
+          'Problems: a chronic illness with exacerbation or progression, two or more stable chronic illnesses, an undiagnosed new problem with uncertain prognosis, or an acute illness with systemic symptoms',
+          'Data: moderate, such as three items from review of notes, results and tests ordered, or independent interpretation of a test, or discussion with an external physician',
+          'Risk: moderate, such as prescription drug management or social determinants of health that significantly limit diagnosis or treatment',
+        ],
+      },
+      {
+        heading: 'Example',
+        paragraphs: [
+          'A patient with stable hypertension and type 2 diabetes is seen for follow-up, labs are reviewed, and medications are adjusted. Two stable chronic illnesses plus prescription drug management meet moderate MDM, which supports 99214. A visit for one stable chronic illness with refills only and no change is usually 99213.',
+        ],
+      },
+      {
+        heading: 'Why practices undercode',
+        paragraphs: [
+          'Many providers default to 99213 to avoid audits. When the note documents two chronic conditions and prescription management, that is a 99214, and billing 99213 leaves money on every visit. A coding review of a sample of notes shows quickly whether the level distribution matches the documentation.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'What is the difference between 99213 and 99214?', a: '99213 is an established patient visit with low medical decision making or at least 20 minutes of total time. 99214 requires moderate medical decision making or at least 30 minutes.' },
+      { q: 'Does prescription drug management make a visit 99214?', a: 'Prescription drug management meets moderate risk. Combined with a moderate problem level or moderate data, it supports 99214.' },
+      { q: 'Can I bill 99214 based on time?', a: 'Yes. If the provider spends at least 30 minutes on the date of the encounter on that patient, documented in the note, 99214 can be billed on time.' },
+      { q: 'Is billing 99214 an audit risk?', a: 'Not when the note supports it. Risk comes from levels that do not match documentation, in either direction.' },
+    ],
+  },
+  {
     slug: 'claim-denial-codes',
+    links: [
+      { to: '/services/medical-billing', label: 'Medical billing services' },
+      { to: '/services/revenue-cycle-management', label: 'Denial management and RCM' },
+      { to: '/learn/timely-filing-limits', label: 'Timely filing limits' },
+    ],
     title: 'Claim Denial Codes Explained: CO, PR, OA and the Most Common CARCs',
     cardTitle: 'Claim Denial Codes Explained (CO-16, CO-45, CO-97, CO-197)',
     excerpt: 'What group codes and claim adjustment reason codes mean on an ERA, and how to fix the denials practices see most.',
@@ -73,6 +267,11 @@ export const guides = [
   },
   {
     slug: 'timely-filing-limits',
+    links: [
+      { to: '/services/medical-billing', label: 'Medical billing services' },
+      { to: '/services/credentialing', label: 'Credentialing services' },
+      { to: '/learn/claim-denial-codes', label: 'Claim denial codes' },
+    ],
     title: 'Timely Filing Limits: Deadlines for Claims, Corrections and Appeals',
     cardTitle: 'Timely Filing Limits for Medicare, Medicaid and Commercial Payers',
     excerpt: 'How timely filing works, the Medicare one-year rule, and how practices avoid CO-29 write-offs.',

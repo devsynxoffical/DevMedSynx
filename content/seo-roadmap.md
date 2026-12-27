@@ -28,7 +28,7 @@ Evening session
 Blog
 - [x] How much do medical billing services cost
 - [ ] Signs it is time to outsource medical billing
-- [ ] Neurology billing: the most common denials and how to fix them
+- [x] Neurology billing: the most common denials and how to fix them
 - [ ] How to choose a medical billing company: 12 questions to ask
 - [ ] Revenue cycle KPIs every practice should track
 - [ ] Medical billing for small practices and solo providers
@@ -38,9 +38,9 @@ Blog
 Learning Center
 - [x] Claim denial codes (CO, PR, OA, CARCs)
 - [x] Timely filing limits
-- [ ] Modifier 25
-- [ ] Modifier 59 and X modifiers
-- [ ] CPT 99213 vs 99214
+- [x] Modifier 25
+- [x] Modifier 59 and X modifiers
+- [x] CPT 99213 vs 99214
 - [ ] CPT 90837 and psychotherapy codes
 - [ ] Place of service codes
 - [ ] ERA vs EOB

@@ -312,7 +312,7 @@ export const services = [
     slug: 'payment-posting',
     short: 'Payment Posting',
     blurb: 'ERA and EOB posting, contractual adjustments, and patient statement work that stays reconciled.',
-    seoTitle: 'Medical Payment Posting Services | ERA and EOB',
+    seoTitle: 'Payment Posting Services for Medical Practices | DevMedSynx',
     seoDescription:
       'Medical payment posting for ERA 835s and paper EOBs. Line-level posting, contractual adjustments, unapplied cash, and patient statements that match the remit.',
     h1: 'Medical Payment Posting Services that land every ERA correctly',
@@ -377,6 +377,18 @@ export const services = [
       {
         q: 'Can payment posting sit with billing on one account?',
         a: 'Yes. Most practices run billing, coding, and posting together so a denial in the ERA becomes a follow-up item instead of unapplied cash.',
+      },
+      {
+        q: 'What are payment posting services?',
+        a: 'Payment posting services apply insurance and patient payments to each claim line, record contractual adjustments and denials, and reconcile the posting batch to the bank deposit, so A/R and patient balances are correct.',
+      },
+      {
+        q: 'Should a practice outsource payment posting?',
+        a: 'Outsourcing makes sense when posting runs days behind, unapplied cash builds up, or denials are missed inside zero-dollar ERAs. An outsourced team posts every business day and flags underpayments.',
+      },
+      {
+        q: 'What is the difference between an ERA and an EOB?',
+        a: 'An ERA is the electronic 835 remittance file a payer sends with an electronic payment. An EOB is the paper or PDF explanation of benefits. Both list paid amounts, adjustments and reason codes for each claim line.',
       },
     ],
     ctaTitle: 'Want ERA posting that matches the bank?',

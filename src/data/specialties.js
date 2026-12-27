@@ -589,9 +589,9 @@ export const specialties = [
     short: 'Neurology',
     slug: 'neurology',
     category: 'Medical Specialties',
-    seoTitle: 'Neurology Billing Services & Coding | DevMedSynx',
+    seoTitle: 'Neurology Medical Billing & Coding Services | DevMedSynx',
     seoDescription:
-      'Neurology billing for EMG, EEG, Botox, and complex E/M. Component modifiers and time-based procedures coded from the report.',
+      'Neurology medical billing and coding services for EMG, NCS, EEG, Botox and complex E/M. A neurology billing company that codes from the report and works denials to payment.',
     h1: 'Neurology billing for studies, Botox, and complex visits',
     lede: 'Neurology mixes long E/M, diagnostic studies, and chemodenervation. We code EMG, EEG, and Botox from the report, and we keep 26 and TC honest when the practice does not own the lab.',
     intro: [
@@ -625,6 +625,22 @@ export const specialties = [
       {
         q: 'Is neurology billing HIPAA compliant?',
         a: 'Yes. Study reports used for coding stay under limited access.',
+      },
+      {
+        q: 'What does a neurology billing company do?',
+        a: 'A neurology billing company codes visits and studies, submits claims, tracks prior authorizations for drugs such as Botox, posts payments, and appeals denials. The goal is that every EMG, EEG and infusion is paid at the contracted rate.',
+      },
+      {
+        q: 'Do you provide neurology billing services outside Texas?',
+        a: 'Yes. Billing is delivered remotely, so we support neurology practices across the United States, from Florida to California, with any major EHR.',
+      },
+      {
+        q: 'How much do neurology billing services cost?',
+        a: 'Most neurology billing services are priced as a percentage of collections. We quote after a free audit of your claims, payer mix and study volume.',
+      },
+      {
+        q: 'Is outsourced neurology billing better than billing software alone?',
+        a: 'Software submits claims; it does not count nerves from a report, chase a Botox authorization or appeal a denial. An outsourced neurology billing service does that work for you.',
       },
     ],
     relatedServices: ['medical-coding', 'medical-billing', 'credentialing'],

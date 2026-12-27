@@ -268,6 +268,21 @@ export default function BlogPost({ collection = 'blog' }) {
             </ol>
           </div>
 
+          {post.links?.length > 0 && (
+            <div className="bg-white rounded-xl border border-[#c5c5d3]/40 p-5 ambient-shadow">
+              <h3 className="text-[13px] font-semibold text-[#00236f] uppercase tracking-wider mb-3">Related pages</h3>
+              <ul className="flex flex-col gap-1">
+                {post.links.map((l) => (
+                  <li key={l.to}>
+                    <Link to={l.to} className="flex items-center justify-between gap-2 py-2 text-[14px] font-semibold text-[#1e3a8a] hover:text-[#00236f]">
+                      {l.label} <ArrowRight size={14} />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
           {related.length > 0 && (
             <div className="bg-white rounded-xl border border-[#c5c5d3]/40 p-5 ambient-shadow">
               <h3 className="text-[13px] font-semibold text-[#00236f] uppercase tracking-wider mb-4">

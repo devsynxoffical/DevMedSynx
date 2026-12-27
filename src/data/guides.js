@@ -353,6 +353,23 @@ export const specialtyGuides = {
           'E/M level not supported by medical decision making',
         ],
       },
+      {
+        h: 'Neurology CPT codes billed most often',
+        bullets: [
+          '95885 to 95887: needle EMG performed with nerve conduction studies',
+          '95907 to 95913: nerve conduction studies, by the number of studies performed',
+          '95816 and 95819: routine EEG, awake or awake and asleep',
+          '95700 to 95726: long-term EEG setup, monitoring and review by duration',
+          '64615 with J0585: chemodenervation for chronic migraine with onabotulinumtoxinA units',
+          '99204 to 99215: new and established patient visits leveled by MDM or time',
+        ],
+      },
+      {
+        h: 'Neurology billing service vs billing software',
+        p: [
+          'Neurology medical billing software submits claims, but it does not read a study report, check frequency limits or follow up a Botox authorization. A neurology billing and coding service does that work, then posts payments and appeals denials, so the practice is paid for every study it performs.',
+        ],
+      },
     ],
   },
   'hematology-oncology': {

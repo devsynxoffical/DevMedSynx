@@ -1,6 +1,97 @@
 export const posts = [
   {
+    slug: 'neurology-billing-denials',
+    title: 'Neurology Billing: The 7 Most Common Denials and How to Fix Them',
+    cardTitle: 'Neurology Billing Denials and How to Fix Them',
+    excerpt: 'EMG and NCS counts, EEG duration, Botox units and E/M levels: where neurology practices lose money and how to stop it.',
+    category: 'Specialty Billing',
+    tagClass: 'bg-[#ffdad6] text-[#93000a]',
+    date: '2026-12-27',
+    dateLabel: 'Dec 27, 2026',
+    readTime: '9 min read',
+    image: '/coding-banner.webp',
+    imageAlt: 'Neurology billing specialist reviewing an EMG report and claim',
+    description: 'The most common neurology billing denials, from EMG and nerve conduction counts to Botox units and EEG duration, with fixes a neurology practice can apply this month.',
+    links: [
+      { to: '/specialties/neurology', label: 'Neurology billing services' },
+      { to: '/services/medical-coding', label: 'Medical coding services' },
+      { to: '/learn/claim-denial-codes', label: 'Claim denial codes explained' },
+      { to: '/learn/cpt-99213-vs-99214', label: 'CPT 99213 vs 99214' },
+    ],
+    sections: [
+      {
+        heading: 'Why neurology claims get denied',
+        paragraphs: [
+          'Neurology combines long E/M visits, diagnostic studies split into professional and technical components, and high-cost drugs. Each has its own rules, and payers edit all of them closely. Most denials come from a small set of repeat problems, which makes them fixable.',
+        ],
+      },
+      {
+        heading: '1. Nerve conduction studies billed above what the report supports',
+        paragraphs: [
+          'Nerve conduction codes 95907 to 95913 are chosen by the number of studies performed, and payers compare that count with the diagnosis and medically unlikely edits. Billing a standing "full study" when the report shows fewer nerves leads to denials and recoupments. Code from the report, every time.',
+        ],
+      },
+      {
+        heading: '2. Needle EMG coded without the matching NCS code',
+        paragraphs: [
+          'When needle EMG is performed with nerve conduction studies, the add-on codes 95885 to 95887 apply instead of the standalone EMG codes. Using the wrong family triggers NCCI edits and CO-97 bundling denials.',
+        ],
+      },
+      {
+        heading: '3. EEG duration that does not match the recording',
+        paragraphs: [
+          'Routine EEG codes (95816, 95819) and long-term EEG codes (95700 to 95726) depend on the recorded duration and on who did the setup and monitoring. If the claim and the report disagree, the claim is denied or downcoded.',
+        ],
+      },
+      {
+        heading: '4. Botox units, waste and the JW or JZ modifier',
+        paragraphs: [
+          'Chemodenervation (64615 for chronic migraine) is billed with J0585 per unit. Units administered and units discarded must be documented, wasted units are reported with modifier JW, and JZ is required when no drug was discarded from a single-dose vial for Medicare. Missing modifiers or unit mismatches are among the most expensive neurology denials.',
+        ],
+      },
+      {
+        heading: '5. Prior authorization gaps',
+        paragraphs: [
+          'Botox for migraine, some imaging and long-term EEG monitoring often need prior authorization. A CO-197 denial for a missing authorization is hard to win on appeal, so authorization status should be checked before the visit, not after the denial.',
+        ],
+      },
+      {
+        heading: '6. Professional and technical components',
+        paragraphs: [
+          'When the practice reads a study but does not own the equipment, it bills the professional component with modifier 26. When it owns the equipment and someone else reads, the technical component uses modifier TC. Billing the global code in either case is a common denial and audit finding.',
+        ],
+      },
+      {
+        heading: '7. Undercoded and unsupported E/M visits',
+        paragraphs: [
+          'Neurology visits often manage several chronic conditions and prescription drugs, which supports 99214 or 99215. Providers who default to lower levels lose revenue; providers who bill high without documenting MDM invite audits. Level from MDM or total time, as written in the note.',
+        ],
+      },
+      {
+        heading: 'How to bring neurology denials down',
+        bullets: [
+          'Code studies from the final report, never from a template',
+          'Check prior authorization for drugs and long-term monitoring before scheduling',
+          'Report drug units, waste and JW or JZ on every drug line',
+          'Use 26 or TC whenever the practice does not perform both components',
+          'Track denials by CARC code and fix the step that caused each one',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'What are the most common neurology billing denials?', a: 'Nerve conduction counts that the report does not support, wrong EMG code families, EEG duration mismatches, Botox unit and JW or JZ errors, missing prior authorizations and E/M levels that do not match documentation.' },
+      { q: 'How are nerve conduction studies billed?', a: 'With 95907 to 95913, chosen by the total number of nerve conduction studies performed, plus 95885 to 95887 for needle EMG done in the same session.' },
+      { q: 'How is Botox for chronic migraine billed?', a: 'With 64615 for the injections and J0585 per unit of onabotulinumtoxinA, with discarded units reported on a JW line or JZ when nothing was discarded.' },
+      { q: 'Should a neurology practice outsource billing?', a: 'Outsourcing helps when denials, A/R days or study coding errors are rising. A neurology billing company codes from the report and appeals denials so studies are paid in full.' },
+    ],
+  },
+  {
     slug: 'medical-billing-services-cost',
+    links: [
+      { to: '/services/medical-billing', label: 'Medical billing services' },
+      { to: '/services/revenue-cycle-management', label: 'RCM services' },
+      { to: '/contact', label: 'Get a free billing audit and quote' },
+    ],
     title: 'How Much Do Medical Billing Services Cost? Pricing Models Compared',
     cardTitle: 'How Much Do Medical Billing Services Cost?',
     excerpt: 'Percentage of collections, per-claim and flat-fee pricing compared, with the hidden costs to check before you sign.',

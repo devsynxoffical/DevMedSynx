@@ -4,6 +4,73 @@
 
 export const guides = [
   {
+    slug: 'cpt-90837',
+    title: 'CPT 90837: Billing 60-Minute Psychotherapy Sessions Correctly',
+    cardTitle: 'CPT 90837 Billing Guide (and 90832, 90834)',
+    excerpt: 'Time rules, documentation, add-on codes and telehealth for the most used psychotherapy code.',
+    category: 'Coding',
+    tagClass: 'bg-[#b6c4ff] text-[#264191]',
+    date: '2026-12-29',
+    dateLabel: 'Dec 29, 2026',
+    readTime: '7 min read',
+    image: '/services-hero.webp',
+    imageAlt: 'Therapist documenting session time for a psychotherapy claim',
+    description: 'CPT 90837 explained: the 53-minute rule, 90832 and 90834 time ranges, add-on codes 90785 and 90838, telehealth billing and documentation that survives audits.',
+    links: [
+      { to: '/specialties/mental-health-counseling', label: 'Mental health billing services' },
+      { to: '/specialties/psychiatry', label: 'Psychiatry billing services' },
+      { to: '/learn/claim-denial-codes', label: 'Claim denial codes' },
+      { to: '/learn/cpt-99213-vs-99214', label: 'CPT 99213 vs 99214' },
+    ],
+    sections: [
+      {
+        heading: 'What CPT 90837 is',
+        paragraphs: [
+          'CPT 90837 is individual psychotherapy with the patient and/or family member for 60 minutes. Because CPT time rules let a code be reported once the midpoint is passed, 90837 applies to sessions of 53 minutes or more of face-to-face psychotherapy time.',
+        ],
+      },
+      {
+        heading: 'Psychotherapy time ranges',
+        bullets: [
+          '90832: 30 minutes, reported for 16 to 37 minutes',
+          '90834: 45 minutes, reported for 38 to 52 minutes',
+          '90837: 60 minutes, reported for 53 minutes or more',
+          'Under 16 minutes: psychotherapy is not separately reportable',
+          '90839 and +90840: psychotherapy for crisis, used instead of the time codes when the session is a crisis',
+        ],
+      },
+      {
+        heading: 'Add-on codes used with psychotherapy',
+        bullets: [
+          '+90785: interactive complexity, when communication factors complicate the session',
+          '+90833, +90836, +90838: psychotherapy added to an E/M visit by a prescriber, by time (90838 for 53 minutes or more)',
+          'Family therapy uses 90846 (without the patient) or 90847 (with the patient), not 90837',
+        ],
+      },
+      {
+        heading: 'Documentation that supports 90837',
+        bullets: [
+          'Start and stop times, or total psychotherapy minutes, in the note',
+          'The therapeutic interventions used and the patient response',
+          'The treatment plan goals the session addressed',
+          'Why a 60-minute session was clinically needed when the payer asks for it',
+        ],
+      },
+      {
+        heading: 'Telehealth and payer rules',
+        paragraphs: [
+          'Psychotherapy by video is billed with the same codes. Place of service is 02 or 10 depending on where the patient is, and some payers also require modifier 95 (or 93 for audio-only where allowed). Some commercial payers watch 90837 frequency or require authorization after a set number of visits, so check each contract.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'How many minutes is CPT 90837?', a: '90837 is a 60-minute psychotherapy code reported when face-to-face psychotherapy time is 53 minutes or more.' },
+      { q: 'What is the difference between 90834 and 90837?', a: '90834 covers 38 to 52 minutes of psychotherapy and 90837 covers 53 minutes or more. The documented time decides which code applies.' },
+      { q: 'Can 90837 be billed for telehealth?', a: 'Yes. Use the same code with telehealth place of service 02 or 10 and any modifier the payer requires, such as 95.' },
+      { q: 'Does 90837 trigger audits?', a: 'Payers review practices that bill 90837 far more often than peers. Accurate time documentation and medical necessity in each note are the protection.' },
+    ],
+  },
+  {
     slug: 'modifier-25',
     title: 'Modifier 25: When to Use It and How to Avoid Denials',
     cardTitle: 'Modifier 25 Explained: Rules, Examples and Denials',

@@ -639,6 +639,10 @@ export const specialties = [
         a: 'Most neurology billing services are priced as a percentage of collections. We quote after a free audit of your claims, payer mix and study volume.',
       },
       {
+        q: 'Do I need new neurology billing software to work with you?',
+        a: 'No. We work in the EHR and practice management system you already use, including patient billing and invoicing, so there is no software migration.',
+      },
+      {
         q: 'Is outsourced neurology billing better than billing software alone?',
         a: 'Software submits claims; it does not count nerves from a report, chase a Botox authorization or appeal a denial. An outsourced neurology billing service does that work for you.',
       },

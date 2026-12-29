@@ -476,9 +476,9 @@ export const services = [
     slug: 'healthcare-seo',
     short: 'Healthcare SEO',
     blurb: 'Local search and specialty content that helps patients find the practice, then book.',
-    seoTitle: 'Healthcare SEO for Specialty Practices | Local Search',
+    seoTitle: 'Medical SEO Company in Austin, TX | Healthcare SEO Services',
     seoDescription:
-      'Healthcare SEO for specialty practices. Local map pack, Google Business, and condition pages that help patients find the clinic and book. HIPAA safe content.',
+      'Healthcare and medical SEO agency based in Austin, Texas. SEO for doctors, surgeons, orthopedic practices and med spas: map pack, Google Business and HIPAA safe pages.',
     h1: 'Healthcare SEO that helps patients find the practice, then book',
     headline: 'Patients find the practice, then book.',
     lede: 'Healthcare SEO for specialty practices is local search, condition pages, and Google Business work aimed at the care you actually deliver. No generic blog farm. Calls and form fills are tracked back to the page that earned them.',
@@ -523,6 +523,8 @@ export const services = [
       'Mental health',
       'Cardiology',
       'Multi-location groups',
+      'Surgeons',
+      'Med spas',
     ],
     faqsTitle: 'Healthcare SEO FAQ',
     faqs: [
@@ -541,6 +543,18 @@ export const services = [
       {
         q: 'Do you write the pages or only advise?',
         a: 'We write and ship specialty pages and GBP updates, then send review replies for you to approve. You keep clinical sign-off.',
+      },
+      {
+        q: 'Are you a medical SEO company in Austin?',
+        a: 'Yes. DevMedSynx is based in Austin, Texas and works with practices in Austin, Fort Worth, Dallas, Houston and across the United States.',
+      },
+      {
+        q: 'Do you offer orthopedic SEO?',
+        a: 'Yes. Orthopedic SEO covers pages for each procedure and condition (joint replacement, sports medicine, spine), location pages for each clinic, and Google Business Profiles that rank in the map pack for orthopedic searches.',
+      },
+      {
+        q: 'Do you do SEO for surgeons and med spas?',
+        a: 'Yes. Surgeon SEO focuses on procedure pages, surgeon profiles and reviews. Med spa SEO focuses on treatment pages, local map rankings and before-and-after content that follows advertising rules.',
       },
     ],
     ctaTitle: 'Want patients to find this practice in local search?',

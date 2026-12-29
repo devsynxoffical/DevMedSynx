@@ -231,6 +231,22 @@ export const serviceGuides = {
           'Marketing tools must not capture protected health information. That rules out some tracking pixels on patient forms and portal pages. A healthcare SEO partner should set up analytics and conversion tracking that measure results without exposing PHI.',
         ],
       },
+      {
+        h: 'Medical SEO in Austin and across Texas',
+        p: [
+          'DevMedSynx is based in Austin, Texas. Austin, Fort Worth, Dallas and Houston are competitive markets where the map pack decides which practice gets the call. Local medical SEO there means one optimized Google Business Profile per location, location pages with real directions and insurance details, and reviews that keep coming in.',
+        ],
+      },
+      {
+        h: 'SEO for orthopedic practices, surgeons and med spas',
+        bullets: [
+          'Orthopedic SEO: one page per procedure and condition, such as knee replacement, rotator cuff repair and spine care',
+          'Surgeon SEO: surgeon profile pages with credentials, procedures and reviews, linked from each procedure page',
+          'Med spa SEO: treatment pages, pricing guidance and local map rankings for each service',
+          'SEO for doctors and medical professionals: condition pages patients search before they book',
+          'Structured data for physicians, medical clinics and FAQs on every key page',
+        ],
+      },
     ],
   },
 };
@@ -368,6 +384,12 @@ export const specialtyGuides = {
         h: 'Neurology billing service vs billing software',
         p: [
           'Neurology medical billing software submits claims, but it does not read a study report, check frequency limits or follow up a Botox authorization. A neurology billing and coding service does that work, then posts payments and appeals denials, so the practice is paid for every study it performs.',
+        ],
+      },
+      {
+        h: 'Neurology patient billing and invoicing',
+        p: [
+          'Patient invoicing in neurology starts only after the primary and secondary payers have paid, because studies and drug claims often adjust after the first remit. We work inside your existing EHR and practice management software, post every ERA, and send patient statements that match the explanation of benefits, with payment plans for high deductibles.',
         ],
       },
     ],

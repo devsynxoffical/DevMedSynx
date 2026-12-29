@@ -41,7 +41,7 @@ Learning Center
 - [x] Modifier 25
 - [x] Modifier 59 and X modifiers
 - [x] CPT 99213 vs 99214
-- [ ] CPT 90837 and psychotherapy codes
+- [x] CPT 90837 and psychotherapy codes
 - [ ] Place of service codes
 - [ ] ERA vs EOB
 - [ ] What is a clean claim (clean claim rate)
@@ -52,6 +52,11 @@ Learning Center
 - [ ] G2211 add-on code
 - [ ] Chronic care management billing (99490)
 - [ ] CAQH ProView
+
+## Queue additions from Search Console (Dec 29)
+- [ ] Blog: Orthopedic SEO: how orthopedic practices rank in local search
+- [ ] Blog: Medical SEO for med spas
+- [ ] Guide: Telehealth place of service and modifiers (POS 02, 10, modifier 95)
 
 ## Off-site (needs the owner)
 - Google Business Profile with the real address

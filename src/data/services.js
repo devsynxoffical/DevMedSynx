@@ -387,6 +387,10 @@ export const services = [
         a: 'Outsourcing makes sense when posting runs days behind, unapplied cash builds up, or denials are missed inside zero-dollar ERAs. An outsourced team posts every business day and flags underpayments.',
       },
       {
+        q: 'How much do payment posting services cost?',
+        a: 'Payment posting is usually included in full medical billing priced as a percentage of collections. Standalone posting is often priced per transaction or by monthly volume. We quote after reviewing your remittance volume.',
+      },
+      {
         q: 'What is the difference between an ERA and an EOB?',
         a: 'An ERA is the electronic 835 remittance file a payer sends with an electronic payment. An EOB is the paper or PDF explanation of benefits. Both list paid amounts, adjustments and reason codes for each claim line.',
       },

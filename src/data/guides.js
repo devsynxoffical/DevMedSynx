@@ -204,6 +204,29 @@ export const serviceGuides = {
           'Payer recoupments and offsets',
         ],
       },
+      {
+        h: 'What payment posting services include',
+        bullets: [
+          'Daily ERA 835 auto-posting with manual review of every exception',
+          'Manual posting of paper EOBs, patient payments and lockbox deposits',
+          'Contractual adjustments checked against your fee schedule',
+          'Zero-pay and denial lines routed to denial management the same day',
+          'Unapplied cash, credit balances and refunds worked to zero',
+          'Daily reconciliation of posted totals to the bank deposit',
+        ],
+      },
+      {
+        h: 'Auto-posting vs manual posting',
+        p: [
+          'Most payers send ERAs that a practice management system can auto-post, but auto-posting only handles clean lines. Partial payments, takebacks, bundled lines and claims that do not match are left in an exception queue. Outsourced payment posting services work that queue every day, which is where underpayments and hidden denials are found.',
+        ],
+      },
+      {
+        h: 'How much payment posting services cost',
+        p: [
+          'Payment posting is usually included in a full medical billing service priced as a percentage of collections. As a standalone service it is often priced per transaction or as a monthly fee based on volume. We quote after reviewing your remittance volume and payer mix.',
+        ],
+      },
     ],
   },
   'healthcare-seo': {

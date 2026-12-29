@@ -591,7 +591,7 @@ export const specialties = [
     category: 'Medical Specialties',
     seoTitle: 'Neurology Medical Billing & Coding Services | DevMedSynx',
     seoDescription:
-      'Neurology medical billing and coding services for EMG, NCS, EEG, Botox and complex E/M. A neurology billing company that codes from the report and works denials to payment.',
+      'Neurology medical billing services and coding for EMG, NCS, EEG, Botox and complex E/M. A neurology billing company that codes from the report, works denials and supports practices nationwide.',
     h1: 'Neurology billing for studies, Botox, and complex visits',
     lede: 'Neurology mixes long E/M, diagnostic studies, and chemodenervation. We code EMG, EEG, and Botox from the report, and we keep 26 and TC honest when the practice does not own the lab.',
     intro: [

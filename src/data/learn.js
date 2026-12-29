@@ -211,6 +211,7 @@ export const guides = [
     links: [
       { to: '/services/medical-coding', label: 'Medical coding services' },
       { to: '/specialties/internal-medicine', label: 'Internal medicine billing' },
+      { to: '/specialties/neurology', label: 'Neurology medical billing services' },
       { to: '/learn/modifier-25', label: 'Modifier 25 explained' },
     ],
     sections: [
@@ -264,6 +265,7 @@ export const guides = [
     links: [
       { to: '/services/medical-billing', label: 'Medical billing services' },
       { to: '/services/revenue-cycle-management', label: 'Denial management and RCM' },
+      { to: '/services/payment-posting', label: 'Payment posting services' },
       { to: '/learn/timely-filing-limits', label: 'Timely filing limits' },
     ],
     title: 'Claim Denial Codes Explained: CO, PR, OA and the Most Common CARCs',

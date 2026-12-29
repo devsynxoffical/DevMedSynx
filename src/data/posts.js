@@ -1,5 +1,75 @@
 export const posts = [
   {
+    slug: 'orthopedic-seo',
+    title: 'Orthopedic SEO: How Orthopedic Practices Rank in Local Search',
+    cardTitle: 'Orthopedic SEO: Guide for Orthopedic Practices',
+    excerpt: 'How orthopedic practices win the map pack and rank procedure pages for joint replacement, sports medicine and spine care.',
+    category: 'Marketing',
+    tagClass: 'bg-[#d4e3ff] text-[#004883]',
+    date: '2026-12-29',
+    dateLabel: 'Dec 29, 2026',
+    readTime: '8 min read',
+    image: '/services-hero.webp',
+    imageAlt: 'Orthopedic practice reviewing local search rankings',
+    description: 'Orthopedic SEO explained: Google Business Profile, procedure and condition pages, surgeon profiles, reviews and HIPAA safe tracking that bring orthopedic patients to book.',
+    links: [
+      { to: '/services/healthcare-seo', label: 'Healthcare SEO services' },
+      { to: '/specialties/orthopedics', label: 'Orthopedic billing services' },
+      { to: '/specialties/orthopedic-surgery', label: 'Orthopedic surgery billing' },
+      { to: '/contact', label: 'Request a free SEO review' },
+    ],
+    sections: [
+      {
+        heading: 'How patients find an orthopedic practice',
+        paragraphs: [
+          'Orthopedic patients search in two ways: by problem ("knee pain specialist near me", "torn rotator cuff surgeon") and by procedure ("ACL reconstruction", "hip replacement surgeon Austin"). Local intent dominates, so the Google map pack and the first organic results decide which practice gets the call. Orthopedic SEO is the work of ranking for both kinds of searches in every city the practice serves.',
+        ],
+      },
+      {
+        heading: 'Google Business Profile comes first',
+        bullets: [
+          'One verified profile per clinic location, with orthopedic surgeon or orthopedic clinic as the primary category',
+          'Services listed by procedure: joint replacement, sports medicine, spine, hand and foot and ankle care',
+          'Hours, phone and address that match the website and directories exactly',
+          'Weekly photos and posts, and every review answered without sharing health information',
+        ],
+      },
+      {
+        heading: 'Procedure and condition pages',
+        paragraphs: [
+          'Each procedure and major condition needs its own page: what it is, who is a candidate, recovery time, the surgeons who perform it and the locations that offer it. One thin "services" page cannot rank for knee replacement, ACL repair and carpal tunnel at once. Pages should be reviewed by a clinician and answer the questions patients ask before booking.',
+        ],
+      },
+      {
+        heading: 'Surgeon profiles and reviews',
+        paragraphs: [
+          'Patients often choose the surgeon before the practice. A profile page for each surgeon, with training, procedures, locations and reviews, ranks for surgeon-name searches and links to each procedure page. Reviews on Google and healthcare directories are one of the strongest local ranking signals, so requesting them after every good outcome matters.',
+        ],
+      },
+      {
+        heading: 'Technical SEO and tracking',
+        bullets: [
+          'Fast, mobile-friendly pages with physician, medical clinic and FAQ structured data',
+          'Location pages for each clinic with directions, parking and accepted insurance',
+          'Call and form tracking that measures bookings without sending health information to ad or analytics tools',
+          'Monthly reporting by procedure and location, not just total traffic',
+        ],
+      },
+      {
+        heading: 'How long orthopedic SEO takes',
+        paragraphs: [
+          'Google Business Profile fixes and review growth can move map rankings within weeks. New procedure pages usually take two to six months to reach the first page in competitive cities such as Austin, Dallas or Houston. The practices that win add and improve pages every month.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'What is orthopedic SEO?', a: 'Search engine optimization for orthopedic practices: Google Business Profiles, procedure and condition pages, surgeon profiles, reviews and technical fixes that help patients find and book the practice.' },
+      { q: 'How long does orthopedic SEO take to work?', a: 'Map pack improvements can show in weeks. New procedure pages usually take two to six months to reach page one in competitive cities.' },
+      { q: 'Do you offer orthopedic SEO in Austin?', a: 'Yes. DevMedSynx is based in Austin, Texas and provides orthopedic and healthcare SEO for practices in Texas and across the United States.' },
+      { q: 'Is orthopedic SEO HIPAA compliant?', a: 'It should be. Tracking must measure calls and forms without sending protected health information to analytics or ad platforms, and review replies must not confirm that someone is a patient.' },
+    ],
+  },
+  {
     slug: 'neurology-billing-denials',
     title: 'Neurology Billing: The 7 Most Common Denials and How to Fix Them',
     cardTitle: 'Neurology Billing Denials and How to Fix Them',
@@ -90,6 +160,7 @@ export const posts = [
     links: [
       { to: '/services/medical-billing', label: 'Medical billing services' },
       { to: '/services/revenue-cycle-management', label: 'RCM services' },
+      { to: '/services/payment-posting', label: 'Payment posting services' },
       { to: '/contact', label: 'Get a free billing audit and quote' },
     ],
     title: 'How Much Do Medical Billing Services Cost? Pricing Models Compared',

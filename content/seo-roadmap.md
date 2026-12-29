@@ -54,7 +54,7 @@ Learning Center
 - [ ] CAQH ProView
 
 ## Queue additions from Search Console (Dec 29)
-- [ ] Blog: Orthopedic SEO: how orthopedic practices rank in local search
+- [x] Blog: Orthopedic SEO: how orthopedic practices rank in local search
 - [ ] Blog: Medical SEO for med spas
 - [ ] Guide: Telehealth place of service and modifiers (POS 02, 10, modifier 95)
 

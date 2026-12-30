@@ -14,6 +14,7 @@ ErrorDocument 404 /404.html
   RewriteRule ^specialties/mental-health-billing/?$ https://devmedsynx.com/specialties/mental-health-counseling [L,R=301]
   RewriteRule ^specialties/telehealth-billing/?$ https://devmedsynx.com/specialties/mental-health-counseling [L,R=301]
   RewriteRule ^pricing/?$ https://devmedsynx.com/services/medical-billing [L,R=301]
+RewriteRule ^specialties/obgyn/?$ https://devmedsynx.com/specialties/gynecology-obstetrics [L,R=301]
   RewriteBase /
 
   # 1. One canonical host: https://devmedsynx.com

@@ -27,7 +27,7 @@ Evening session
 ## Content queue
 Blog
 - [x] How much do medical billing services cost
-- [ ] Signs it is time to outsource medical billing
+- [x] Signs it is time to outsource medical billing
 - [x] Neurology billing: the most common denials and how to fix them
 - [ ] How to choose a medical billing company: 12 questions to ask
 - [ ] Revenue cycle KPIs every practice should track
@@ -59,6 +59,8 @@ Learning Center
 - [ ] Guide: Telehealth billing modifiers (95, 93, GT, FQ)
 - [ ] Guide: CO-16 denial code in depth
 - [ ] Guide: CO-197 prior authorization denials
+- [ ] Guide: Modifier FX and FY (X-ray film and computed radiography)
+- [ ] Guide: Medicaid timely filing by state (how to find it)
 
 ## Off-site (needs the owner)
 - Google Business Profile with the real address

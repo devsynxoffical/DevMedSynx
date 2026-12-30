@@ -1,5 +1,80 @@
 export const posts = [
   {
+    slug: 'signs-to-outsource-medical-billing',
+    title: '9 Signs It Is Time to Outsource Medical Billing',
+    cardTitle: '9 Signs It Is Time to Outsource Medical Billing',
+    excerpt: 'Rising denials, aging A/R and staff turnover are the clearest signals that in-house billing is costing more than it should.',
+    category: 'Strategy',
+    tagClass: 'bg-[#b6c4ff] text-[#264191]',
+    date: '2026-12-30',
+    dateLabel: 'Dec 30, 2026',
+    readTime: '8 min read',
+    image: '/command-center.webp',
+    imageAlt: 'Practice owner reviewing aging A/R and denial reports',
+    description: 'Nine signs a medical practice should outsource billing: rising denial rate, A/R over 90 days, slow posting, staff turnover, coding backlogs and more, with the KPIs to check.',
+    links: [
+      { to: '/services/medical-billing', label: 'Medical billing services' },
+      { to: '/services/revenue-cycle-management', label: 'Revenue cycle management' },
+      { to: '/blog/medical-billing-services-cost', label: 'What medical billing services cost' },
+      { to: '/learn/claim-denial-codes', label: 'Claim denial codes list' },
+      { to: '/contact', label: 'Get a free billing audit' },
+    ],
+    sections: [
+      {
+        heading: 'Why the decision is usually made too late',
+        paragraphs: [
+          'Most practices outsource billing after a crisis: a biller quits, a payer changes rules, or cash flow drops sharply. By then months of revenue may be past timely filing limits. The signs below show up earlier, in reports your practice management system already produces.',
+        ],
+      },
+      {
+        heading: '1. Your denial rate keeps climbing',
+        paragraphs: ['A first-pass denial rate above roughly 5 to 10 percent means claims are leaving with errors. Each denial costs staff time to rework, and many are never appealed.'],
+      },
+      {
+        heading: '2. A/R over 90 days keeps growing',
+        paragraphs: ['When a growing share of receivables is older than 90 days, follow-up is not keeping pace. Old claims get harder to collect every week and some will hit filing deadlines.'],
+      },
+      {
+        heading: '3. Days in A/R are above 40 to 50',
+        paragraphs: ['Well-run practices often collect in 30 to 40 days. Higher numbers usually point to slow submission, unworked rejections or missing follow-up.'],
+      },
+      {
+        heading: '4. Payments are posted days or weeks late',
+        paragraphs: ['Late posting hides denials and underpayments, delays secondary claims and sends patients wrong statements. If ERAs sit unposted, problems are invisible until it is too late.'],
+      },
+      {
+        heading: '5. One person holds all the billing knowledge',
+        paragraphs: ['If billing stops when one employee is on vacation or leaves, the practice carries a single point of failure. Turnover in billing roles is common, and each replacement takes months to train.'],
+      },
+      {
+        heading: '6. Coding is behind or undercoded',
+        paragraphs: ['Charts waiting days for coding delay cash. Providers who default to lower E/M levels to stay safe leave revenue on every visit.'],
+      },
+      {
+        heading: '7. Credentialing and authorizations slip',
+        paragraphs: ['New providers seeing patients before enrollment is complete, or services performed without prior authorization, create denials that are hard to recover.'],
+      },
+      {
+        heading: '8. You do not get clear monthly reports',
+        paragraphs: ['If nobody can tell you the clean claim rate, denial rate by reason code and net collection rate each month, billing is not being managed, only processed.'],
+      },
+      {
+        heading: '9. Providers and managers spend time on billing',
+        paragraphs: ['When physicians answer payer calls or the office manager works denials at night, the cost is far higher than a billing fee.'],
+      },
+      {
+        heading: 'What to do next',
+        paragraphs: ['If three or more of these apply, compare your numbers with what an outsourced billing company commits to. A free billing audit shows denial causes, aging A/R and undercoding, so the decision is based on your data, not guesswork.'],
+      },
+    ],
+    faqs: [
+      { q: 'When should a practice outsource medical billing?', a: 'When denials, A/R over 90 days or days in A/R keep rising, when posting falls behind, or when billing depends on one person. Three or more of these signs usually justify comparing outsourced billing.' },
+      { q: 'What is a good denial rate for a medical practice?', a: 'Many practices aim for a first-pass denial rate under 5 percent. Rates above 10 percent usually point to process problems in eligibility, coding or claim scrubbing.' },
+      { q: 'Will outsourcing billing mean losing control?', a: 'Not with the right partner. You keep access to your practice management system and receive monthly reports on collections, denials and A/R.' },
+      { q: 'How fast does outsourced billing improve cash flow?', a: 'Clean claim submission improves within weeks. Recovering old A/R and lowering denial rates usually takes two to three months.' },
+    ],
+  },
+  {
     slug: 'orthopedic-seo',
     title: 'Orthopedic SEO: How Orthopedic Practices Rank in Local Search',
     cardTitle: 'Orthopedic SEO: Guide for Orthopedic Practices',

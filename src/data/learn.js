@@ -401,6 +401,7 @@ export const guides = [
       {
         heading: 'More denial codes practices see often',
         bullets: [
+          'CO-55: the procedure, treatment or drug is deemed experimental or investigational by the payer. Appeal with peer-reviewed evidence and the payer policy, or get a signed patient agreement before the service.',
           'CO-96: non-covered charge. Check the plan benefits and whether a signed waiver or ABN allows billing the patient.',
           'CO-151: the payer deems the information submitted does not support this many services or this frequency. Send documentation of medical necessity for the units or visits.',
           'CO-167: the diagnosis is not covered. Review the coverage policy and code the condition that was actually treated to the highest specificity.',
@@ -428,6 +429,7 @@ export const guides = [
       { q: 'What does CO mean on a denial?', a: 'CO stands for contractual obligation. The adjusted amount is the provider\'s responsibility under the payer contract and cannot be billed to the patient.' },
       { q: 'What is the difference between a CARC and a RARC?', a: 'A claim adjustment reason code (CARC) explains why a claim or line was paid differently than billed. A remittance advice remark code (RARC) adds detail, such as which field was missing.' },
       { q: 'Is CO-45 a denial?', a: 'Usually not. CO-45 means the charge was more than the allowed amount, and the difference is written off under the contract. It is a normal adjustment.' },
+      { q: 'What does denial code CO-55 mean?', a: 'CO-55 means the payer considers the procedure, treatment or drug experimental or investigational, so it is not covered. Appeal with clinical evidence and the coverage policy, or confirm coverage before the service.' },
       { q: 'What does denial code CO-226 mean?', a: 'CO-226 means the payer requested information from the billing or rendering provider, such as medical records or a form, and it was not received in time or was incomplete. Send the complete information and request reprocessing.' },
       { q: 'How do I fix a CO-16 denial?', a: 'Look at the RARC on the same line to see what was missing or invalid, correct that field in the claim and resubmit it as a corrected claim.' },
     ],
@@ -440,7 +442,7 @@ export const guides = [
       { to: '/learn/claim-denial-codes', label: 'Claim denial codes' },
     ],
     title: 'Timely Filing Limits: Deadlines for Claims, Corrections and Appeals',
-    cardTitle: 'Timely Filing Limits for Medicare, Medicaid and Commercial Payers',
+    cardTitle: 'Timely Filing Limits: Medicare, Medicaid (TFL)',
     excerpt: 'How timely filing works, the Medicare one-year rule, and how practices avoid CO-29 write-offs.',
     category: 'Claims',
     tagClass: 'bg-[#d4e3ff] text-[#004883]',
@@ -471,6 +473,13 @@ export const guides = [
         ],
       },
       {
+        heading: 'Medicaid timely filing (TFL) for corrected claims',
+        paragraphs: [
+          'Federal rules require state Medicaid programs to set a timely filing limit (TFL) of no more than 12 months from the date of service for initial claims, and many states and Medicaid managed care plans set shorter windows. Corrected claims, voids and resubmissions usually have their own deadline, often counted from the date of the original remittance or denial rather than the date of service.',
+          'Submit a corrected claim with frequency code 7 (replacement) and the original claim number, or code 8 to void, as the state requires. Check the state Medicaid provider manual and each managed care contract, because the rules differ by state and by plan.',
+        ],
+      },
+      {
         heading: 'How practices miss deadlines',
         bullets: [
           'Claims stuck in rejection status at the clearinghouse that nobody works',
@@ -495,6 +504,7 @@ export const guides = [
       { q: 'What is the timely filing limit for Medicare?', a: 'For Original Medicare, claims must be filed within 12 months (one calendar year) of the date of service. Medicare Advantage plans set their own limits.' },
       { q: 'What denial code is used for timely filing?', a: 'CO-29: the time limit for filing has expired. Because it is a contractual adjustment, the amount generally cannot be billed to the patient.' },
       { q: 'Can a timely filing denial be appealed?', a: 'Yes, but usually only with proof that the claim was submitted on time, such as a clearinghouse acceptance report or payer acknowledgment, or a documented exception the payer recognizes.' },
+      { q: 'What is the Medicaid timely filing limit for corrected claims?', a: 'It depends on the state and managed care plan. Corrected claims often have a separate window counted from the original remittance date. The state Medicaid provider manual lists the exact deadline.' },
       { q: 'Where do I find a payer\'s timely filing limit?', a: 'In your provider contract and the payer\'s provider manual. Limits differ by payer and plan and can change, so confirm them at least once a year.' },
     ],
   },

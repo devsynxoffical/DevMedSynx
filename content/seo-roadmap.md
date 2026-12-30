@@ -42,7 +42,7 @@ Learning Center
 - [x] Modifier 59 and X modifiers
 - [x] CPT 99213 vs 99214
 - [x] CPT 90837 and psychotherapy codes
-- [ ] Place of service codes
+- [x] Place of service codes
 - [ ] ERA vs EOB
 - [ ] What is a clean claim (clean claim rate)
 - [ ] Days in A/R
@@ -56,7 +56,9 @@ Learning Center
 ## Queue additions from Search Console (Dec 29)
 - [x] Blog: Orthopedic SEO: how orthopedic practices rank in local search
 - [ ] Blog: Medical SEO for med spas
-- [ ] Guide: Telehealth place of service and modifiers (POS 02, 10, modifier 95)
+- [ ] Guide: Telehealth billing modifiers (95, 93, GT, FQ)
+- [ ] Guide: CO-16 denial code in depth
+- [ ] Guide: CO-197 prior authorization denials
 
 ## Off-site (needs the owner)
 - Google Business Profile with the real address

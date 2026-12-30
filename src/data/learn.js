@@ -4,6 +4,80 @@
 
 export const guides = [
   {
+    slug: 'place-of-service-codes',
+    title: 'Place of Service Codes: POS 02, 10, 11, 22 and More Explained',
+    cardTitle: 'Place of Service Codes List (POS 02, 10, 11, 22)',
+    excerpt: 'The POS codes practices use most, facility vs non-facility payment, and how to code telehealth correctly.',
+    category: 'Claims',
+    tagClass: 'bg-[#d4e3ff] text-[#004883]',
+    date: '2026-12-30',
+    dateLabel: 'Dec 30, 2026',
+    readTime: '7 min read',
+    image: '/command-center.webp',
+    imageAlt: 'Billing specialist checking place of service on a claim',
+    description: 'Place of service codes list for medical billing: POS 02 and 10 for telehealth, 11 office, 19 and 22 outpatient hospital, 21 inpatient, 24 ASC, plus facility vs non-facility rates.',
+    links: [
+      { to: '/services/medical-billing', label: 'Medical billing services' },
+      { to: '/specialties/mental-health-counseling', label: 'Mental health and telehealth billing' },
+      { to: '/learn/cpt-90837', label: 'CPT 90837 billing guide' },
+      { to: '/learn/claim-denial-codes', label: 'Claim denial codes' },
+    ],
+    sections: [
+      {
+        heading: 'What a place of service code is',
+        paragraphs: [
+          'A place of service (POS) code is the two-digit code in item 24B of the CMS-1500 claim, or its electronic equivalent, that tells the payer where the service was provided. It drives payment: many services are paid at a lower facility rate when performed in a hospital or other facility, because the facility bills separately for its costs.',
+        ],
+      },
+      {
+        heading: 'Place of service codes used most often',
+        bullets: [
+          'POS 02: telehealth provided other than in the patient\'s home',
+          'POS 10: telehealth provided in the patient\'s home',
+          'POS 11: office',
+          'POS 12: home (in-person home visit)',
+          'POS 19: off-campus outpatient hospital',
+          'POS 20: urgent care facility',
+          'POS 21: inpatient hospital',
+          'POS 22: on-campus outpatient hospital',
+          'POS 23: emergency room, hospital',
+          'POS 24: ambulatory surgical center',
+          'POS 31: skilled nursing facility',
+          'POS 32: nursing facility',
+          'POS 49: independent clinic',
+          'POS 81: independent laboratory',
+        ],
+      },
+      {
+        heading: 'Facility vs non-facility payment',
+        paragraphs: [
+          'The Medicare physician fee schedule has two rates for many codes. The non-facility rate applies in settings such as the office (POS 11), where the practice pays for staff, space and supplies. The facility rate applies in hospitals, ASCs and skilled nursing facilities (for example POS 19, 21, 22, 23, 24 and 31) and is lower. Reporting POS 11 for a service done in a hospital outpatient department overstates payment and is a common audit finding.',
+        ],
+      },
+      {
+        heading: 'Telehealth: POS 02 vs POS 10',
+        paragraphs: [
+          'Use POS 10 when the patient is at home and POS 02 when the patient is somewhere else, such as a clinic. Medicare also expects modifier 95 on many telehealth claims, and audio-only services may need modifier 93. Commercial and Medicaid plans set their own rules, so check each payer before billing virtual visits.',
+        ],
+      },
+      {
+        heading: 'Common POS errors',
+        bullets: [
+          'Office POS 11 used for services performed in a hospital outpatient department',
+          'Telehealth billed with POS 11 when the payer requires 02 or 10',
+          'POS on the claim not matching the location on the facility claim',
+          'Home visits billed as office visits',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'What is place of service code 11?', a: 'POS 11 is the office: a location where the provider routinely provides health services and the practice bears the costs. It is usually paid at the non-facility rate.' },
+      { q: 'What is the difference between POS 02 and POS 10?', a: 'Both are telehealth. POS 10 is used when the patient is in their home, and POS 02 when the patient is in another location such as a clinic.' },
+      { q: 'What is the difference between POS 19 and POS 22?', a: 'POS 22 is an on-campus outpatient hospital department and POS 19 an off-campus outpatient hospital department. Both are paid at the facility rate for the professional service.' },
+      { q: 'Where does the place of service code go on a claim?', a: 'In item 24B of the CMS-1500 form for each service line, or the matching field of the electronic 837P claim.' },
+    ],
+  },
+  {
     slug: 'cpt-90837',
     title: 'CPT 90837: Billing 60-Minute Psychotherapy Sessions Correctly',
     cardTitle: 'CPT 90837 Billing Guide (and 90832, 90834)',
@@ -232,6 +306,15 @@ export const guides = [
         ],
       },
       {
+        heading: '99214 requirements at a glance',
+        bullets: [
+          'Established patient, office or outpatient evaluation and management (E/M) visit',
+          'Moderate medical decision making, meeting two of three elements: problems, data, risk',
+          'Or at least 30 minutes of total provider time on the date of the encounter',
+          'History and exam documented as medically appropriate',
+        ],
+      },
+      {
         heading: 'MDM for 99214 (moderate)',
         paragraphs: ['Two of the three MDM elements must be met at the moderate level:'],
         bullets: [
@@ -255,6 +338,7 @@ export const guides = [
     ],
     faqs: [
       { q: 'What is the difference between 99213 and 99214?', a: '99213 is an established patient visit with low medical decision making or at least 20 minutes of total time. 99214 requires moderate medical decision making or at least 30 minutes.' },
+      { q: 'What are the requirements for 99214?', a: 'CPT 99214 is an established patient E/M visit with moderate medical decision making, or at least 30 minutes of total provider time on the date of the encounter.' },
       { q: 'Does prescription drug management make a visit 99214?', a: 'Prescription drug management meets moderate risk. Combined with a moderate problem level or moderate data, it supports 99214.' },
       { q: 'Can I bill 99214 based on time?', a: 'Yes. If the provider spends at least 30 minutes on the date of the encounter on that patient, documented in the note, 99214 can be billed on time.' },
       { q: 'Is billing 99214 an audit risk?', a: 'Not when the note supports it. Risk comes from levels that do not match documentation, in either direction.' },
@@ -269,7 +353,7 @@ export const guides = [
       { to: '/learn/timely-filing-limits', label: 'Timely filing limits' },
     ],
     title: 'Claim Denial Codes Explained: CO, PR, OA and the Most Common CARCs',
-    cardTitle: 'Claim Denial Codes Explained (CO-16, CO-45, CO-97, CO-197)',
+    cardTitle: 'Denial Codes List: CO-16, CO-97, CO-197, CO-226',
     excerpt: 'What group codes and claim adjustment reason codes mean on an ERA, and how to fix the denials practices see most.',
     category: 'Denials',
     tagClass: 'bg-[#ffdad6] text-[#93000a]',
@@ -278,7 +362,7 @@ export const guides = [
     readTime: '10 min read',
     image: '/coding-banner.webp',
     imageAlt: 'Billing specialist reviewing claim adjustment codes on a remittance',
-    description: 'A practical guide to claim denial codes: CO, PR, OA and PI group codes, plus what CO-16, CO-45, CO-50, CO-97, CO-197 and other common CARCs mean and how to fix them.',
+    description: 'Claim denial codes list with fixes: CO, PR, OA and PI group codes, plus CO-16, CO-45, CO-50, CO-97, CO-151, CO-197, CO-226, CO-236 and other common CARCs.',
     sections: [
       {
         heading: 'How to read a denial code',
@@ -315,6 +399,19 @@ export const guides = [
         ],
       },
       {
+        heading: 'More denial codes practices see often',
+        bullets: [
+          'CO-96: non-covered charge. Check the plan benefits and whether a signed waiver or ABN allows billing the patient.',
+          'CO-151: the payer deems the information submitted does not support this many services or this frequency. Send documentation of medical necessity for the units or visits.',
+          'CO-167: the diagnosis is not covered. Review the coverage policy and code the condition that was actually treated to the highest specificity.',
+          'CO-170: payment denied when performed or billed by this type of provider. Check provider type and taxonomy rules in the contract.',
+          'CO-226: information requested from the billing or rendering provider was not provided, was late, or was incomplete. Send the requested records or forms and ask the payer to reprocess.',
+          'CO-234: this procedure is not paid separately. Often an add-on or bundled service; confirm the primary code was billed correctly.',
+          'CO-236: the procedure or procedure and modifier combination is not compatible with another procedure on the same day under NCCI. Review the edit and add a modifier only when the service was distinct.',
+          'CO-252: an attachment or other documentation is required. Submit the attachment through the payer portal or clearinghouse with the claim number.',
+        ],
+      },
+      {
         heading: 'Denials vs rejections',
         paragraphs: [
           'A rejection never entered the payer system: the clearinghouse or payer front end refused it for format or data errors, so it can be fixed and resubmitted quickly. A denial was processed and refused, so it needs a corrected claim, a reconsideration or a formal appeal, each with its own deadline.',
@@ -331,6 +428,7 @@ export const guides = [
       { q: 'What does CO mean on a denial?', a: 'CO stands for contractual obligation. The adjusted amount is the provider\'s responsibility under the payer contract and cannot be billed to the patient.' },
       { q: 'What is the difference between a CARC and a RARC?', a: 'A claim adjustment reason code (CARC) explains why a claim or line was paid differently than billed. A remittance advice remark code (RARC) adds detail, such as which field was missing.' },
       { q: 'Is CO-45 a denial?', a: 'Usually not. CO-45 means the charge was more than the allowed amount, and the difference is written off under the contract. It is a normal adjustment.' },
+      { q: 'What does denial code CO-226 mean?', a: 'CO-226 means the payer requested information from the billing or rendering provider, such as medical records or a form, and it was not received in time or was incomplete. Send the complete information and request reprocessing.' },
       { q: 'How do I fix a CO-16 denial?', a: 'Look at the RARC on the same line to see what was missing or invalid, correct that field in the claim and resubmit it as a corrected claim.' },
     ],
   },

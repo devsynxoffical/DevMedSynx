@@ -4,6 +4,100 @@
 
 export const guides = [
   {
+    slug: 'medical-billing-modifiers',
+    title: 'Medical Billing Modifiers List: CPT and HCPCS Modifiers Explained',
+    cardTitle: 'Medical Billing Modifiers List (CPT and HCPCS)',
+    excerpt: 'The modifiers practices use most, from 24, 25 and 59 to GA, KX, RR and the X modifiers, with what each one means.',
+    category: 'Modifiers',
+    tagClass: 'bg-[#d4e3ff] text-[#004883]',
+    date: '2026-12-31',
+    dateLabel: 'Dec 31, 2026',
+    readTime: '9 min read',
+    image: '/coding-banner.webp',
+    imageAlt: 'Coder applying modifiers to claim lines',
+    description: 'Medical billing modifiers list: CPT modifiers 24, 25, 26, 50, 51, 57, 58, 59, 76 to 80, and HCPCS modifiers GA, GY, GZ, KX, JW, JZ, RR, NU, FX, 95 and XE to XU explained.',
+    links: [
+      { to: '/services/medical-coding', label: 'Medical coding services' },
+      { to: '/learn/modifier-25', label: 'Modifier 25 guide' },
+      { to: '/learn/modifier-59', label: 'Modifier 59 and X modifiers' },
+      { to: '/learn/claim-denial-codes', label: 'Denial codes list' },
+    ],
+    sections: [
+      {
+        heading: 'What a modifier does',
+        paragraphs: [
+          'A modifier is a two-character code added to a CPT or HCPCS code to tell the payer something changed about the service without changing its definition: it was done on both sides, by an assistant, during a global period, or with a separate visit. Level I modifiers are two digits from CPT. Level II modifiers are letters or letter and number from HCPCS. The wrong modifier, or a missing one, is one of the most common reasons for denials such as CO-4 and CO-97.',
+        ],
+      },
+      {
+        heading: 'Common CPT (Level I) modifiers',
+        bullets: [
+          '24: unrelated E/M service by the same physician during a postoperative period',
+          '25: significant, separately identifiable E/M service on the same day as a procedure',
+          '26: professional component only',
+          '50: bilateral procedure',
+          '51: multiple procedures in the same session',
+          '52: reduced services',
+          '53: discontinued procedure',
+          '57: decision for surgery (E/M visit before a major procedure)',
+          '58: staged or related procedure by the same physician during the postoperative period',
+          '59: distinct procedural service',
+          '76: repeat procedure by the same physician',
+          '77: repeat procedure by another physician',
+          '78: unplanned return to the operating room for a related procedure during the postoperative period',
+          '79: unrelated procedure by the same physician during the postoperative period',
+          '80 and 82: assistant surgeon',
+        ],
+      },
+      {
+        heading: 'Common HCPCS (Level II) modifiers',
+        bullets: [
+          'TC: technical component only',
+          'LT and RT: left and right side',
+          'GA: waiver of liability (ABN) on file',
+          'GY: item or service statutorily excluded or not a Medicare benefit',
+          'GZ: item or service expected to be denied as not reasonable and necessary, no ABN on file',
+          'KX: requirements in the medical policy have been met',
+          'JW: drug amount discarded and not administered',
+          'JZ: zero drug amount discarded',
+          'QW: CLIA waived test',
+          'AS: non-physician assistant at surgery',
+          '95: synchronous telehealth via audio and video; 93: audio-only telehealth',
+          'XE, XS, XP, XU: distinct service by separate encounter, structure, practitioner or unusual non-overlapping service',
+        ],
+      },
+      {
+        heading: 'DME and imaging modifiers',
+        bullets: [
+          'RR: rental of durable medical equipment',
+          'NU: new equipment purchase',
+          'UE: used equipment purchase',
+          'FX: X-ray taken using film, which reduces payment for the technical component',
+          'FY: X-ray taken using computed radiography, which also reduces payment',
+        ],
+      },
+      {
+        heading: 'Payer and state defined modifiers',
+        paragraphs: [
+          'Some modifiers have no national meaning. U1 to UD (for example U9) are defined by each state Medicaid program, often for level of care or program type, so their meaning differs by state. Payers may also publish local modifiers. Always check the state Medicaid provider manual or the payer policy before using them.',
+        ],
+      },
+      {
+        heading: 'Modifier order and placement',
+        paragraphs: [
+          'When more than one modifier applies, list pricing modifiers (such as 26, TC, 50 or 80) first, then informational modifiers (such as LT, RT or 59). A claim line accepts up to four modifiers. Place modifier 25 only on the E/M code, never on the procedure.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'What is modifier RR?', a: 'RR is the HCPCS modifier for rental of durable medical equipment. NU is used for a new purchase and UE for a used purchase.' },
+      { q: 'What is the U9 modifier?', a: 'U9 is one of the U1 to UD modifiers that each state Medicaid program defines for its own purposes, so its meaning depends on the state. Check your state Medicaid billing manual.' },
+      { q: 'What is the difference between modifier GA and GZ?', a: 'GA means a valid advance beneficiary notice (ABN) is on file, so the patient can be billed if Medicare denies. GZ means the service is expected to be denied and no ABN was obtained.' },
+      { q: 'What is modifier FX?', a: 'FX indicates an X-ray taken using film. Medicare reduces payment for the technical component of imaging billed with FX.' },
+      { q: 'How many modifiers can be on one claim line?', a: 'Up to four. Pricing modifiers go first, followed by informational modifiers.' },
+    ],
+  },
+  {
     slug: 'co-16-denial-code',
     title: 'CO-16 Denial Code: Meaning, Common RARCs and How to Fix It',
     cardTitle: 'CO-16 Denial Code: Meaning and How to Fix It',
@@ -275,7 +369,7 @@ export const guides = [
   {
     slug: 'modifier-59',
     title: 'Modifier 59 and X Modifiers (XE, XS, XP, XU): A Practical Guide',
-    cardTitle: 'Modifier 59 vs XE, XS, XP and XU',
+    cardTitle: 'XE, XS, XP, XU Modifiers vs 59: Definitions',
     excerpt: 'How distinct procedural service modifiers work with NCCI edits, and when to choose an X modifier instead of 59.',
     category: 'Modifiers',
     tagClass: 'bg-[#d4e3ff] text-[#004883]',
@@ -308,6 +402,15 @@ export const guides = [
         ],
       },
       {
+        heading: 'X modifier definitions with examples',
+        bullets: [
+          'XE modifier meaning: a service that is distinct because it occurred during a separate encounter. Example: a procedure in the morning and a second, separate visit for a different problem later the same day.',
+          'XS modifier definition: a service that is distinct because it was performed on a separate organ or structure. Example: lesions removed from two different anatomic sites that an NCCI edit would otherwise bundle.',
+          'XP modifier: a service that is distinct because it was performed by a different practitioner. Rarely needed when each practitioner bills under their own NPI.',
+          'XU modifier definition: a service that is distinct because it does not overlap the usual components of the main service. Use it only when XE, XS and XP do not describe the situation.',
+        ],
+      },
+      {
         heading: 'Choosing between 59 and an X modifier',
         paragraphs: [
           'CMS created the X modifiers to give more detail than 59 and encourages their use when one describes the situation. Some commercial payers still expect 59. Check each payer policy, and never append both 59 and an X modifier to the same line.',
@@ -333,7 +436,7 @@ export const guides = [
   {
     slug: 'cpt-99213-vs-99214',
     title: 'CPT 99213 vs 99214: How to Choose the Right E/M Level',
-    cardTitle: 'CPT 99213 vs 99214: E/M Level Guide',
+    cardTitle: 'CPT 99212 vs 99213 vs 99214: E/M Level Guide',
     excerpt: 'How medical decision making and total time decide between 99213 and 99214 for established patient visits.',
     category: 'Coding',
     tagClass: 'bg-[#b6c4ff] text-[#264191]',
@@ -391,6 +494,21 @@ export const guides = [
         ],
       },
       {
+        heading: '99212 vs 99213 vs 99214 vs 99215',
+        bullets: [
+          '99212: established patient, straightforward MDM or at least 10 minutes',
+          '99213: established patient, low MDM or at least 20 minutes',
+          '99214: established patient, moderate MDM or at least 30 minutes',
+          '99215: established patient, high MDM or at least 40 minutes',
+        ],
+      },
+      {
+        heading: '99213 vs 99203: new or established patient',
+        paragraphs: [
+          'New patient codes (99202 to 99205) apply when the patient has not received professional services from the physician or another physician of the same specialty in the same group within the past three years. 99203 is a new patient visit with low MDM or at least 30 minutes; 99213 is the established patient equivalent with low MDM or at least 20 minutes. Billing 99213 for a true new patient leaves money on the table, and billing 99203 for an established patient leads to denials.',
+        ],
+      },
+      {
         heading: 'Why practices undercode',
         paragraphs: [
           'Many providers default to 99213 to avoid audits. When the note documents two chronic conditions and prescription management, that is a 99214, and billing 99213 leaves money on every visit. A coding review of a sample of notes shows quickly whether the level distribution matches the documentation.',
@@ -401,6 +519,8 @@ export const guides = [
       { q: 'What is the difference between 99213 and 99214?', a: '99213 is an established patient visit with low medical decision making or at least 20 minutes of total time. 99214 requires moderate medical decision making or at least 30 minutes.' },
       { q: 'What are the requirements for 99214?', a: 'CPT 99214 is an established patient E/M visit with moderate medical decision making, or at least 30 minutes of total provider time on the date of the encounter.' },
       { q: 'Does prescription drug management make a visit 99214?', a: 'Prescription drug management meets moderate risk. Combined with a moderate problem level or moderate data, it supports 99214.' },
+      { q: 'What is the difference between 99212, 99213 and 99214?', a: 'They are established patient visits at increasing levels: 99212 needs straightforward MDM or 10 minutes, 99213 low MDM or 20 minutes, and 99214 moderate MDM or 30 minutes.' },
+      { q: 'What is the difference between 99213 and 99203?', a: '99203 is a new patient visit with low MDM or at least 30 minutes. 99213 is an established patient visit with low MDM or at least 20 minutes.' },
       { q: 'Can I bill 99214 based on time?', a: 'Yes. If the provider spends at least 30 minutes on the date of the encounter on that patient, documented in the note, 99214 can be billed on time.' },
       { q: 'Is billing 99214 an audit risk?', a: 'Not when the note supports it. Risk comes from levels that do not match documentation, in either direction.' },
     ],
@@ -491,6 +611,9 @@ export const guides = [
           'CO-253: sequestration, a reduction in federal payment. A 2 percent Medicare reduction that is a normal adjustment, not a denial; it cannot be billed to the patient.',
           'PR-16: the claim lacks information or has billing errors, with the issue tied to patient information. Correct the patient data and resubmit.',
           'N95 (RARC): this provider type or provider specialty may not bill this service. Check enrollment, taxonomy and payer billing rules.',
+          'N19 (RARC): procedure code incidental to primary procedure. The service is considered part of the main procedure and is not paid separately.',
+          'CO-58: treatment was deemed by the payer to have been rendered in an inappropriate or invalid place of service. Check the POS code on the claim.',
+          'CO-216: based on the findings of a review organization. Review the findings and appeal with documentation if you disagree.',
         ],
       },
       {

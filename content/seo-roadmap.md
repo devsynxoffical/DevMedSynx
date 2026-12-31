@@ -59,11 +59,14 @@ Learning Center
 - [ ] Guide: Telehealth billing modifiers (95, 93, GT, FQ)
 - [x] Guide: CO-16 denial code in depth
 - [ ] Guide: CO-197 prior authorization denials
-- [ ] Guide: Modifier FX and FY (X-ray film and computed radiography)
+- [x] Guide: Modifier FX and FY (covered in the modifiers list guide)
 - [ ] Guide: Medicaid timely filing by state (how to find it)
 - [ ] Guide: CO-253 sequestration explained
 - [ ] Guide: CO-227 and PR-227 coordination of benefits denials
+- [x] Guide: Medical billing modifiers list
 - [ ] Guide: Remark codes (RARC) list: N95, MA130, N290 and more
+- [ ] Guide: 277CA rejection codes
+- [ ] Guide: New vs established patient E/M codes (99202 to 99205)
 
 ## Off-site (needs the owner)
 - Google Business Profile with the real address

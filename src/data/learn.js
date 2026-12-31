@@ -4,6 +4,67 @@
 
 export const guides = [
   {
+    slug: 'co-16-denial-code',
+    title: 'CO-16 Denial Code: Meaning, Common RARCs and How to Fix It',
+    cardTitle: 'CO-16 Denial Code: Meaning and How to Fix It',
+    excerpt: 'CO-16 means the claim lacks information or has a billing error. The remark code tells you exactly what to fix.',
+    category: 'Denials',
+    tagClass: 'bg-[#ffdad6] text-[#93000a]',
+    date: '2026-12-31',
+    dateLabel: 'Dec 31, 2026',
+    readTime: '6 min read',
+    image: '/coding-banner.webp',
+    imageAlt: 'Biller correcting a claim denied with CO-16',
+    description: 'CO-16 denial code explained: what "claim lacks information or has billing errors" means, the RARCs that come with it (M51, M76, MA04, MA130, N290), and how to correct and resubmit.',
+    links: [
+      { to: '/learn/claim-denial-codes', label: 'Full denial codes list' },
+      { to: '/services/medical-billing', label: 'Medical billing services' },
+      { to: '/services/revenue-cycle-management', label: 'Denial management and RCM' },
+      { to: '/learn/timely-filing-limits', label: 'Timely filing limits' },
+    ],
+    sections: [
+      {
+        heading: 'What CO-16 means',
+        paragraphs: [
+          'CARC 16 reads: claim or service lacks information or has submission or billing errors. With group code CO, the amount is the provider\'s responsibility until the claim is fixed. CO-16 is almost always paired with at least one remittance advice remark code (RARC) that names the missing or invalid field. The fix is in that remark code.',
+        ],
+      },
+      {
+        heading: 'RARCs that come with CO-16 most often',
+        bullets: [
+          'M51: missing, incomplete or invalid procedure code',
+          'M76: missing, incomplete or invalid diagnosis or condition',
+          'MA04: secondary payment cannot be considered without the identity of or payment information from the primary payer',
+          'MA130: the claim contains incomplete or invalid information and no appeal rights are afforded because it is unprocessable',
+          'N286: missing, incomplete or invalid referring provider primary identifier',
+          'N290: missing, incomplete or invalid rendering provider primary identifier',
+        ],
+      },
+      {
+        heading: 'How to fix a CO-16 denial',
+        bullets: [
+          'Read every RARC on the line and the claim level',
+          'Correct the field in the practice management system, not only on the claim form',
+          'For MA130 (unprocessable), submit a new claim rather than an appeal, because no appeal rights apply',
+          'For other cases, send a corrected claim (frequency code 7) with the original claim number if the payer requires it',
+          'Check the timely filing window before resubmitting',
+        ],
+      },
+      {
+        heading: 'How to prevent CO-16',
+        paragraphs: [
+          'Most CO-16 denials come from registration and setup errors: wrong subscriber ID, missing referring or rendering NPI, missing primary payer information on secondary claims, or outdated codes. Claim scrubbing before submission and an eligibility check at every visit stop most of them. Track CO-16 by RARC each week to find the field that keeps failing.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'What does CO-16 mean on a denial?', a: 'CO-16 means the claim or service lacks information or has submission or billing errors. The RARC on the same line identifies the missing or invalid information.' },
+      { q: 'Can you appeal a CO-16 denial?', a: 'Usually you correct and resubmit instead of appealing. When the remark code is MA130, the claim is unprocessable and must be resubmitted as a new claim.' },
+      { q: 'What is the difference between CO-16 and PR-16?', a: 'Both use reason code 16. CO assigns the amount to the provider under the contract, while PR indicates the patient may be responsible, often when patient information is the issue.' },
+      { q: 'How do I prevent CO-16 denials?', a: 'Verify eligibility and demographics at every visit, keep provider NPIs and taxonomy current, and scrub claims for missing fields before submission.' },
+    ],
+  },
+  {
     slug: 'place-of-service-codes',
     title: 'Place of Service Codes: POS 02, 10, 11, 22 and More Explained',
     cardTitle: 'Place of Service Codes List (POS 02, 10, 11, 22)',
@@ -413,6 +474,26 @@ export const guides = [
         ],
       },
       {
+        heading: 'Denial code reference: A to Z of other frequent CARCs',
+        bullets: [
+          'A1: claim or service denied. A generic code; the RARC on the same line gives the real reason.',
+          'B20: the procedure or service was partially or fully furnished by another provider. Check for duplicate billing between providers or facilities.',
+          'CO-15: the authorization number is missing, invalid or does not apply to the billed services or provider. Add the correct authorization number and resubmit.',
+          'CO-19: work-related injury or illness, the liability of the workers compensation carrier. Bill the workers compensation payer.',
+          'CO-94: processed in excess of charges. Informational; review the payment and charge amounts.',
+          'CO-146: the diagnosis was invalid for the dates of service reported. Use a diagnosis code valid on the date of service, often after annual ICD-10 updates.',
+          'CO-193: original payment decision is being maintained after review. Consider the next appeal level if documentation supports it.',
+          'CO-199: revenue code and procedure code do not match. Correct the revenue code or HCPCS pairing on the facility claim.',
+          'CO-222: exceeds the contracted maximum number of hours, days or units by this provider for the period. Check the contract or authorization limits.',
+          'CO-227 and PR-227: information requested from the patient, insured or responsible party was not provided or was incomplete, such as a coordination of benefits questionnaire. Ask the patient to respond to the payer, then request reprocessing.',
+          'CO-250: the attachment or documentation received is inconsistent with the expected content. Send the correct document.',
+          'CO-251: the attachment or documentation received did not contain the content required to process the claim. Resubmit with complete records.',
+          'CO-253: sequestration, a reduction in federal payment. A 2 percent Medicare reduction that is a normal adjustment, not a denial; it cannot be billed to the patient.',
+          'PR-16: the claim lacks information or has billing errors, with the issue tied to patient information. Correct the patient data and resubmit.',
+          'N95 (RARC): this provider type or provider specialty may not bill this service. Check enrollment, taxonomy and payer billing rules.',
+        ],
+      },
+      {
         heading: 'Denials vs rejections',
         paragraphs: [
           'A rejection never entered the payer system: the clearinghouse or payer front end refused it for format or data errors, so it can be fixed and resubmitted quickly. A denial was processed and refused, so it needs a corrected claim, a reconsideration or a formal appeal, each with its own deadline.',
@@ -429,6 +510,8 @@ export const guides = [
       { q: 'What does CO mean on a denial?', a: 'CO stands for contractual obligation. The adjusted amount is the provider\'s responsibility under the payer contract and cannot be billed to the patient.' },
       { q: 'What is the difference between a CARC and a RARC?', a: 'A claim adjustment reason code (CARC) explains why a claim or line was paid differently than billed. A remittance advice remark code (RARC) adds detail, such as which field was missing.' },
       { q: 'Is CO-45 a denial?', a: 'Usually not. CO-45 means the charge was more than the allowed amount, and the difference is written off under the contract. It is a normal adjustment.' },
+      { q: 'What is denial code CO-253?', a: 'CO-253 is sequestration, the mandated 2 percent reduction in Medicare payments. It is a normal contractual adjustment, not a denial, and cannot be billed to the patient.' },
+      { q: 'What does denial code CO-15 mean?', a: 'CO-15 means the authorization number is missing, invalid or does not apply to the billed service or provider. Add the correct authorization and resubmit the claim.' },
       { q: 'What does denial code CO-55 mean?', a: 'CO-55 means the payer considers the procedure, treatment or drug experimental or investigational, so it is not covered. Appeal with clinical evidence and the coverage policy, or confirm coverage before the service.' },
       { q: 'What does denial code CO-226 mean?', a: 'CO-226 means the payer requested information from the billing or rendering provider, such as medical records or a form, and it was not received in time or was incomplete. Send the complete information and request reprocessing.' },
       { q: 'How do I fix a CO-16 denial?', a: 'Look at the RARC on the same line to see what was missing or invalid, correct that field in the claim and resubmit it as a corrected claim.' },

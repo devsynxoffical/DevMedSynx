@@ -57,10 +57,13 @@ Learning Center
 - [x] Blog: Orthopedic SEO: how orthopedic practices rank in local search
 - [ ] Blog: Medical SEO for med spas
 - [ ] Guide: Telehealth billing modifiers (95, 93, GT, FQ)
-- [ ] Guide: CO-16 denial code in depth
+- [x] Guide: CO-16 denial code in depth
 - [ ] Guide: CO-197 prior authorization denials
 - [ ] Guide: Modifier FX and FY (X-ray film and computed radiography)
 - [ ] Guide: Medicaid timely filing by state (how to find it)
+- [ ] Guide: CO-253 sequestration explained
+- [ ] Guide: CO-227 and PR-227 coordination of benefits denials
+- [ ] Guide: Remark codes (RARC) list: N95, MA130, N290 and more
 
 ## Off-site (needs the owner)
 - Google Business Profile with the real address

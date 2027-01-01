@@ -29,7 +29,7 @@ Blog
 - [x] How much do medical billing services cost
 - [x] Signs it is time to outsource medical billing
 - [x] Neurology billing: the most common denials and how to fix them
-- [ ] How to choose a medical billing company: 12 questions to ask
+- [x] How to choose a medical billing company: 12 questions to ask
 - [ ] Revenue cycle KPIs every practice should track
 - [ ] Medical billing for small practices and solo providers
 - [ ] How long does provider credentialing take

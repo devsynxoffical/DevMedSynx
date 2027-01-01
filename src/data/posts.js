@@ -1,5 +1,88 @@
 export const posts = [
   {
+    slug: 'how-to-choose-a-medical-billing-company',
+    title: 'How to Choose a Medical Billing Company: 12 Questions to Ask',
+    cardTitle: 'How to Choose a Medical Billing Company',
+    excerpt: 'Twelve questions that separate a billing partner that grows collections from one that only submits claims.',
+    category: 'Strategy',
+    tagClass: 'bg-[#b6c4ff] text-[#264191]',
+    date: '2027-01-01',
+    dateLabel: 'Jan 1, 2027',
+    readTime: '9 min read',
+    image: '/services-hero.webp',
+    imageAlt: 'Practice owner interviewing a medical billing company',
+    description: 'How to choose a medical billing company: 12 questions on specialty experience, KPIs, pricing, denials, reporting, HIPAA, contracts and onboarding to ask before you sign.',
+    links: [
+      { to: '/services/medical-billing', label: 'Medical billing services' },
+      { to: '/services/revenue-cycle-management', label: 'RCM services' },
+      { to: '/blog/medical-billing-services-cost', label: 'Medical billing pricing explained' },
+      { to: '/blog/signs-to-outsource-medical-billing', label: 'Signs it is time to outsource' },
+      { to: '/contact', label: 'Get a free billing audit' },
+    ],
+    sections: [
+      {
+        heading: 'Why the choice matters',
+        paragraphs: [
+          'A billing company touches every dollar the practice earns. The right one lowers denials, shortens days in A/R and reports clearly. The wrong one submits claims and lets the hard ones age out. These questions help you compare vendors on results, not on sales promises.',
+        ],
+      },
+      {
+        heading: 'Questions about experience and results',
+        bullets: [
+          '1. Which specialties do you bill for today, and how many practices like ours?',
+          '2. What are your clean claim rate, first-pass denial rate, days in A/R and net collection rate across clients?',
+          '3. Can we speak with two current clients in our specialty?',
+          '4. How do you handle denials: who works them, how fast, and how many appeal levels?',
+        ],
+      },
+      {
+        heading: 'Questions about pricing and contract',
+        bullets: [
+          '5. How is pricing calculated, and what exactly is included in the rate?',
+          '6. Are there setup fees, minimums or extra charges for credentialing, old A/R or patient statements?',
+          '7. How long is the contract, what is the notice period, and how do we get our data back if we leave?',
+        ],
+      },
+      {
+        heading: 'Questions about process and reporting',
+        bullets: [
+          '8. Will we have a dedicated account manager, and how quickly do you answer?',
+          '9. What reports do we receive, how often, and can we see them in our own system?',
+          '10. Do you work in our EHR and practice management software, or require a switch?',
+        ],
+      },
+      {
+        heading: 'Questions about compliance and onboarding',
+        bullets: [
+          '11. How do you protect PHI: business associate agreement, access controls, encryption, staff training and audits?',
+          '12. What does onboarding look like in the first 30, 60 and 90 days, and how do you handle claims already in progress?',
+        ],
+      },
+      {
+        heading: 'Red flags',
+        bullets: [
+          'No specialty experience or references',
+          'Vague answers on KPIs, or only "industry average" numbers',
+          'Long contracts with exit fees or data hostage clauses',
+          'No business associate agreement offered',
+          'Promises of guaranteed revenue increases before seeing your data',
+        ],
+      },
+      {
+        heading: 'Start with your own numbers',
+        paragraphs: [
+          'The easiest way to compare vendors is to know your current clean claim rate, denial rate and aging A/R. A free billing audit gives you that baseline and shows where money is lost, so every proposal can be judged against real numbers.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'What should I look for in a medical billing company?', a: 'Experience in your specialty, transparent KPIs such as denial rate and days in A/R, clear pricing, a business associate agreement, regular reporting and references from similar practices.' },
+      { q: 'What questions should I ask a medical billing company?', a: 'Ask about specialty experience, performance metrics, denial handling, pricing and fees, contract terms, reporting, software, HIPAA safeguards and onboarding.' },
+      { q: 'How long does it take to switch medical billing companies?', a: 'Most transitions take 30 to 60 days, including system access, payer enrollment updates and working claims already in progress.' },
+      { q: 'Does DevMedSynx offer a free billing audit?', a: 'Yes. A specialist reviews denials, coding and A/R for your practice and replies within one business day.' },
+    ],
+  },
+  {
     slug: 'signs-to-outsource-medical-billing',
     title: '9 Signs It Is Time to Outsource Medical Billing',
     cardTitle: '9 Signs It Is Time to Outsource Medical Billing',

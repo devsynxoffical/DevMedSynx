@@ -553,6 +553,13 @@ export const guides = [
         ],
       },
       {
+        heading: 'What CAS codes are',
+        paragraphs: [
+          'On an 835 ERA, every adjustment is sent in a CAS (claim adjustment segment). Each CAS line carries a group code (CO, PR, OA or PI), a CARC reason code and the adjusted amount, for example CAS*CO*45*120.00. Reading CAS codes line by line is how payment posting separates contractual write-offs such as CARC 45 from true denials.',
+          'A 277CA is different: it is the clearinghouse or payer acknowledgment that accepts or rejects a claim before it is processed. 277CA rejections are fixed and resubmitted; they never reach an ERA.',
+        ],
+      },
+      {
         heading: 'The four group codes',
         bullets: [
           'CO (contractual obligation): the provider must absorb the amount under the contract; it cannot be billed to the patient',
@@ -707,6 +714,8 @@ export const guides = [
       },
     ],
     faqs: [
+      { q: 'What is the deadline for filing a Medicare claim?', a: 'Original Medicare claims must be filed no later than 12 months, or one full calendar year, after the date the service was provided.' },
+      { q: 'How do I find the timely filing limit for a commercial payer such as EmblemHealth?', a: 'Check the provider manual and your participation agreement for that payer and plan type. Limits differ between commercial, Medicare Advantage and Medicaid plans from the same company.' },
       { q: 'What is the timely filing limit for Medicare?', a: 'For Original Medicare, claims must be filed within 12 months (one calendar year) of the date of service. Medicare Advantage plans set their own limits.' },
       { q: 'What denial code is used for timely filing?', a: 'CO-29: the time limit for filing has expired. Because it is a contractual adjustment, the amount generally cannot be billed to the patient.' },
       { q: 'Can a timely filing denial be appealed?', a: 'Yes, but usually only with proof that the claim was submitted on time, such as a clearinghouse acceptance report or payer acknowledgment, or a documented exception the payer recognizes.' },

@@ -257,6 +257,7 @@ export const serviceGuides = {
       {
         h: 'Medical SEO in Austin and across Texas',
         p: [
+          'As a Texas healthcare SEO company, we build local SEO for medical practices in Austin, Dallas, Fort Worth, Houston, San Antonio and El Paso. Each market gets its own location page and Google Business Profile, because patients in Houston and patients in Austin see different map results.',
           'DevMedSynx is based in Austin, Texas. Austin, Fort Worth, Dallas and Houston are competitive markets where the map pack decides which practice gets the call. Local medical SEO there means one optimized Google Business Profile per location, location pages with real directions and insurance details, and reviews that keep coming in.',
         ],
       },

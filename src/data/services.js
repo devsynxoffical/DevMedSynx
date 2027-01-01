@@ -480,9 +480,9 @@ export const services = [
     slug: 'healthcare-seo',
     short: 'Healthcare SEO',
     blurb: 'Local search and specialty content that helps patients find the practice, then book.',
-    seoTitle: 'Medical SEO Company in Austin, TX | Healthcare SEO Services',
+    seoTitle: 'Texas Medical SEO Company | Healthcare SEO in Austin',
     seoDescription:
-      'Healthcare and medical SEO agency based in Austin, Texas. SEO for doctors, surgeons, orthopedic practices and med spas: map pack, Google Business and HIPAA safe pages.',
+      'Texas medical and healthcare SEO company based in Austin. SEO for doctors, surgeons, orthopedic practices and med spas in Austin, Dallas, Houston and San Antonio. HIPAA safe.',
     h1: 'Healthcare SEO that helps patients find the practice, then book',
     headline: 'Patients find the practice, then book.',
     lede: 'Healthcare SEO for specialty practices is local search, condition pages, and Google Business work aimed at the care you actually deliver. No generic blog farm. Calls and form fills are tracked back to the page that earned them.',
@@ -551,6 +551,10 @@ export const services = [
       {
         q: 'Are you a medical SEO company in Austin?',
         a: 'Yes. DevMedSynx is based in Austin, Texas and works with practices in Austin, Fort Worth, Dallas, Houston and across the United States.',
+      },
+      {
+        q: 'What should a Texas medical SEO company provide?',
+        a: 'A Google Business Profile for each location, city and procedure pages for Texas markets such as Austin, Dallas, Houston, San Antonio and Fort Worth, review growth, technical fixes and call tracking that never sends patient data to marketing tools.',
       },
       {
         q: 'Do you offer orthopedic SEO?',

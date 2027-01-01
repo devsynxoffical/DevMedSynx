@@ -4,6 +4,74 @@
 
 export const guides = [
   {
+    slug: 'new-patient-e-m-codes',
+    title: 'New Patient E/M Codes 99202 to 99205: Rules and Time Thresholds',
+    cardTitle: 'New Patient Codes 99202 to 99205 Explained',
+    excerpt: 'Who counts as a new patient, how 99202 to 99205 are leveled, and how they compare with 99212 to 99215.',
+    category: 'Coding',
+    tagClass: 'bg-[#b6c4ff] text-[#264191]',
+    date: '2027-01-01',
+    dateLabel: 'Jan 1, 2027',
+    readTime: '7 min read',
+    image: '/services-hero.webp',
+    imageAlt: 'Front desk registering a new patient for an office visit',
+    description: 'New patient E/M codes 99202, 99203, 99204 and 99205 explained: the three-year rule, MDM levels, time thresholds, 99203 vs 99213, and common new patient billing denials.',
+    links: [
+      { to: '/learn/cpt-99213-vs-99214', label: 'Established patient codes 99212 to 99215' },
+      { to: '/services/medical-coding', label: 'Medical coding services' },
+      { to: '/specialties/internal-medicine', label: 'Internal medicine billing' },
+      { to: '/learn/modifier-25', label: 'Modifier 25 guide' },
+    ],
+    sections: [
+      {
+        heading: 'Who is a new patient',
+        paragraphs: [
+          'A new patient is one who has not received any professional services from the physician, or from another physician of the exact same specialty and subspecialty in the same group practice, within the past three years. A patient seen by a different specialty in the same group can still be new. A patient seen by a covering physician of the same specialty is established.',
+        ],
+      },
+      {
+        heading: 'New patient codes by level',
+        bullets: [
+          '99202: straightforward medical decision making, or at least 15 minutes of total time',
+          '99203: low medical decision making, or at least 30 minutes',
+          '99204: moderate medical decision making, or at least 45 minutes',
+          '99205: high medical decision making, or at least 60 minutes',
+          '99201 was deleted in 2021 and should not be used',
+        ],
+      },
+      {
+        heading: 'New vs established: side by side',
+        bullets: [
+          'Straightforward MDM: 99202 (new, 15 minutes) vs 99212 (established, 10 minutes)',
+          'Low MDM: 99203 (new, 30 minutes) vs 99213 (established, 20 minutes)',
+          'Moderate MDM: 99204 (new, 45 minutes) vs 99214 (established, 30 minutes)',
+          'High MDM: 99205 (new, 60 minutes) vs 99215 (established, 40 minutes)',
+        ],
+      },
+      {
+        heading: 'Time, prolonged services and documentation',
+        paragraphs: [
+          'Total time includes everything the provider does for that patient on the date of the encounter, such as reviewing records, the visit, ordering tests and documenting, but not separately billed services or staff time. Time beyond the 99205 threshold can be reported with a prolonged service code: CPT uses 99417, while Medicare uses G2212 with its own time thresholds.',
+        ],
+      },
+      {
+        heading: 'Common new patient denials',
+        bullets: [
+          'New patient code billed for a patient seen by the same specialty in the group within three years',
+          'Provider credentialed under a different taxonomy than the group, making the specialty test unclear',
+          'Consultation codes billed to payers that no longer accept them, such as Medicare',
+          'Level not supported by MDM or documented total time',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'What is the three-year rule for new patients?', a: 'A patient is new if they have not received professional services from the physician or another physician of the same specialty and subspecialty in the same group within the past three years.' },
+      { q: 'What is the difference between 99203 and 99213?', a: 'Both require low medical decision making. 99203 is for a new patient with a 30-minute time threshold, and 99213 for an established patient with a 20-minute threshold.' },
+      { q: 'How many minutes is 99204?', a: '99204 can be billed on time when total provider time on the date of the encounter is at least 45 minutes, or on moderate medical decision making.' },
+      { q: 'Is 99201 still a valid code?', a: 'No. CPT 99201 was deleted on January 1, 2021. New patient visits start at 99202.' },
+    ],
+  },
+  {
     slug: 'medical-billing-modifiers',
     title: 'Medical Billing Modifiers List: CPT and HCPCS Modifiers Explained',
     cardTitle: 'Medical Billing Modifiers List (CPT and HCPCS)',
@@ -335,6 +403,16 @@ export const guides = [
         ],
       },
       {
+        heading: 'Modifier 25 examples',
+        bullets: [
+          'Scheduled knee joint injection (20610), and the patient also reports uncontrolled blood pressure that is evaluated and the medication changed: bill the E/M with modifier 25 plus 20610.',
+          'Annual preventive visit (99396) where worsening asthma is evaluated and treatment adjusted: bill the problem E/M (for example 99213-25) with the preventive code.',
+          'Planned wart destruction (17110), plus evaluation of an unrelated rash with a new prescription: E/M with modifier 25 plus 17110.',
+          'Laceration repair in urgent care with a separate head injury evaluation and neurological exam: E/M with modifier 25 plus the repair code.',
+          'Not modifier 25: a patient arrives for a planned skin tag removal and only a brief pre-procedure check is done. Bill the procedure alone.',
+        ],
+      },
+      {
         heading: 'When it does not apply',
         bullets: [
           'The visit only decides to do the minor procedure that was already planned',
@@ -363,6 +441,7 @@ export const guides = [
       { q: 'What is modifier 25 used for?', a: 'It tells the payer that a significant, separately identifiable E/M service was performed by the same provider on the same day as a procedure or other service.' },
       { q: 'Does modifier 25 need a different diagnosis?', a: 'No. The diagnosis can be the same. The E/M work must be significant and beyond the routine work included in the procedure.' },
       { q: 'What is the difference between modifier 25 and modifier 57?', a: 'Modifier 25 is used with minor procedures and other services. Modifier 57 marks an E/M visit where the decision for a major surgery (90 day global) was made.' },
+      { q: 'What is an example of modifier 25?', a: 'A patient comes for a scheduled joint injection and the provider also evaluates and changes treatment for uncontrolled hypertension. The E/M visit is billed with modifier 25 along with the injection code.' },
       { q: 'Can modifier 25 be used on a procedure code?', a: 'No. Modifier 25 is only valid on E/M codes.' },
     ],
   },
@@ -450,6 +529,7 @@ export const guides = [
       { to: '/services/medical-coding', label: 'Medical coding services' },
       { to: '/specialties/internal-medicine', label: 'Internal medicine billing' },
       { to: '/specialties/neurology', label: 'Neurology medical billing services' },
+      { to: '/learn/new-patient-e-m-codes', label: 'New patient codes 99202 to 99205' },
       { to: '/learn/modifier-25', label: 'Modifier 25 explained' },
     ],
     sections: [

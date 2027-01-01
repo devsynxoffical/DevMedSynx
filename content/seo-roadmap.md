@@ -56,6 +56,7 @@ Learning Center
 ## Queue additions from Search Console (Dec 29)
 - [x] Blog: Orthopedic SEO: how orthopedic practices rank in local search
 - [ ] Blog: Medical SEO for med spas
+- [ ] Blog: Healthcare SEO in Texas: local search for Dallas, Houston and San Antonio practices
 - [ ] Guide: Telehealth billing modifiers (95, 93, GT, FQ)
 - [x] Guide: CO-16 denial code in depth
 - [ ] Guide: CO-197 prior authorization denials
@@ -66,7 +67,7 @@ Learning Center
 - [x] Guide: Medical billing modifiers list
 - [ ] Guide: Remark codes (RARC) list: N95, MA130, N290 and more
 - [ ] Guide: 277CA rejection codes
-- [ ] Guide: New vs established patient E/M codes (99202 to 99205)
+- [x] Guide: New vs established patient E/M codes (99202 to 99205)
 
 ## Off-site (needs the owner)
 - Google Business Profile with the real address

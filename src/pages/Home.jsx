@@ -639,7 +639,7 @@ export default function Home() {
             <Link to="/contact" className="bg-[#1e3a8a] hover:bg-[#001a52] text-white px-8 py-3.5 rounded font-bold transition inline-flex items-center gap-2 shadow-lg">
               Start Your Free Audit <ArrowRight size={18} />
             </Link>
-            <Link to="/pricing" className="bg-[#f7f9fb] hover:bg-gray-200 text-[#00236f] px-8 py-3.5 rounded font-bold transition inline-flex items-center gap-2">
+            <Link to="/services/medical-billing" className="bg-[#f7f9fb] hover:bg-gray-200 text-[#00236f] px-8 py-3.5 rounded font-bold transition inline-flex items-center gap-2">
               View Pricing
             </Link>
           </div>

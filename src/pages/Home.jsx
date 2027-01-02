@@ -256,7 +256,7 @@ export default function Home() {
       {/* HERO SECTION */}
       <section className="relative bg-[#00236f] text-white pt-32 pb-32 overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <img loading="lazy" decoding="async" 
+          <img loading="eager" fetchpriority="high" decoding="async" 
             alt="Medical team" 
             className="w-full h-full object-cover opacity-40 mix-blend-overlay" 
             src="/specialties-hero.webp" 

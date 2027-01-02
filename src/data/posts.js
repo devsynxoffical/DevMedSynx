@@ -305,7 +305,7 @@ export const posts = [
     faqs: [
       { q: 'What is orthopedic SEO?', a: 'Search engine optimization for orthopedic practices: Google Business Profiles, procedure and condition pages, surgeon profiles, reviews and technical fixes that help patients find and book the practice.' },
       { q: 'How long does orthopedic SEO take to work?', a: 'Map pack improvements can show in weeks. New procedure pages usually take two to six months to reach page one in competitive cities.' },
-      { q: 'Do you offer orthopedic SEO in Austin?', a: 'Yes. DevMedSynx is based in Austin, Texas and provides orthopedic and healthcare SEO for practices in Texas and across the United States.' },
+      { q: 'Do you offer orthopedic SEO in Austin?', a: 'Yes. DevMedSynx provides orthopedic and healthcare SEO for practices in Texas and across the United States.' },
       { q: 'Is orthopedic SEO HIPAA compliant?', a: 'It should be. Tracking must measure calls and forms without sending protected health information to analytics or ad platforms, and review replies must not confirm that someone is a patient.' },
     ],
   },

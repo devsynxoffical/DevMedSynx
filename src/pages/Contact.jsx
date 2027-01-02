@@ -240,7 +240,7 @@ export default function Contact() {
               <div className="absolute inset-0 bg-gradient-to-t from-[#00236f]/80 via-[#00236f]/15 to-transparent" />
               <div className="absolute bottom-3 left-4 right-4">
                 <p className="text-white text-sm font-semibold">Specialty practices led by physicians</p>
-                <p className="text-white/80 text-[12px] mt-0.5">Nationwide from Austin, Texas</p>
+                <p className="text-white/80 text-[12px] mt-0.5">Nationwide from Alamogordo, New Mexico</p>
               </div>
             </div>
 
@@ -269,7 +269,7 @@ export default function Contact() {
                 </span>
                 <div>
                   <p className="text-[11px] uppercase tracking-wider text-[#757682] font-semibold">Office</p>
-                  <p className="text-sm font-semibold text-[#00236f]">1200 Healthcare Plaza, Austin, TX 78701</p>
+                  <p className="text-sm font-semibold text-[#00236f]">1119 Ohio Ave, Alamogordo, NM 88310, United States</p>
                 </div>
               </div>
               <div className="flex items-center gap-3 px-5 py-4">

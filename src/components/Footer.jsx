@@ -119,7 +119,7 @@ export default function Footer() {
             <div className="space-y-4 text-sm text-[#334155]">
               <div className="flex items-start gap-3">
                 <MapPin size={16} className="text-[#1e3a8a] shrink-0 mt-0.5" />
-                <p>1200 Healthcare Plaza<br />Austin, TX 78701</p>
+                <p>1119 Ohio Ave<br />Alamogordo, NM 88310<br />United States</p>
               </div>
               <div className="flex items-start gap-3">
                 <Phone size={16} className="text-[#1e3a8a] shrink-0 mt-0.5" />

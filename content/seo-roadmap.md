@@ -56,7 +56,7 @@ Learning Center
 ## Queue additions from Search Console (Dec 29)
 - [x] Blog: Orthopedic SEO: how orthopedic practices rank in local search
 - [ ] Blog: Medical SEO for med spas
-- [ ] Blog: Healthcare SEO in Texas: local search for Dallas, Houston and San Antonio practices
+- [x] Blog: Healthcare SEO in Texas: local search for Dallas, Houston and San Antonio practices
 - [ ] Guide: Telehealth billing modifiers (95, 93, GT, FQ)
 - [x] Guide: CO-16 denial code in depth
 - [ ] Guide: CO-197 prior authorization denials

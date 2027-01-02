@@ -635,6 +635,14 @@ export const specialties = [
         a: 'Yes. Billing is delivered remotely, so we support neurology practices across the United States, from Florida to California, with any major EHR.',
       },
       {
+        q: 'Do you offer neurology billing services in Jacksonville and the rest of Florida?',
+        a: 'Yes. Neurology practices in Jacksonville, Tampa, Orlando and Miami work with us remotely. We handle Florida Medicaid and Florida Blue rules, prior authorizations and the same EMG, EEG and Botox coding as everywhere else.',
+      },
+      {
+        q: 'What should I look for in a neurology medical billing company?',
+        a: 'Coders who read the actual EMG, NCS and EEG reports, a prior authorization process for Botox and infusions, clear denial reporting by payer, and pricing tied to collections. Ask for their denial rate and days in A/R.',
+      },
+      {
         q: 'How much do neurology billing services cost?',
         a: 'Most neurology billing services are priced as a percentage of collections. We quote after a free audit of your claims, payer mix and study volume.',
       },

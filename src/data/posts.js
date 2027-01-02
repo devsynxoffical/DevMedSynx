@@ -1,5 +1,86 @@
 export const posts = [
   {
+    slug: 'healthcare-seo-texas',
+    title: 'Healthcare SEO in Texas: Local Search for Dallas, Houston, Austin and San Antonio Practices',
+    cardTitle: 'Healthcare SEO in Texas: A Local Search Guide',
+    excerpt: 'How Texas medical practices win the map pack and organic results in each metro, from Google Business Profile to city pages and reviews.',
+    category: 'Marketing',
+    tagClass: 'bg-[#d4e3ff] text-[#004883]',
+    date: '2027-01-02',
+    dateLabel: 'Jan 2, 2027',
+    readTime: '8 min read',
+    image: '/services-hero.webp',
+    imageAlt: 'Texas medical practice reviewing local search results',
+    description: 'Healthcare SEO in Texas: how medical practices in Dallas, Houston, Austin, San Antonio and Fort Worth rank in the map pack and organic search with Google Business Profile, city pages, reviews and HIPAA safe tracking.',
+    links: [
+      { to: '/services/healthcare-seo', label: 'Texas medical SEO services' },
+      { to: '/blog/orthopedic-seo', label: 'Orthopedic SEO guide' },
+      { to: '/services/virtual-receptionist', label: 'Virtual receptionist for new patient calls' },
+      { to: '/contact', label: 'Get a free SEO review' },
+    ],
+    sections: [
+      {
+        heading: 'Why Texas is different',
+        paragraphs: [
+          'Texas is not one market. Patients in Houston, Dallas, Austin and San Antonio search in their own metro, see their own map pack and compare practices a few miles away. A practice that ranks well in one city can be invisible in the next. Healthcare SEO in Texas is local SEO, city by city.',
+        ],
+      },
+      {
+        heading: 'Google Business Profile for every location',
+        bullets: [
+          'One verified profile per physical location, with the exact name, address and phone used on the website',
+          'Primary category that matches the main service (for example Orthopedic surgeon or Medical spa), plus accurate secondary categories',
+          'Services, hours, holiday hours, insurance notes and appointment link filled in',
+          'Real photos of the office, team and entrance, updated regularly',
+          'Regular posts and answers to common questions in the Q and A section',
+        ],
+      },
+      {
+        heading: 'City and procedure pages',
+        paragraphs: [
+          'Each location needs its own page with its address, map, parking, providers and the procedures offered there. Procedure pages should answer what patients actually ask: who it is for, how it works, recovery, cost ranges where appropriate, and insurance. Avoid copying one page and swapping the city name; Google treats near duplicates as thin content.',
+        ],
+      },
+      {
+        heading: 'Reviews and reputation',
+        bullets: [
+          'Ask every satisfied patient with a simple text or email link after the visit',
+          'Reply to reviews without confirming that the reviewer is a patient or mentioning any health details, to stay HIPAA compliant',
+          'Spread reviews across locations and providers instead of one profile',
+        ],
+      },
+      {
+        heading: 'Technical basics that still decide rankings',
+        bullets: [
+          'Fast mobile pages, since most local medical searches happen on phones',
+          'Medical organization, physician and FAQ structured data',
+          'Clear internal links from the homepage to every location and service',
+          'Call tracking and forms that never send patient information to ad or analytics tools',
+        ],
+      },
+      {
+        heading: 'Metro notes',
+        bullets: [
+          'Houston and Dallas-Fort Worth: large, competitive metros. Rank neighborhood by neighborhood (for example The Woodlands, Sugar Land, Plano, Frisco) rather than the whole city at once.',
+          'Austin: fast-growing suburbs such as Round Rock, Cedar Park and Georgetown deserve their own mentions if you serve them.',
+          'San Antonio and El Paso: bilingual content and Spanish language profiles can widen reach.',
+        ],
+      },
+      {
+        heading: 'Measure what matters',
+        paragraphs: [
+          'Track map pack and organic positions for each city, calls and form submissions from search, and booked new patients. Rankings alone are not the goal; new patient appointments are.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'What is healthcare SEO?', a: 'Healthcare SEO is optimizing a medical practice website and Google Business Profile so patients find the practice when they search for a condition, procedure or provider nearby.' },
+      { q: 'How long does medical SEO take in Texas?', a: 'Google Business Profile changes can show within weeks. Organic rankings for competitive terms in Houston or Dallas usually take three to six months of steady work.' },
+      { q: 'Do I need a separate page for each Texas city?', a: 'You need a page for each physical location. For nearby cities you serve but have no office in, mention them on the location page instead of creating thin duplicate pages.' },
+      { q: 'Is medical SEO HIPAA compliant?', a: 'It can be. Keep patient information out of analytics and ad tools, use compliant forms, and never confirm patient relationships when replying to reviews.' },
+    ],
+  },
+  {
     slug: 'how-to-choose-a-medical-billing-company',
     title: 'How to Choose a Medical Billing Company: 12 Questions to Ask',
     cardTitle: 'How to Choose a Medical Billing Company',
@@ -171,6 +252,7 @@ export const posts = [
     imageAlt: 'Orthopedic practice reviewing local search rankings',
     description: 'Orthopedic SEO explained: Google Business Profile, procedure and condition pages, surgeon profiles, reviews and HIPAA safe tracking that bring orthopedic patients to book.',
     links: [
+      { to: '/blog/healthcare-seo-texas', label: 'Healthcare SEO in Texas' },
       { to: '/services/healthcare-seo', label: 'Healthcare SEO services' },
       { to: '/specialties/orthopedics', label: 'Orthopedic billing services' },
       { to: '/specialties/orthopedic-surgery', label: 'Orthopedic surgery billing' },

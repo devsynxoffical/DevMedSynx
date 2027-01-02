@@ -278,7 +278,7 @@ export default function Contact() {
                 </span>
                 <div>
                   <p className="text-[11px] uppercase tracking-wider text-[#757682] font-semibold">Hours</p>
-                  <p className="text-sm font-semibold text-[#00236f]">Mon–Fri 8am–6pm CT</p>
+                  <p className="text-sm font-semibold text-[#00236f]">Mon to Fri, 8am to 6pm CT</p>
                 </div>
               </div>
             </div>

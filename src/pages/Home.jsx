@@ -30,7 +30,7 @@ const previewServices = [
     n: '02',
     icon: LineChart,
     title: 'Revenue Cycle Management',
-    desc: 'Front-to-back revenue management—one accountable model for your operation.',
+    desc: 'Front-to-back revenue management, one accountable model for your operation.',
     to: '/services#revenue-cycle-management',
   },
   {
@@ -74,7 +74,7 @@ const steps = [
   {
     n: '02',
     title: 'Expert Execution',
-    desc: 'Our certified billers handle the heavy lifting—edits, attachments, and payer follow-ups—within 24-48 hours.',
+    desc: 'Our certified billers handle the heavy lifting (edits, attachments and payer follow-ups) within 24 to 48 hours.',
     img: '/team-2.webp'
   },
   {
@@ -136,21 +136,21 @@ const infra = [
 
 const quotes = [
   {
-    q: 'DevMedSynx tightened our cardiology edits and appeals—we finally see why claims stall, not just that they aged.',
+    q: 'DevMedSynx tightened our cardiology edits and appeals. We finally see why claims stall, not just that they aged.',
     n: 'Priya N.',
-    p: 'Hillcrest Cardiology — TX',
+    p: 'Hillcrest Cardiology, TX',
     img: '/team-1.webp'
   },
   {
     q: 'Our denial rate dropped dramatically once auth renewals lived in the same system as billing.',
     n: 'Marcus L.',
-    p: 'Lakeside Behavioral Health — NY',
+    p: 'Lakeside Behavioral Health, NY',
     img: '/team-2.webp'
   },
   {
     q: 'Weekly KPIs are board-ready. The team treats AR like a product, not a backlog.',
     n: 'Elena R.',
-    p: 'BrightSprout Pediatrics — FL',
+    p: 'BrightSprout Pediatrics, FL',
     img: '/team-3.webp'
   },
 ];
